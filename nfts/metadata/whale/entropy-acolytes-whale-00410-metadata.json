@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2AKvyHirXczcXB6PzipjqJKJVnhJVX3Xwv3YBcqUn",
+  "metadata_uri": "https://arweave.net/n9yPqKql5bNTvRdcYGwonK3CMH2ptF3xZ9z2AqPMMhk",
+  "rarity_rank_hrtt": "9548",
+  "rarity_rank_stat": "9324",
+  "name": "Whale 410",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/S7uF9i3D8vrZks-2DtKJK8QvfEOtp2wZIWvVB_uiQIE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 410"
+    }
+  ]
+}

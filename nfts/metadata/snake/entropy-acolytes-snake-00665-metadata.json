@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAY7mow8JwtpiS1avNBnpHxsJacgFdakRjrDNU4Kmte",
+  "metadata_uri": "https://arweave.net/JtVie3ID1c6pashYuz6iKiXqyS-TUVXtM94c4CIm-F8",
+  "rarity_rank_hrtt": "8399",
+  "rarity_rank_stat": "7199",
+  "name": "Snake 665",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YmRZCGYSyMNhFd54o63djjpwrSgj_SyOFPkxdciZb7M?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3321"
+    }
+  ]
+}

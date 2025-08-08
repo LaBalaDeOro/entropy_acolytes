@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAduPtR6YpjXmw4PbogTbhWSfWPPrgMckFC6fkYUPRL",
+  "metadata_uri": "https://arweave.net/l8jqUOCTSgzrU9N0BUZVWvcYtIeSqPxtKrjvpBBsHmY",
+  "rarity_rank_hrtt": "5133",
+  "rarity_rank_stat": "5776",
+  "name": "Whale 1862",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JWSxbndefqxSUjcyIThtYtJ-3mISZNu3ABmPSoA4EJk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1862"
+    }
+  ]
+}

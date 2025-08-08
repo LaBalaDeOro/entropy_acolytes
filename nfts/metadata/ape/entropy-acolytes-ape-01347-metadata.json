@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMRdKpUYV4KeVVDs269Zi5tKACDcP1MrFfXUaq54vD",
+  "metadata_uri": "https://arweave.net/f1K4ZqA4_VnphJGLfRRvlbBxY81uV3PtxzOQ2oT-qqQ",
+  "rarity_rank_hrtt": "4991",
+  "rarity_rank_stat": "1909",
+  "name": "Ape 1347",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fTxJgjkDdWIOY8RXAm8xTWX1vvWLxBBVqapmKy9gLLY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2245"
+    }
+  ]
+}

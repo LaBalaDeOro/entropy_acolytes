@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALogPkDhjM6ZJc5HZppYktweGmAAY4fajGHHHh58Hb",
+  "metadata_uri": "https://arweave.net/vJHlz38C6kmCaBfCx8XkVeCz4xvmrfXLvTqS9UdTNLw",
+  "rarity_rank_hrtt": "6797",
+  "rarity_rank_stat": "2846",
+  "name": "Ape 1206",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hL4orpGfIp4QV9gEm_p6LJNDsPdpDs8N3Vj0AbjfMmw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2010"
+    }
+  ]
+}

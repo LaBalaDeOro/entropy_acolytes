@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKqaKuQebth6DkpBjNDBJykiY4J86RBsaaGG31C83e",
+  "metadata_uri": "https://arweave.net/LepFd2iciw0CKczUhMVVsKPn2BbV6NOlSuzsjnBt-8Q",
+  "rarity_rank_hrtt": "3637",
+  "rarity_rank_stat": "1789",
+  "name": "Ape 952",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9BhCGE5LYArdUAreMP0nLhq62SwGob9S8PuRK75cVyY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1588"
+    }
+  ]
+}

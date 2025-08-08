@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3QLfhpAcAfkH41rAcQY98omdSNqfsv326L1dyN9Wi",
+  "metadata_uri": "https://arweave.net/AYCBThlLlbUTt_G8SXoYpWOHdxjY5ItposShVd4d-6w",
+  "rarity_rank_hrtt": "6868",
+  "rarity_rank_stat": "7590",
+  "name": "Whale 816",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/KDKeKO4fX5T5tBcTsP-LYGrG0tcWzDLvG4KeIj6PPEI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 816"
+    }
+  ]
+}

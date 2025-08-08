@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALQbnV7gTNBubtfApR7wKxDbkwZH6mQZEY7u2nYEgV",
+  "metadata_uri": "https://arweave.net/oPCjxCdeX-IFBVQLRuxRp6NMt6rn_5UjivlFu7CMHlI",
+  "rarity_rank_hrtt": "1706",
+  "rarity_rank_stat": "1079",
+  "name": "Ape 1099",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/EZirj8v0sCmD9gOnVC4x67WU9aIl83-iu9n0mJrRV9E?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fight Club"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1831"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPyWkZZaD77MfbobfhG9WUQKdHT2NNQMCdcXo3ffaN",
+  "metadata_uri": "https://arweave.net/AYfce29SCoKxRdzutddrpo4pCa_FnOJW-6H2XeEwheg",
+  "rarity_rank_hrtt": "4092",
+  "rarity_rank_stat": "2773",
+  "name": "Ape 1952",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DpLewODy0tTPK5_jt6NpOpD86MX85aP1nmhwOCYFnPw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3254"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAbS6MKh93eqgzDurUYzU4TJA7jqRBpip6DYUWhDi3T",
+  "metadata_uri": "https://arweave.net/txEUHzSqy4nCnwf9cgvL9N5Tokt63c-Ml5sT2ViMJjc",
+  "rarity_rank_hrtt": "9313",
+  "rarity_rank_stat": "7320",
+  "name": "Whale 772",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/5_VlAgJGqU1ojFCGasLaUUDZQEy1-o8IG9Lt79sIi1o?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 772"
+    }
+  ]
+}

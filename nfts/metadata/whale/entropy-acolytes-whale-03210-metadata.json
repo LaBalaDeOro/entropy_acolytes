@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAh4dCiz97NLAJm4s1UVyjvoHRsdDiHGafZ8fqnuTps",
+  "metadata_uri": "https://arweave.net/3nOqMQIJh3joMMPQANbYINUd4_PqvMyTBfQLokTKV2E",
+  "rarity_rank_hrtt": "5742",
+  "rarity_rank_stat": "5625",
+  "name": "Whale 3210",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/G7dBKCzgzBO3a6nGopYgAzZr_JoIg_BwDR0G9LguIYA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3210"
+    }
+  ]
+}

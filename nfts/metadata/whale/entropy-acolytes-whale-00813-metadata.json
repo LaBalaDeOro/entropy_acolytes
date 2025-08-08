@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3Pm58PoAb7s2BXsayVdvzQnrSzZG1pUrtdnFDhaA9",
+  "metadata_uri": "https://arweave.net/SrGNMrD0igrwHLHBEwmbAOXP8STEiRSBoHB_jYXK1F4",
+  "rarity_rank_hrtt": "148",
+  "rarity_rank_stat": "1473",
+  "name": "Whale 813",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Tk6skKtzNkTPArollzn3JjvgOy_yCFBFxMjTMfrY7tw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blood Diamond"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Laser"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 813"
+    }
+  ]
+}

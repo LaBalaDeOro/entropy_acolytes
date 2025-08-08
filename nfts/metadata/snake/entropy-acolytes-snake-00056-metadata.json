@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVdeVhpyr1e9bdK92BXKPxACw4A5VcpW9PPe4Zycww",
+  "metadata_uri": "https://arweave.net/P0slhyW-AMm0Cmn56R7zc9fcO2b0P3oJYqROdpE6gVE",
+  "rarity_rank_hrtt": "1269",
+  "rarity_rank_stat": "1006",
+  "name": "Snake 56",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dI1xkAg_sMthhzSeiwNSc8NABiUZA_j1X3nrgjVSV2I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 277"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAgMmjKYPCw6XidCk32uAEkhweBHjxB7TMexPXSYfAc",
+  "metadata_uri": "https://arweave.net/2zSAkzcYM4BlbYFnTuyTkeLVgXNdB9OIfQJ9dT8QG04",
+  "rarity_rank_hrtt": "6079",
+  "rarity_rank_stat": "6785",
+  "name": "Whale 2906",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/FSZx-mqCQIM3vsXCtuG18yKEhWGO2i4OXo2XqP9BQs4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2906"
+    }
+  ]
+}

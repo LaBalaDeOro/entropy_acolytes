@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbuVMK2DhzN74tiq5RimEkNHudGVZmLunPsg3Ebofp",
+  "metadata_uri": "https://arweave.net/iRL9CIDkL7aMW_yObSGGBJ3rVljpMbwI-YiZiwM8V2A",
+  "rarity_rank_hrtt": "1987",
+  "rarity_rank_stat": "6812",
+  "name": "Whale 998",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/C83GXCbTXQ9wMHgAdJsOhdvXtU6J6CuHoN_93OSOFSM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Brazil"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 998"
+    }
+  ]
+}

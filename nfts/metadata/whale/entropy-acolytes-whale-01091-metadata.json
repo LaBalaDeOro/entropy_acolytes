@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA4AQXjJRxbPwrSKcV17dgZ7mEh5W28ZiJHYtyJGtdb",
+  "metadata_uri": "https://arweave.net/Ekz2NipgvDqcu8Q2VkJfY934WMXfHfF6wG1NX1lj_GI",
+  "rarity_rank_hrtt": "171",
+  "rarity_rank_stat": "689",
+  "name": "Whale 1091",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/4XleGv1ZEJ4BqKz-JWtQ1zR1QOXy0TrWZEddEzzU_yk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gorilla Vest"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1091"
+    }
+  ]
+}

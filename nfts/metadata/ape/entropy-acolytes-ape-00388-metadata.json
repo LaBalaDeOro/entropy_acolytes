@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHPFFyxqofzMbHocajKQhyxEKN3URL2A3UAxxLU2No",
+  "metadata_uri": "https://arweave.net/Sdn4WrL2YBFACfJ5SiXT3QsriomGpP39QVjaNpzDzvo",
+  "rarity_rank_hrtt": "1314",
+  "rarity_rank_stat": "114",
+  "name": "Ape 388",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/gX627a2lIfERncfSOYXlVDqn7qIfPzmN_L1HOYSaqIk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Racing Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headband"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 649"
+    }
+  ]
+}

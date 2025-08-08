@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALUMdU58j5StzqfqSicBxYkpBVQjmVYnJftZf6aCGj",
+  "metadata_uri": "https://arweave.net/XrkITGehWaIxWc4fS-U3bHTau84j7C0wyeolozC9PwQ",
+  "rarity_rank_hrtt": "2332",
+  "rarity_rank_stat": "268",
+  "name": "Ape 1116",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/v-JpGRX7k2Sm0R_W3wkKPv6uTBqy8KYxEj7gmfwmHrU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1860"
+    }
+  ]
+}

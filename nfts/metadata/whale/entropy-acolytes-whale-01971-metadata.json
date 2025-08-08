@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAe8QpdP34CvhVcDtDL3H71NJMTRkE4FueD7nF2dntq",
+  "metadata_uri": "https://arweave.net/z3Mr_LKmWd3K5dJt90eUI16ZsDP1T_vmkE9WkhSJRw0",
+  "rarity_rank_hrtt": "9300",
+  "rarity_rank_stat": "8130",
+  "name": "Whale 1971",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/7dd1tWtP0mI6RICx2WjO1iWyji_fN8sjSdAOiJ51KHM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1971"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAdvLDUFj545qdnbebEt4umGT8JsxkAqDd4Nud7ap1Y",
+  "metadata_uri": "https://arweave.net/ngM1P4F0TB0F2_ndTZkhfb8jSgC-BKjTQlrtfYUcGT8",
+  "rarity_rank_hrtt": "1105",
+  "rarity_rank_stat": "1132",
+  "name": "Whale 1872",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/EzyfXGgYbYIkoKyRE2zHCN3ayyLG5bBMAMAYfKBCGNA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Bite Guard"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1872"
+    }
+  ]
+}

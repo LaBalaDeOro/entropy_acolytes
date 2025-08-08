@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXGVq9Lf6RihTkWTPW9PZwGYUQVzTH5cDLGgdePiyz",
+  "metadata_uri": "https://arweave.net/WtQr7y3OwFoIoAdeQXcz-Tpq0aOzcLzqavNE3GrUPeI",
+  "rarity_rank_hrtt": "3446",
+  "rarity_rank_stat": "2585",
+  "name": "Snake 442",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/45OsiluV0gQ4DPSvE9Hp_LbJO0JrKO6Pxg8d-4c7CvA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2206"
+    }
+  ]
+}

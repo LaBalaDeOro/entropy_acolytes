@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAX2ZST5XJePuWzBVeNNSMdf2hRz5xGZWqrgmYJsKHS",
+  "metadata_uri": "https://arweave.net/BVIrGJaqhZeJ5bQl_ZRUuMFx26GAHhCZhVA_zIneSDk",
+  "rarity_rank_hrtt": "6389",
+  "rarity_rank_stat": "4876",
+  "name": "Snake 365",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/1PBP6YMPBC00NIJUwWW-fJaftxtZpl_5kTLWMJI3lZ4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1826"
+    }
+  ]
+}

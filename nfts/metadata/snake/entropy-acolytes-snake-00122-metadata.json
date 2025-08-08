@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVukTYQAcenguhvFtBLRpe3oskvHYaGTD5wa8VeSRr",
+  "metadata_uri": "https://arweave.net/JJigwLU5vRBLG8m9TrvTy1I4xGiyGjcGJEHi9va5Csk",
+  "rarity_rank_hrtt": "1481",
+  "rarity_rank_stat": "3987",
+  "name": "Snake 122",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/xLsWMJdogTS9LU52cfNuHcpWjs9pxzcVweikPyKjp9U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Sewn Shut"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 607"
+    }
+  ]
+}

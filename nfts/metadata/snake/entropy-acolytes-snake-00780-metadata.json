@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYWdgY9iFyv3Lgw6kHHj9HrHyq4me8k2EPaSu3aBrA",
+  "metadata_uri": "https://arweave.net/ZnpghZGCswaDW1J_eFO9DNtMVqsLcAChYavzyhY-Zwo",
+  "rarity_rank_hrtt": "1324",
+  "rarity_rank_stat": "1917",
+  "name": "Snake 780",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/-RDUr2shC9XUnQ_2nNfgY5BxDqJ9AD8TfuOFCd4oe24?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3898"
+    }
+  ]
+}

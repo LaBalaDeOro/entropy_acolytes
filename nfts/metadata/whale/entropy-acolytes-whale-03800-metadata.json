@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAB6dX9mrphVQStR9DtyUchjHZgu4tBC35uTqSkMTKi",
+  "metadata_uri": "https://arweave.net/Suvp_4QnOjvgq0D8KZrMNxk1i4dSPN5UUnRsBixdkS0",
+  "rarity_rank_hrtt": "2586",
+  "rarity_rank_stat": "1737",
+  "name": "Whale 3800",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/naUWMEJL0munruAbnTB0F1ome7v1keeJXlqx2HH0okQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Pout"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3800"
+    }
+  ]
+}

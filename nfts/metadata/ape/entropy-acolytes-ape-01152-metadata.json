@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALdELa2eQipGHKNCuENyWPKMKCDfkzhyFNW8qkAun4",
+  "metadata_uri": "https://arweave.net/ilcZ0JkMH0hAs9WMrgEkYweo-ndUl8b4uoXPs7jedaQ",
+  "rarity_rank_hrtt": "5323",
+  "rarity_rank_stat": "3356",
+  "name": "Ape 1152",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/4IGTUGqXhKuWAg7zOElotDLr82kenkvAlqkCYh0YGsI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1922"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXBeqQJCRYEFJdE2wHHryU1G6xc6kdU3oSygtSEfwR",
+  "metadata_uri": "https://arweave.net/QlxiCNqav_tnjQfV5QiHaNaUIbtxGL6XItf_sXjyLOQ",
+  "rarity_rank_hrtt": "5816",
+  "rarity_rank_stat": "6013",
+  "name": "Snake 413",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vEJEopdA_t26vECxoDt61n7QBmw62kK7zYxepkYbMXU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2063"
+    }
+  ]
+}

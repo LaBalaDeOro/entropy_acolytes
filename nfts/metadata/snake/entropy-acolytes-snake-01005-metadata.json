@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArbbfJn8Y6kapNRKSW4vEohtGScQGUowBPqH52ttQu",
+  "metadata_uri": "https://arweave.net/EfJpUrjuEtQ_MZYbiw5n0HDrJV1uYT_jBsBQbbXjVBw",
+  "rarity_rank_hrtt": "1788",
+  "rarity_rank_stat": "1103",
+  "name": "Snake 1005",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/f_MaUzUpEc0fW8rSJIPI90jqKKHBXCG2jJyAvflXtiQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5021"
+    }
+  ]
+}

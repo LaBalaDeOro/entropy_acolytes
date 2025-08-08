@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAH1TmBpsLK1xNScVBLnjf8m71NWdcGBPfVhwrpzLks",
+  "metadata_uri": "https://arweave.net/wAbHE7zl_HwIhpBaRkSB2zg6spXB5jI_zhCq55bcpl8",
+  "rarity_rank_hrtt": "3798",
+  "rarity_rank_stat": "1183",
+  "name": "Ape 303",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/7bODxd1n3kE_-yEShpzaE-9jaxbJs1RyM07iQec1o34?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 506"
+    }
+  ]
+}

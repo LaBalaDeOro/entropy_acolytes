@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJPJzZVzmZ52esVpHgPN1GHM4pd5DLmBhiWbAAeig3",
+  "metadata_uri": "https://arweave.net/8LSHq2oMHjd_8VPqSLvns7HKUZVJD3td1OQHKLy2GqI",
+  "rarity_rank_hrtt": "3560",
+  "rarity_rank_stat": "1721",
+  "name": "Ape 622",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fyDxKuL_0Bb5guy3jCYlIv72hn_kDmegfFZ4U0dqqIQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1039"
+    }
+  ]
+}

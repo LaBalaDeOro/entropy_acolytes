@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAZqv8HWGWvwRQA8qWBBCSFhFNzcszaSEYrKk7jvs9L",
+  "metadata_uri": "https://arweave.net/QoaalyAU5szNkACi6g1YEho3bXHTHF25_e6uFkixbpY",
+  "rarity_rank_hrtt": "6051",
+  "rarity_rank_stat": "3946",
+  "name": "Whale 50",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/RGb-mL4ZxWL4N7GI04vtcNF4CoupYkOmx7v_tWK_L-8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 50"
+    }
+  ]
+}

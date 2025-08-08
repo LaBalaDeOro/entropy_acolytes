@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2FQAaYYrcrgwdhf4H6ea8tE4NaespSDXjZLNumQ1v",
+  "metadata_uri": "https://arweave.net/ymOm7iSgIBdPak0k7SEwxlCUm-VO879sOEk2FwpDwfQ",
+  "rarity_rank_hrtt": "5297",
+  "rarity_rank_stat": "6556",
+  "name": "Whale 439",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/EJaV8f9_MWhsDOk-0JVYALhDnCEPHhsdb4YxHIxtgLs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 439"
+    }
+  ]
+}

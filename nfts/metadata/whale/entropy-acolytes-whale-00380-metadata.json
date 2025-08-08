@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAaavxj115MQhieKSVcmHH8oYKL2dCkEKYShMzHqXdR",
+  "metadata_uri": "https://arweave.net/VjxfLf0mWpitFAYDDOf0oQsZ_xfn49CrO2k9wquXr48",
+  "rarity_rank_hrtt": "4481",
+  "rarity_rank_stat": "6370",
+  "name": "Whale 380",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/8Zo-cvEilwWPiu3pBgE_lA5-uQTIXuFa7IuHpsl0_4w?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Whalenciaga"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 380"
+    }
+  ]
+}

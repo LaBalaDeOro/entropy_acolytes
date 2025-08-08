@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWK6bpAyeZVwiLe5xKPSRnsmJ1vDDQNdXJDd6TGrN9",
+  "metadata_uri": "https://arweave.net/Tdk3S-SPRHdxeNjePb8KHY3yxxsizG1MYwKzv193ipI",
+  "rarity_rank_hrtt": "5333",
+  "rarity_rank_stat": "6090",
+  "name": "Snake 205",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dyiNHLadgPVhDEw7VyXgNensG-3bQa5i3lAY6dnjflU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1021"
+    }
+  ]
+}

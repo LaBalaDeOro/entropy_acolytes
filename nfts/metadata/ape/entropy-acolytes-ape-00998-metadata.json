@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAL42SXiLWCSTNyQqpc3W22DB5SK1JBzNacxANMa6pP",
+  "metadata_uri": "https://arweave.net/5DDiIU38cYJW1CEw3awFt-4AQTszkmy7aQ1Nzs_v5Sw",
+  "rarity_rank_hrtt": "6597",
+  "rarity_rank_stat": "3391",
+  "name": "Ape 998",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_mXslT8JYRyG6oc1z1PgFtkLZdMd5JY86W8o_lSFoB0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1663"
+    }
+  ]
+}

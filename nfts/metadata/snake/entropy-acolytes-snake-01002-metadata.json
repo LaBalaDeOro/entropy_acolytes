@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZLMmsHxwzCGwSox7P6Cb3NvwKB6c7Za4osB5yG8yN",
+  "metadata_uri": "https://arweave.net/nZxG21LJH3TrYEb9nldETrDUgzIkggQFzVTdyWGyzR0",
+  "rarity_rank_hrtt": "530",
+  "rarity_rank_stat": "630",
+  "name": "Snake 1002",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/rt8PJkmkhalepLhZmUKSDzorO7IDZ8C-axYx3r_gkco?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Puffer"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5006"
+    }
+  ]
+}

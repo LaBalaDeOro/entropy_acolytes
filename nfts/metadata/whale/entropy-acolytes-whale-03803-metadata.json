@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAB7F21rZJLdsHU9pSX5GhoVyBDKwqpybzGYdXsFe7G",
+  "metadata_uri": "https://arweave.net/hLiAON2h7y7qi1V8-KjToJVWPk3t5l2N_940kARdCIA",
+  "rarity_rank_hrtt": "1906",
+  "rarity_rank_stat": "6070",
+  "name": "Whale 3803",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tslB9bHe0IZRIvupjFOFlto2Pvh1gKgLygXlJ6jQ0J0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3803"
+    }
+  ]
+}

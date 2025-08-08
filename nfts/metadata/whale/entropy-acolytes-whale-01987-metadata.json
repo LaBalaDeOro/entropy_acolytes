@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6bV3CZvwFUwWrFbwer3MR54p7jEqFgZ1hor3WuJhp",
+  "metadata_uri": "https://arweave.net/ArxLt7FT4GmqJSyKLxAuubzglI0NLLvlVmw_0BOp-mc",
+  "rarity_rank_hrtt": "3872",
+  "rarity_rank_stat": "6084",
+  "name": "Whale 1987",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/VXIJUgsPVkJ_QXg_TQl9-lULzf2nEmObo_lIZW0o1Y8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1987"
+    }
+  ]
+}

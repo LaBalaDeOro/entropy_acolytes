@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3jt4S7VwUuZovQbQg2LDQCko2io9wFMwe5vmDQuX8",
+  "metadata_uri": "https://arweave.net/cKNe7kA1IiWb5ai3J4kWWcVRi4YLwx8CxxraNfKhMfc",
+  "rarity_rank_hrtt": "3435",
+  "rarity_rank_stat": "4377",
+  "name": "Whale 933",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TWPwrjlts0wta2rTS_jJkshok0gqCBMmUUgWxSEBANQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Quilt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 933"
+    }
+  ]
+}

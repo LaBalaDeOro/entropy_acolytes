@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeAHJZaCJ2sXiPYs7fyLVe5baxpCK1bsvkpMuFRgS8",
+  "metadata_uri": "https://arweave.net/bUjlhK8i--n-Yt75rXL--R5ua4UedgtkZmeCRwuynsw",
+  "rarity_rank_hrtt": "8683",
+  "rarity_rank_stat": "9321",
+  "name": "Whale 1982",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kk_jOPwm9AvvG3ZoyuaYGl2-4dCgrtGewFwT_GePZWM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1982"
+    }
+  ]
+}

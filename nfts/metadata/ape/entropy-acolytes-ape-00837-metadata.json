@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAoWXXTKqH7tm4TbMGTzRr23h2Ls4M9Jkhxbx7Gwb6p",
+  "metadata_uri": "https://arweave.net/ERbLKt-Yz45sQCKi-EnAAzaIypQgddRhcJarOKsXMsI",
+  "rarity_rank_hrtt": "2598",
+  "rarity_rank_stat": "816",
+  "name": "Ape 837",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/D9ddZHWNtNrN7Q3xMZH9gWAHJAlOT5MxbWiD2kJf3Xw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Varsity"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1395"
+    }
+  ]
+}

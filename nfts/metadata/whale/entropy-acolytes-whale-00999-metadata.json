@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbumU2cNhzGdhWGFBy9vFq6uSCiVRTatgouHURyyZV",
+  "metadata_uri": "https://arweave.net/qNOIdg6AdjlYb73t-6b98EQXw2n123FJwWpzYv8CxFo",
+  "rarity_rank_hrtt": "4203",
+  "rarity_rank_stat": "5274",
+  "name": "Whale 999",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/x__Sqf7-fsVI5sTxS7J8FNkp1xqYQygKRBTia-sfOE8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 999"
+    }
+  ]
+}

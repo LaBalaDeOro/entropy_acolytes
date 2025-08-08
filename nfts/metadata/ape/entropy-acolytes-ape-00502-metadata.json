@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAoEHWVmzCi5frkUvAMeMxqyCx4YdvcTfEbFH4naQwj",
+  "metadata_uri": "https://arweave.net/fi0B1cI1nCrbt9eW8USlb9BEW5VPqfTo9qF53l6yitc",
+  "rarity_rank_hrtt": "1473",
+  "rarity_rank_stat": "18",
+  "name": "Ape 502",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/W3tMsRfeXjfQRGgUDA6Ixz_kjCj1Tk-gCfozkZ8JaKE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Selleck"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 836"
+    }
+  ]
+}

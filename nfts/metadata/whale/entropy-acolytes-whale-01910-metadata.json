@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdzu7BratQiptayJoTSeoUHzoJhuJvCRM1iuJDhVtx",
+  "metadata_uri": "https://arweave.net/Pn2sMyvx8yXODc98tfWfJ78_B_eHFEQ5j_xlAZzx5NM",
+  "rarity_rank_hrtt": "6245",
+  "rarity_rank_stat": "7053",
+  "name": "Whale 1910",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/h5ldf0yfnptf-QiEoUoM8vgzFo2sIoB4Ji7ua3xkOec?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1910"
+    }
+  ]
+}

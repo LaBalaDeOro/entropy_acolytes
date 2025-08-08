@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAbahey1anWVcvbaKeLh1dbk1m1MbstKbwgMwuEySGo",
+  "metadata_uri": "https://arweave.net/KuMYU3GX7sjhvl_Pz8svZ6WQNcZu-srSW0zN6Y47xN4",
+  "rarity_rank_hrtt": "1340",
+  "rarity_rank_stat": "1066",
+  "name": "Whale 850",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ag9NvWLItnT1quUax4XcCPHw4oWyU0NCgZSDy4juXAE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Glow"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 850"
+    }
+  ]
+}

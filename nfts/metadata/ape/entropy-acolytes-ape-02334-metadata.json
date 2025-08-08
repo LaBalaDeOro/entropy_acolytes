@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eARX6Jx2HjhqXHmXNWwq215pwhJbVCs4XptySo3Ca4D",
+  "metadata_uri": "https://arweave.net/WlW18QekU8K0uAcMwFyzEbIpY5Gwc9j-LxldCHb8_pE",
+  "rarity_rank_hrtt": "2173",
+  "rarity_rank_stat": "700",
+  "name": "Ape 2334",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JbWI8O6bkx6QW46uOScvRB1LsU2hpEGc5Z791k2SmaE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3890"
+    }
+  ]
+}

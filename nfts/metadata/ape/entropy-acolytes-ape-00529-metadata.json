@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJ3gxrEj9EQxKtct3qUr3eVpnTusA4r8XRUagXaJV4",
+  "metadata_uri": "https://arweave.net/cr-ykkYnO2eBuqnxlFhAnoYxJue8iN2I0IMkJmHCAvQ",
+  "rarity_rank_hrtt": "1517",
+  "rarity_rank_stat": "211",
+  "name": "Ape 529",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/2MrFV7xQMrYnwuc78W12dhLRliWqnDEXeopfSSc7hOI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gap Jacket"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 881"
+    }
+  ]
+}

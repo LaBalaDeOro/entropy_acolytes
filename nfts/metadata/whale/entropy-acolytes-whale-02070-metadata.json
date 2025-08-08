@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6mUAAdSSkThpTUKMoSbaiuGmMfjmQ7k57FViprdBN",
+  "metadata_uri": "https://arweave.net/TdiVdtpGYp_JrUs6XeYA0o7oj8o6eyz6c5nwwJjRtS0",
+  "rarity_rank_hrtt": "7018",
+  "rarity_rank_stat": "7190",
+  "name": "Whale 2070",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/sp4tv-w50ieEuR9Br3v5nFozB6uYtCvHsxDERgh8WIc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2070"
+    }
+  ]
+}

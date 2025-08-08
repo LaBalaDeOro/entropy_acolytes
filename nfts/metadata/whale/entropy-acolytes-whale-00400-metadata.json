@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArotqqzyVBY8VEmj1PgKFrEK73vPrBnfB28JQcCup3",
+  "metadata_uri": "https://arweave.net/Rz3Dywtn1vsPPpj62zlInA_7BvyjKzXZ1CwP6fuZfc8",
+  "rarity_rank_hrtt": "6514",
+  "rarity_rank_stat": "5531",
+  "name": "Whale 400",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Ae-R2qlDqUoJIPyq2rleNTO4uNSFzdQ4SG-3Ur3sZ20?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 400"
+    }
+  ]
+}

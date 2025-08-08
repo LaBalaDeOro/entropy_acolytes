@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJgLkBu3Z1JscNbKGEi9zzvCfg8xojnQoz8QZTP6fi",
+  "metadata_uri": "https://arweave.net/6zupHj87aLXnBVhzA89TWLEzC1pH6pAVo024hQaQNsU",
+  "rarity_rank_hrtt": "1455",
+  "rarity_rank_stat": "585",
+  "name": "Ape 686",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/h9VWDRAo8p--AP7IwXfVFJ7i42hS7PLbEPzlOstgwY8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headband"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1143"
+    }
+  ]
+}

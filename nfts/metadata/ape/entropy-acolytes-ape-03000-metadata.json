@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAqQ3svqtaoAJCu7JmhP7gsF5HieEGxqctTgAXgjcjR",
+  "metadata_uri": "https://arweave.net/NqXOnwulMH3vK5pc73SmcZun4kWX0MDh9n3W1I80R2w",
+  "rarity_rank_hrtt": "293",
+  "rarity_rank_stat": "1428",
+  "name": "Ape 3000",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/mERR9dYHDnEIxvpV2Gr840gb1JuuCFUtfPxjDn8qtm4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Energy"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5000"
+    }
+  ]
+}

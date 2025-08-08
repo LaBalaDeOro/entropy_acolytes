@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALuwDb5ScDQxEwNoo8VM7iPefBQ43FeyuBGoYVqTwN",
+  "metadata_uri": "https://arweave.net/p-vreKt51d5zlS6LyyXWv7k9-Hc-762if62A-SgbrV4",
+  "rarity_rank_hrtt": "486",
+  "rarity_rank_stat": "408",
+  "name": "Ape 1231",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TrD4Y8Zp-1fuGxdXy494bv5K2ERoEgUkGPoHNEGctes?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2052"
+    }
+  ]
+}

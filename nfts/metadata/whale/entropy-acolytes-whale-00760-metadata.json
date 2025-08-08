@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbPbR4pMp7QJXmygyJyWPstzwbsPSj9mUQfbN83H7h",
+  "metadata_uri": "https://arweave.net/tDCeEvWD8oHqF_6sIcL1iUfGuk2U9P0iqAni_NpskHc",
+  "rarity_rank_hrtt": "921",
+  "rarity_rank_stat": "1981",
+  "name": "Whale 760",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9Piuj_9RDPTJVMjX9SwB2CAo1THhXlstc6_WIkmPMuI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "ENT Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "POW POW"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 760"
+    }
+  ]
+}

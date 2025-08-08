@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZvr5GeVo7HQbsRd9XjyZNq56QMTzqxmLZcSu41Lv7",
+  "metadata_uri": "https://arweave.net/k-tNhrjJ0tM_eX42MIcqIhYyAcOK_8vyX0sPKEfcbdE",
+  "rarity_rank_hrtt": "3541",
+  "rarity_rank_stat": "7369",
+  "name": "Whale 89",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/OVHsf80wy2XpdnAI_Iqsw5ww1xiY5hc0q3YHUdNfU-U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Laser"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 89"
+    }
+  ]
+}

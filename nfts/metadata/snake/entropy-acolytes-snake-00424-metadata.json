@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXDWEW19wrCzThcWmniPpW6iozo3o7ZnfSVhCFQ9MA",
+  "metadata_uri": "https://arweave.net/3OuGL_eNMOZZWewMN9HCFalyfirGImvAMbHsR3nkec4",
+  "rarity_rank_hrtt": "281",
+  "rarity_rank_stat": "2077",
+  "name": "Snake 424",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/q0riXrAHBfuaHd6Ya83IxhmJnqEO2aP5iy68TKsVmco?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Anon"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2118"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAUqP5ohdp8CgR6BzFEbSFcDTuD7Cj6vUxwXhVgFZ7r",
+  "metadata_uri": "https://arweave.net/pZBsMYUJsSy6WRkbeiWEuH8T9G0p2YWu5mv36sTrehI",
+  "rarity_rank_hrtt": "2882",
+  "rarity_rank_stat": "666",
+  "name": "Ape 3200",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/n6itPELZITI9UXgZnlqCx7sYrcrcFSYcZcyFWnbPBHI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5333"
+    }
+  ]
+}

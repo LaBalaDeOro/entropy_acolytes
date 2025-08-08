@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQAaKpcTEhvcaDVT1dgToqr4m8tg9WVp4o9KQoihc2",
+  "metadata_uri": "https://arweave.net/zsgq3mGT6Gb2p7fqY8ynKkinc2SAzm-5dMozwp-j1bI",
+  "rarity_rank_hrtt": "6300",
+  "rarity_rank_stat": "2722",
+  "name": "Ape 1998",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/1Uqv5P3jvjCMNE1HjKqX1PsbXGGifae_aIrqpZVBdPQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3330"
+    }
+  ]
+}

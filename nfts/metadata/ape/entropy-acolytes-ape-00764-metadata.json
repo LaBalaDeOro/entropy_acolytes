@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAK15WV3iz6R6sjroEhffjzd4EPQf5T1km48PthjdZn",
+  "metadata_uri": "https://arweave.net/P1MZOiG32XPsR2pUsX5G0xjuhRn1cER6tpf_7wx0DJE",
+  "rarity_rank_hrtt": "6906",
+  "rarity_rank_stat": "6247",
+  "name": "Ape 764",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/7QBty3GV3JVCSXGCNeR8IX27tIS96TupL3gTVCe1IX0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1274"
+    }
+  ]
+}

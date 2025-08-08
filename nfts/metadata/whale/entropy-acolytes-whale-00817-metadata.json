@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbWWHbdXifvu2gVBPpP2WwBAFqztbaV5pRRfjadPhX",
+  "metadata_uri": "https://arweave.net/bBQ-Bhhn_qg6KkAYBzNy3ZnCMwuvGJUdu9HznhMvPiQ",
+  "rarity_rank_hrtt": "1757",
+  "rarity_rank_stat": "5058",
+  "name": "Whale 817",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BiH6WursUlMQyHyqa69chE7ohz4alyARFaKYo2jpc4U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 817"
+    }
+  ]
+}

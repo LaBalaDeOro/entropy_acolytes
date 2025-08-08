@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXRoqJMX8u2g7fAxpSN4dkK1tASABEsZbSQQhc87wa",
+  "metadata_uri": "https://arweave.net/PoB73n45HNafFeX-YizZH_iZbABn5lnmqEGqvrZc3xE",
+  "rarity_rank_hrtt": "3459",
+  "rarity_rank_stat": "3477",
+  "name": "Snake 493",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pxGI6LOTCggLRB_Sa3ck8nI0j0eUiMoYAjC5PTDZ80o?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2462"
+    }
+  ]
+}

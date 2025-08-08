@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWhYtaghsqvz1LNLQ6A53JpnDdKG9FXqjDSpexshNg",
+  "metadata_uri": "https://arweave.net/9kH9IT4DYx2mSAuo7YHnWZFVcWNPnYlLkWx5g5ib27E",
+  "rarity_rank_hrtt": "9",
+  "rarity_rank_stat": "848",
+  "name": "Snake 297",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/5xCrc6Sl51sYdxE37LIrIBiyGzllwO1WL0XCxlrXZy8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Snake Tongue"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1481"
+    }
+  ]
+}

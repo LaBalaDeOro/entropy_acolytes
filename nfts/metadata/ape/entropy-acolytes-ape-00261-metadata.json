@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGrEJxP6NRzsBrFy1NBvwoTFgiETHAVk6xSxo3y2MB",
+  "metadata_uri": "https://arweave.net/9oogA44nJ4zk7SiTGAU1pZDWiulbTmC1F7OLR_EPq9U",
+  "rarity_rank_hrtt": "1417",
+  "rarity_rank_stat": "150",
+  "name": "Ape 261",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/exvRJsN64wjyrcdBTC77ukNhW_deH0hL8dL86Fx4mRg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 435"
+    }
+  ]
+}

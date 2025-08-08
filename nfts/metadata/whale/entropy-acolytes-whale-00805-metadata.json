@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbVYtHU5wQQZs3eyFAjYecMhV4yJxuzkbJ7mx6d3n2",
+  "metadata_uri": "https://arweave.net/6kihSlW2iZZjnOuik79Hw6XGwDaUMRH1PbjEFMV7h1I",
+  "rarity_rank_hrtt": "337",
+  "rarity_rank_stat": "4001",
+  "name": "Whale 805",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/2lwOD9gx-ufvIZmNq0RRbGanppGMabl7wQQPEwwo450?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tats"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Big Brain"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 805"
+    }
+  ]
+}

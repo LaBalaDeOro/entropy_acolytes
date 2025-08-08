@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdyiN4L1kcWZ3cwEWfR1TYRNZDaQCXzgRdH54ZUnfm",
+  "metadata_uri": "https://arweave.net/3YkS-X2CTAr6NsujQq95LmKWxTW2OQkhQKvai5cRrds",
+  "rarity_rank_hrtt": "2420",
+  "rarity_rank_stat": "4537",
+  "name": "Whale 1889",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/epOQw3BxCqS-bAtodHyMsiDkhVKDAkMZK3KPG7sdV6k?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1889"
+    }
+  ]
+}

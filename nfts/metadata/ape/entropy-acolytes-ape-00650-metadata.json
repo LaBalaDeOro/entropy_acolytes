@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJUXU9WSTgZvQ4c1RQT78mLgeMNYcGs591wPqoPhBw",
+  "metadata_uri": "https://arweave.net/M8YWYYieauun6Qh1i1IBNyndniPcwuuT9O-AOM1-yBc",
+  "rarity_rank_hrtt": "5624",
+  "rarity_rank_stat": "2144",
+  "name": "Ape 650",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/bN1FuMMHjZlE-K1vcIZXvOX_I9JxUpJfjPlXt_XVzK4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1084"
+    }
+  ]
+}

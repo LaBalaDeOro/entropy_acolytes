@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA9HGMASiqmPvnRP66SkcQLsvoxLWFgLtYeLcCronwr",
+  "metadata_uri": "https://arweave.net/kzDFjpP1d_jbXOiiUSOHjV_rTMdE6dsI77h_QTJkyGA",
+  "rarity_rank_hrtt": "5505",
+  "rarity_rank_stat": "5660",
+  "name": "Whale 3025",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/P2DtOH-be8m0chHZyw5IalA8w_hpL6omz7YDtIiQs9M?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3025"
+    }
+  ]
+}

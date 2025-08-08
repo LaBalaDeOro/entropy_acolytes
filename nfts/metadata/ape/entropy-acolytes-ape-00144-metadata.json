@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAnq4a9eDcLfnrjbMNgrtzyZxZK9KpUzeWEteXARhWj",
+  "metadata_uri": "https://arweave.net/63qpnShX4Cn4v1xVKa8URSLIYH0GsjSas6OPOBJnvv8",
+  "rarity_rank_hrtt": "2201",
+  "rarity_rank_stat": "204",
+  "name": "Ape 144",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/MqLzCUQSlpLxGTSLWcq6vOl5fy-8UyUCmpjuLdpMlYo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 242"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWL6Z96osZwfkXjiKeUGvEG2D41qUKtsPDkKrBHBwh",
+  "metadata_uri": "https://arweave.net/X664LjlutvnpEc6NtWAEFEB8sS7ZUHJuL3g946b3AZg",
+  "rarity_rank_hrtt": "3373",
+  "rarity_rank_stat": "2280",
+  "name": "Snake 209",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZJzRuYV2wPkUyIWlvlGrKXgK3YgUCYo11gEOIb-2yw4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Static"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1041"
+    }
+  ]
+}

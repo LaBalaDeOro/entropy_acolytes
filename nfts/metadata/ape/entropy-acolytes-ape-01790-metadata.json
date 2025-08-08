@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAP8TtX13UWgiNxuKr4yyN6G8ELZwb7UeqSoK3LVApz",
+  "metadata_uri": "https://arweave.net/rXDRjUaXv2WK__vzQ8ClBH76iPwOZFeytIEPVK_loeQ",
+  "rarity_rank_hrtt": "2139",
+  "rarity_rank_stat": "371",
+  "name": "Ape 1790",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DGfoMxJvMO0GDwaQBFv8-9YOEhwhAJXoxXSRmk1rLWo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2984"
+    }
+  ]
+}

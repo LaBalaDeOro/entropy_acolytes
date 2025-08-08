@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPgFPotfdJMm3Yd9jKWDhoe4G9tYZTybJMKU3nY7jM",
+  "metadata_uri": "https://arweave.net/wlhtyiLvZlkLdOvAfanJqtMHIEPu3ha0kFyOotCUp9g",
+  "rarity_rank_hrtt": "5226",
+  "rarity_rank_stat": "4045",
+  "name": "Ape 1886",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BIjRnb5btc86KRWNIpWUqRRrVgHDsXQYIpQ0SrucQuA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Scout"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3148"
+    }
+  ]
+}

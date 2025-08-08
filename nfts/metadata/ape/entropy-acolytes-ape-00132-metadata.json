@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGSDWD1ozCigdoEtbZ6z5sZ95enhcqWs4c6hK7oVkG",
+  "metadata_uri": "https://arweave.net/ycj45_cKroQ4J9jpxEfK1PdyVEF2NdvLxqJRJtjaAz4",
+  "rarity_rank_hrtt": "1860",
+  "rarity_rank_stat": "1195",
+  "name": "Ape 132",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/KWNzf6bGhodI93Mgig3GjWagJt6KhPvkyv_AmBxN4TQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 220"
+    }
+  ]
+}

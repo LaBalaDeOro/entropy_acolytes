@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe2UZD6vgQswVRe27HcqScwnxWnyGWTicKA2bz3vmH",
+  "metadata_uri": "https://arweave.net/KOrI4lLMIKxLLux_pj02oZFQEFc29L0-K8hGhMbznCg",
+  "rarity_rank_hrtt": "2008",
+  "rarity_rank_stat": "2532",
+  "name": "Whale 1924",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/MNrBUc510_r7sHL3bgK5p6YftcPv-Oz4QSsbBk1XnXs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Sombrero"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1924"
+    }
+  ]
+}

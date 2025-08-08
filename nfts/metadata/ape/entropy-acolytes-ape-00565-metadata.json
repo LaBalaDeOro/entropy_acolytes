@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAoHnbcdbDMz36y7AzAtEX9doNpMn4cxuocZnqYHBV9",
+  "metadata_uri": "https://arweave.net/WL5gw-1ha5aRU5d_xBeh_uF5eys0hIWsf9QhwLTDF3w",
+  "rarity_rank_hrtt": "4258",
+  "rarity_rank_stat": "801",
+  "name": "Ape 565",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IBLJq5wjPRYQTy0-1RoIZpdvkbKQFlMNaoZwyTWQLQw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 941"
+    }
+  ]
+}

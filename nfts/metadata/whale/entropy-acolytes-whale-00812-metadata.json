@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3NtoxSnQ9NHVJYsHk7RX3bdovY4eMKGsaqB9bBPAA",
+  "metadata_uri": "https://arweave.net/cNX4AYehsJrUIKX0qRzPd0OfoJPznnyXzK6pTQUceQU",
+  "rarity_rank_hrtt": "9543",
+  "rarity_rank_stat": "9345",
+  "name": "Whale 812",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/GAkHncoEFuVQoXtvkS5CQOO1akJC0s7puocwYxCWed8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 812"
+    }
+  ]
+}

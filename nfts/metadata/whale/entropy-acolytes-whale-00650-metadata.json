@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2ra5W4wx538ZqyysaUyBMKPAamNq95VkL7xN98w6Q",
+  "metadata_uri": "https://arweave.net/do0kzT2a7NgfYIcVB9uU9lpnfku_dYrjwlmx06yDLdw",
+  "rarity_rank_hrtt": "2220",
+  "rarity_rank_stat": "2425",
+  "name": "Whale 650",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/VqsEDj3E_4j0yuzaSPr3pPLx3CAn0mw2WejJ6zRMN0k?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Vigilante"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 650"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "onchain_id": "eAriBFUja2ycW9MXDKgnczz8cCpV5B6UYq6RCaWAQJc",
+  "metadata_uri": "https://arweave.net/P4bYzUzyYA_vfkZwB2s_kW8L7MJyn4Ux0V9AvcgruaE",
+  "rarity_rank_hrtt": "17",
+  "rarity_rank_stat": "1130",
+  "name": "Grail 1",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/EM8u2GURzd3vTzIE_It1cAv6vG8RZsui4JYAuZ1g5ls?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Grail"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Deleter"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Vigilante"
+    }
+  ]
+}

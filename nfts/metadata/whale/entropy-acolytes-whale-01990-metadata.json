@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6cEG3k9pkPpRbiGFsz8CaPZmNw51Ed1buw7KJxiUs",
+  "metadata_uri": "https://arweave.net/zfCo1eefVsjRBDTjjDAPMns9bUQ5Aq23uKgUip5akAs",
+  "rarity_rank_hrtt": "6057",
+  "rarity_rank_stat": "7840",
+  "name": "Whale 1990",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kAtyzaEb58VEp714pC82x22GSIp0-BJMZEY0m-Cmxgc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Prospector"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "POW POW"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1990"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKzTw9dvYyZKSc2Wz8u41WH1JaQJp6HkERvk7Xdfq8",
+  "metadata_uri": "https://arweave.net/ndBMA4SMLWP3zAH-KVIyv9TaY-im2JhM8sJulqxSL84",
+  "rarity_rank_hrtt": "3061",
+  "rarity_rank_stat": "1595",
+  "name": "Ape 987",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/FDw0bgcewPQ1tsoIBomQ7irEU15LR3YJhtzFfanSUcM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1646"
+    }
+  ]
+}

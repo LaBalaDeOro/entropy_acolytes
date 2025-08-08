@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXQxVdywPxdR5fFhXb11gGXXK12BrFrSdREckG9w1S",
+  "metadata_uri": "https://arweave.net/iaG0t97sv94nE0W3eG3Wm8589odEWMjIkdEBOrGgzoY",
+  "rarity_rank_hrtt": "474",
+  "rarity_rank_stat": "612",
+  "name": "Snake 481",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/x6zn2ZelDoPVR4VyxyVv1s-z0p4TiUPEsu8td6fe6v8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chair"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2404"
+    }
+  ]
+}

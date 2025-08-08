@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVQDxCvm6yLZG2SE4GaTgga5byaGwZ2tfLKcB3NUVc",
+  "metadata_uri": "https://arweave.net/6JJ2BHoirKvv5Hgm6Mbfe9c1G3-yfy6bE-3ArO1rnI0",
+  "rarity_rank_hrtt": "1733",
+  "rarity_rank_stat": "2928",
+  "name": "Snake 7",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/anOMYu4XCvAjYzx20ySMwe73K4VnmUMUua8AkMEGvTY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 32"
+    }
+  ]
+}

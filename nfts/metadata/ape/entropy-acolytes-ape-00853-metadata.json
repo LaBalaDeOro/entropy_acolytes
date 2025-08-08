@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAtKv59ENgZhA9YWSxdX3ywMmb2h4FA1osKMGtWetVn",
+  "metadata_uri": "https://arweave.net/FxJKvw3ZDTE-GWvGs7WNK0NjYweXCeHXJOAXCOirbW4",
+  "rarity_rank_hrtt": "3800",
+  "rarity_rank_stat": "3662",
+  "name": "Ape 853",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/zlQs9VlTTpe5p1b9G4tbYgHaym8eyP-voCELpktq7ls?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Scar"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1421"
+    }
+  ]
+}

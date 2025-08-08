@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMCitPATTzonpMEJDhkEU4fbYmC8Fe6NCVF7xPvaA4",
+  "metadata_uri": "https://arweave.net/9oAF4pc2WT6FskxM8EStZqo2vGsEyyKIodb0iT6ztAo",
+  "rarity_rank_hrtt": "840",
+  "rarity_rank_stat": "404",
+  "name": "Ape 1292",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Frpg9vdyBkzaaPYdNH7jrsIXOjUSFidOACt1Ey8PvOE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "ENT Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2153"
+    }
+  ]
+}

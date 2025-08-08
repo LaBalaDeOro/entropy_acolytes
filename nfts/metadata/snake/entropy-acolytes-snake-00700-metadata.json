@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYEHxjRwLGhoiKYU3hmozXWmcMhcLyRJCQuqSwzMSo",
+  "metadata_uri": "https://arweave.net/pUG-kctQgAN84mbfI42ePk_Q46J_Kt8g4oIZ1vRcyzM",
+  "rarity_rank_hrtt": "3688",
+  "rarity_rank_stat": "2108",
+  "name": "Snake 700",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BdqUqxCjXZUw66_JASyS4euKNch24RlC4p0elgXc6d4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3500"
+    }
+  ]
+}

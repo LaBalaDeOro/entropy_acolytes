@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAo87QbRja68nc4tqMRDaHfdDKw52Uij3944j8iamfi",
+  "metadata_uri": "https://arweave.net/Ivww6pYMmBxRFlqfAaBZCiCupF9x7OLDx5sPeSuFvOg",
+  "rarity_rank_hrtt": "5924",
+  "rarity_rank_stat": "898",
+  "name": "Ape 434",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vNNE15nxddZdQNZfzJBsNsFFQ3Ik6FjWQJU4VAFqnb4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 723"
+    }
+  ]
+}

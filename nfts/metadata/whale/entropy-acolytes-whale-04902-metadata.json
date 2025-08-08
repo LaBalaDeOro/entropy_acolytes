@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAE57QywXe8AdXBNGC6k4PrJm1GhS1bcEnbKwDguy3o",
+  "metadata_uri": "https://arweave.net/bYO5ZKwYuSmzpFM5-dZkNZQsI8HogIE2RJd_qK8uNZk",
+  "rarity_rank_hrtt": "406",
+  "rarity_rank_stat": "1129",
+  "name": "Whale 4902",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/cNm3ikiuJsqORZulcsSI1R9vTocKrlBsP9HRUmAy0P4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Durden Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Laser Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4902"
+    }
+  ]
+}

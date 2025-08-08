@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVxt7RNbQEyuZDWQWepHc6ctW3cCGrLiWsJpzQvfGs",
+  "metadata_uri": "https://arweave.net/0-fMz61aNTvQMYeR1vdoQIOvSb5iWeT48jUZIihpwsQ",
+  "rarity_rank_hrtt": "2985",
+  "rarity_rank_stat": "1821",
+  "name": "Snake 138",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HWRouVCyX1eorpWM7QFnTGadwhxkkumBadnk1uHtz9A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Quilt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 688"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAoTG9psicz5bta3UUgNDKeAN781Mj5sntiE7Ho31pV",
+  "metadata_uri": "https://arweave.net/ul3KMQth8OsaA-HBMfK7vSr-_Vw18GVD8V1AsP2UM_c",
+  "rarity_rank_hrtt": "1635",
+  "rarity_rank_stat": "652",
+  "name": "Ape 747",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/rl77nSWMnxB2OHXNb-mG34mWsqc-JybUXw10Tl73RYM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1246"
+    }
+  ]
+}

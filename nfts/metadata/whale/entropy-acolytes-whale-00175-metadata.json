@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1URd49CqsTwXeXJjespxmsfjSDxE4SUnEyexasZDX",
+  "metadata_uri": "https://arweave.net/mpa_gIY5tCvpXK9F8vBjB65S9k81kYaXZFKWXfEOCc0",
+  "rarity_rank_hrtt": "3167",
+  "rarity_rank_stat": "6118",
+  "name": "Whale 175",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/b8f3w2t7UR_Dm8xNX3fDqYe54-dGjD4ZkyqKMTb7UvE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 175"
+    }
+  ]
+}

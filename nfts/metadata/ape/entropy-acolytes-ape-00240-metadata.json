@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGoEMf8YdYZyE8zY9Xr1RAHPzi6WY9ShzMDfaehgGA",
+  "metadata_uri": "https://arweave.net/8vZOwm4zE_lwZMFRZd3xO8EdDTWU3JiY-nTYJvz-KWQ",
+  "rarity_rank_hrtt": "5414",
+  "rarity_rank_stat": "1697",
+  "name": "Ape 240",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/F_1lYQhuAvjZnhYlwd4oI03cBA6rcApPNAC_rqeuO7s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 400"
+    }
+  ]
+}

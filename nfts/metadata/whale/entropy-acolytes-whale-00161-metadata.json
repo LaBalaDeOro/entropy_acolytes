@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1Tmcg7prXPV6A4NrMWFD6akHqGLAPcYcwFXr3JYyr",
+  "metadata_uri": "https://arweave.net/VVckkMIN83uQbkg7oH0KBKU0abV06lkZQrFLaUv3oXk",
+  "rarity_rank_hrtt": "1729",
+  "rarity_rank_stat": "4697",
+  "name": "Whale 161",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/OkPEHIeAjvhWKLdT_OYWuc8w1CvEDrzBpzwmzpiNUKY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 161"
+    }
+  ]
+}

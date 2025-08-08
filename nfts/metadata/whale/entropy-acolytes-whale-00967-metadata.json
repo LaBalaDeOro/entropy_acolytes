@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAbpu5PD83xv5mmbxMQh45vHw7fm3Uzo9kDm45fUjfw",
+  "metadata_uri": "https://arweave.net/Wa2Ydamw5ccOQTG6n-IupRM5FgWl108lnUFhLk9v34I",
+  "rarity_rank_hrtt": "4314",
+  "rarity_rank_stat": "1805",
+  "name": "Whale 967",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pxQS2udmPWc8er2pH3CZk_twwV6qJqVr9EgHcPtr1JM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 967"
+    }
+  ]
+}

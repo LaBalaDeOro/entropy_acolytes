@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAnmgy4tUUSe6DAGudhdykvDbS6srN2Nf5HJeLnaj9k",
+  "metadata_uri": "https://arweave.net/UCcY3_hWAG7oe5xC7jEiaAe7hU1zZTCvyvM3PSZnn8M",
+  "rarity_rank_hrtt": "350",
+  "rarity_rank_stat": "198",
+  "name": "Ape 47",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/puSN54SwZfEHx4Xwlyjs1ijNb_BCDFQiIou8qhCyWvg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Goat"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 78"
+    }
+  ]
+}

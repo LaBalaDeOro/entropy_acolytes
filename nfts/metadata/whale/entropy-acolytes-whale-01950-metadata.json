@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe5bZbwBa1JGjbRuvLLgbQNeRVkhmT6wt65Fa7FkVz",
+  "metadata_uri": "https://arweave.net/fkH_wFiUkhEKI_Mw-fDbOADxsReRuS3hneIzg-wGkn0",
+  "rarity_rank_hrtt": "4668",
+  "rarity_rank_stat": "5845",
+  "name": "Whale 1950",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/yakteNtBiHuuXHV0OPZgsGLb7no435n4IIRkLNxcvN8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Whalenciaga"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1950"
+    }
+  ]
+}

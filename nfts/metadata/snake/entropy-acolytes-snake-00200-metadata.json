@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWFrxPCpTNXPn73A7eXLZoZwvuuRz5EoPBac9S7H4M",
+  "metadata_uri": "https://arweave.net/0JZ-st5kxZ0SLjPIPBMmdhHtrGhRhGZmvBwc0umxqPY",
+  "rarity_rank_hrtt": "3907",
+  "rarity_rank_stat": "3224",
+  "name": "Snake 200",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/odC_27lfIyTo1xL0IApfHBP3Fig6RQ2qdNFY7w7zwKM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 999"
+    }
+  ]
+}

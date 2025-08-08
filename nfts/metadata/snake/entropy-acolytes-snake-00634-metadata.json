@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXyRVZQHWrCczfYnYTu3Dwxh8YDNWhNxN5azzxgAYQ",
+  "metadata_uri": "https://arweave.net/U4eDwDRKOwNraUu32hQrB4KARXg0uikBGX_lSjSkQYI",
+  "rarity_rank_hrtt": "6974",
+  "rarity_rank_stat": "8200",
+  "name": "Snake 634",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/jCtJiD7X5aowrjlw9dzbByaKs_vmtFRdIya7G0yFJtk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3168"
+    }
+  ]
+}

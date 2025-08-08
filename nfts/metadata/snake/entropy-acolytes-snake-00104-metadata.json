@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVrboGCH8gbFLmGvg4AyavqtgMe35XaQv6P1TtnQvT",
+  "metadata_uri": "https://arweave.net/gUismoRfyeUcnQ8lSwvoSGjEK5fWoH1Nn4647zJ0X3I",
+  "rarity_rank_hrtt": "193",
+  "rarity_rank_stat": "611",
+  "name": "Snake 104",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Dho0Juiy9gRi2Dj2K1dJnx23Ctg8i1jMxBdqVU-xXVs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gap Jacket"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Firebreath"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 519"
+    }
+  ]
+}

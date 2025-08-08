@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHCLarMKUC22dUxhAC5FRGgedgxWegcZJMU81yhgGQ",
+  "metadata_uri": "https://arweave.net/cFGTTKMbkiAEHbZW_mPMRMXzO_B7SD4HddiD7fFikbk",
+  "rarity_rank_hrtt": "5652",
+  "rarity_rank_stat": "2952",
+  "name": "Ape 360",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/WTEmuEr47F5Jg1dKk2NgQbnjRijUzfcgLMg_erq3nBM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 600"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAb4xgwavPHtduAWRYBjcWTPg2aJ8rbFQjkzq6oy8wR",
+  "metadata_uri": "https://arweave.net/-NCM5Tq2Ctv89_AKMP2lhEL3vV1uAhEMzaI7r0smyfI",
+  "rarity_rank_hrtt": "7899",
+  "rarity_rank_stat": "7091",
+  "name": "Whale 624",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hVk4B_Wdr8WqmhBLbvjJLMsgutnZgK_hrr0tOrW6Iu8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 624"
+    }
+  ]
+}

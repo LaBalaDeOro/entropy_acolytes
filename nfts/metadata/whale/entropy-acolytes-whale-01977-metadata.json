@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6aWCXac2Co4Mn6yMbJQcd4WVRmV6Rjh2durM5poVu",
+  "metadata_uri": "https://arweave.net/xr3enHxndAP774fe3EDhSdnF6rlPWdBRa2_-vnsjPi8",
+  "rarity_rank_hrtt": "1530",
+  "rarity_rank_stat": "7064",
+  "name": "Whale 1977",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kCvxtuwyaJaAaqgwSBEyaU5t6cQpFaKShYddc4ODsUs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "HNT Maxi"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1977"
+    }
+  ]
+}

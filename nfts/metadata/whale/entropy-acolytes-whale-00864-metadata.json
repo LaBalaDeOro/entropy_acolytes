@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3Yp9q4ydYUN9Ep5aiL14T8NjpynVUmr6oyfNJQkYH",
+  "metadata_uri": "https://arweave.net/qeOTjRpzm1bMVPWupmtMz5fyjh0wzdf6TGoS5b9xlMI",
+  "rarity_rank_hrtt": "3236",
+  "rarity_rank_stat": "4278",
+  "name": "Whale 864",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZkiLU2esYpCRfyVhXGUMMXqxIM9qRMLgQAxfBJBodY4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 864"
+    }
+  ]
+}

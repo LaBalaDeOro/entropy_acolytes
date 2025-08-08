@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMfkTNKUPBzcZ2yysSZQP1sPcryjvA3sBBQ4h6XfzH",
+  "metadata_uri": "https://arweave.net/XgIDlyhGBjGx_yrDrSD3NL8rKgkk9YsmpYznZ0IEFdI",
+  "rarity_rank_hrtt": "4400",
+  "rarity_rank_stat": "1196",
+  "name": "Ape 1414",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dRJNXnC1Q1AWsWFNAEB4wqt9q4WwOzXNPO2pkZQkVYk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2357"
+    }
+  ]
+}

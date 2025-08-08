@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKomddrxxk2NZp3GvoW97xVtWASdf9gNi39s9KJqyt",
+  "metadata_uri": "https://arweave.net/T_eDw2BBh2EYLNH5YwJ-MLcQSbE382_X6Zc8WKzdcrA",
+  "rarity_rank_hrtt": "738",
+  "rarity_rank_stat": "1515",
+  "name": "Ape 941",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/qcuWEht7Hp_kJZCs5zwPIyEeszU3dI_a--0O7m-oMJ8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1568"
+    }
+  ]
+}

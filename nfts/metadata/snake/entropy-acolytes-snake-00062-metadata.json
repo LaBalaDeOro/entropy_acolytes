@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVe4ycDvGfBK6LZ3edQnr5RnJ46Zes86DXr81teYbu",
+  "metadata_uri": "https://arweave.net/Jpx3D3lkq9wsLaXM3u4tTouJ8ximcLYwKit9qBUo0Do",
+  "rarity_rank_hrtt": "1023",
+  "rarity_rank_stat": "3536",
+  "name": "Snake 62",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/krejOdnqVFLeI0WsKXXl_VUVxCO7tSaxzO39zuV3Dmk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Coral"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Prospector"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 308"
+    }
+  ]
+}

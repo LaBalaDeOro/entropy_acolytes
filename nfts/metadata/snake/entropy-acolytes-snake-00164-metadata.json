@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAW6RVj8Emsa8J4XKAazKbNSXZS9Qd3rrGQgNbMZcW8",
+  "metadata_uri": "https://arweave.net/O7ndo4Pa7wloTseWF-VuI9vxctk9gXztON8iKQgUyKk",
+  "rarity_rank_hrtt": "5643",
+  "rarity_rank_stat": "4402",
+  "name": "Snake 164",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_jbiW7CVz5X_fY1Bqdt2Hd1sVhJuwckD-4yXJn1ir_w?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Racing Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 818"
+    }
+  ]
+}

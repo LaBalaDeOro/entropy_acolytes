@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVX3Suf14WpYctGQyCX93AYSqyrYBiMqEWSFCwfNhL",
+  "metadata_uri": "https://arweave.net/jlgZkGxb-l4QfrKyIW-D2XysLy_Tm9mXPxbJx1-oQXk",
+  "rarity_rank_hrtt": "1268",
+  "rarity_rank_stat": "1265",
+  "name": "Snake 32",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HP3x2x-Dq8fFikkELXROjyJgbIxfK7TLIzGZaIQEqpM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 161"
+    }
+  ]
+}

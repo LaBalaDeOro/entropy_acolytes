@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAevRi1R2Yv2VzzQw2adP5MNjmxidEsHBgMznNoy3FV",
+  "metadata_uri": "https://arweave.net/EkpaWd0PT9vNx9gIWre4WUq_GuL3cPaxjJTPXIVtC3U",
+  "rarity_rank_hrtt": "1061",
+  "rarity_rank_stat": "1912",
+  "name": "Whale 2314",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/94rn8ytvzdWx8Ap0RwKibTOxkSlt9segtU03TzXu-1E?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fight Club"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Cowboy"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2314"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAkpcG8MgnTmFAvRaJnMwR3prbuyPpxQwgMNtYjdJfF",
+  "metadata_uri": "https://arweave.net/VJHp6Y40rpKMhvYBbvYWutzVGtBB-yEUHUQrKCQbSTQ",
+  "rarity_rank_hrtt": "3831",
+  "rarity_rank_stat": "3285",
+  "name": "Whale 4777",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/w93eG5j-3YOhfYPEG1bcQI3yygRuZLqJd9N1Ypp1MfM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4777"
+    }
+  ]
+}

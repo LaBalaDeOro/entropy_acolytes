@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3FCjy2fEHJY8QKjrQUkpQnFFK2DzfdAqQXf2iQHL1",
+  "metadata_uri": "https://arweave.net/ns2mAhxQ4_WWzFHID5o9dZEpwt3JV8cRp5sdqObIBK0",
+  "rarity_rank_hrtt": "6064",
+  "rarity_rank_stat": "7380",
+  "name": "Whale 770",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Vydbzaxg0RISLxm1g29rnapFNGc3F-g821JAcQYKU2s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 770"
+    }
+  ]
+}

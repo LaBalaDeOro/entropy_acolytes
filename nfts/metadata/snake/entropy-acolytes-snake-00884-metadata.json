@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYvryJtC7aPMmbsSN8gLWzb5GbG3KDZkNCna3AFfuU",
+  "metadata_uri": "https://arweave.net/ryvD5DeVKu2Rfxx3XvWJOHomEe97HOlJgdEKRvI1OWw",
+  "rarity_rank_hrtt": "1350",
+  "rarity_rank_stat": "536",
+  "name": "Snake 884",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fT01KiICLlUNyDl0hioInz2hk0kQZ-cI5J_v1Q9dALs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Vigilante"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4416"
+    }
+  ]
+}

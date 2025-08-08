@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAeDQnVizfRxaDa9ffogD5d4nJox7R25hdaZ6PsiqnG",
+  "metadata_uri": "https://arweave.net/reSKyL1PNTIsNtzb7-HmCfpeBfWB0ekJflll3eE5zAs",
+  "rarity_rank_hrtt": "8462",
+  "rarity_rank_stat": "6328",
+  "name": "Whale 2003",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pyv8LBE3Cbrg0l4wyVlpJ50R2yzvTspzk07E3XvCxCI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2003"
+    }
+  ]
+}

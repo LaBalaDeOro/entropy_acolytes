@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQEYwRPcpKkexujjbeGWFHcGwaFAMZN58Mqy3p4bCz",
+  "metadata_uri": "https://arweave.net/0LBOJlQ0Q-5ooVoZ8u7JQJxdTBF4v8v22om4uijpdLw",
+  "rarity_rank_hrtt": "4549",
+  "rarity_rank_stat": "1332",
+  "name": "Ape 2007",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IgLIl9D2FYg6mnX-3nDaKXy2XYNxxMy3SbbtRqRT-pc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Selleck"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3350"
+    }
+  ]
+}

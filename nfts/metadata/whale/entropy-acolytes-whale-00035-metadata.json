@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA16psWbFVsUNufmT5ABxZzyRcAMLwAYE9gawa6gUmR",
+  "metadata_uri": "https://arweave.net/IowvLls99emLFfc4j_k83Q2pd6jCtBenY-3XHPo_mEQ",
+  "rarity_rank_hrtt": "1478",
+  "rarity_rank_stat": "2667",
+  "name": "Whale 35",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Ayd4nrP_hjTl1iFsowOmWJ9rAIsC3F9VAOVJ1Kt__24?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Varsity"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 35"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJn4VXY4eFMZau41DPeEovevENpHhJgA1Y2hPTY68E",
+  "metadata_uri": "https://arweave.net/y-Hd1tvL1CW-_kEpGYCLd7hRAacR6mZoCUvKGP89BHw",
+  "rarity_rank_hrtt": "6507",
+  "rarity_rank_stat": "3563",
+  "name": "Ape 710",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/OsKE67puYITPK__26WnG16olWohZlbPARuGWoM_Fv9g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1186"
+    }
+  ]
+}

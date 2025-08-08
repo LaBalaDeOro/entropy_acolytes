@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArRunEmrNUt9fqSYbkLcCJag3Hb2g1zgxZuxUNyzXN",
+  "metadata_uri": "https://arweave.net/U22ZQOIexulVmnO-s71MytOZoB3o6cLzbEWOTHz3H2U",
+  "rarity_rank_hrtt": "4290",
+  "rarity_rank_stat": "2734",
+  "name": "Snake 819",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/2EQUp4Bcsh81YwNfqbFf_wVpdzHqtJ7I5zVxt46BKVI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "CWM Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4093"
+    }
+  ]
+}

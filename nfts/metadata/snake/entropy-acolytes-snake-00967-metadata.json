@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZCutDfwChrSLHuhesyrBWBocSEEzWwXLk5cztLNvn",
+  "metadata_uri": "https://arweave.net/H0TShvxPIU2h9XmfwgRzPurEiIO0IYC5iCWnRvsBzyc",
+  "rarity_rank_hrtt": "3415",
+  "rarity_rank_stat": "3321",
+  "name": "Snake 967",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vKANroHfJ1Li5SYkbl1NOZGwdhWXwXJLZHHPvjqrd7Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "POW POW"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4835"
+    }
+  ]
+}

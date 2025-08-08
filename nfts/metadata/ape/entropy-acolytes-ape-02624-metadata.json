@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eASaykS2FskNo817gAiydJBPP6dgyCViLu9abWCgmSf",
+  "metadata_uri": "https://arweave.net/kyo9K6iRrw8FgBsgnzQzyqzMOFaF0sIMR9U7H3ovQFc",
+  "rarity_rank_hrtt": "1299",
+  "rarity_rank_stat": "97",
+  "name": "Ape 2624",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TtwXf15ZY_itoJ9-xCml_9weeZaIkgGTFB_UfqlYUro?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "VR"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4375"
+    }
+  ]
+}

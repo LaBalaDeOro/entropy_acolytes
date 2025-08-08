@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJk2S8GJzijBk67jidRMosBb8zjEm5AYFtsggWyGuK",
+  "metadata_uri": "https://arweave.net/F_oeO9qPfW84syKi6j39JKheOz5DTsI_yjL2mG47bao",
+  "rarity_rank_hrtt": "483",
+  "rarity_rank_stat": "59",
+  "name": "Ape 702",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DUjbijcgxK8RNiLgWfS0LRSqgufsrSMIz0CKptAm7Ew?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "ENT Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Sombrero"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1170"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKp61DwYw2VcBQNpyF1K7dCWax45xT8wCDnnJLqxao",
+  "metadata_uri": "https://arweave.net/2GLbGzlrwfn3FfdxmwR5AtWP0CJ38vR3QFzr6k8pUfs",
+  "rarity_rank_hrtt": "4132",
+  "rarity_rank_stat": "1283",
+  "name": "Ape 944",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CDEiljbOYPymGDzktnlj7nUth4LGuDoVbnaiq2b9fzk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Selleck"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1573"
+    }
+  ]
+}

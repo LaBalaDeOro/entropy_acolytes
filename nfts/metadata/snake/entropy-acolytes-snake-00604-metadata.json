@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXrQgM3jQVavsv6azofWoWqUCpqMTzizWDhk9uUmLy",
+  "metadata_uri": "https://arweave.net/bcVIEu_ddEmfqiM60Ed5INVBNxGODaQDpIaj_e04Kys",
+  "rarity_rank_hrtt": "7232",
+  "rarity_rank_stat": "7460",
+  "name": "Snake 604",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/3Db31C6dLNnzC_ddI5sbpeYvLIoKr48arVg-VZKsYkI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3016"
+    }
+  ]
+}

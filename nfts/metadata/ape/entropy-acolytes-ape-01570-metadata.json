@@ -1,0 +1,50 @@
+{
+  "oro_notes": "Manually created on 02025-07-26 ~18:10 using Magic Eden (image) and Tensor listings",
+  "onchain_id": "eANLtnt7JhD7zrThhWg7xR3WRYRjNPUGg9Jm6sLEUNx",
+  "metadata_uri": "https://arweave.net/6H-iDrLUzFLGBd8wUsnnSankhyQVE36aO5UkQ8lLeII",
+  "rarity_rank_hrtt": "3999",
+  "rarity_rank_stat": "3999",
+  "name": "Ape 1570",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lgp72IBY6mc7E3BRTbNqBBxpVo220pahSksKGXwhVqE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gap Jacket"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2617"
+    }
+  ]
+}

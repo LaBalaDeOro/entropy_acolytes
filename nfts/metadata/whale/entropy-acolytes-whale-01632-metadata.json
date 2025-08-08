@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5dZye7qFMQAKKaCdQcuCpCtmob53jyas45Lg8iWvA",
+  "metadata_uri": "https://arweave.net/cQlCmnMJh5am4E955sNS4vyHnhLr66sMIlvLXKDuir8",
+  "rarity_rank_hrtt": "522",
+  "rarity_rank_stat": "1620",
+  "name": "Whale 1632",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/QHn3Rkv5W8CDA-VFRnFsshPA56fJe0PpJKOjW1hshZI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "HNT Maxi"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1632"
+    }
+  ]
+}

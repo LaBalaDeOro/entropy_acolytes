@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbtMSXMKUA4Kac6Qnf8T6iBphW1GY1fNZBH84FE9Q9",
+  "metadata_uri": "https://arweave.net/gkHS2Cm4sVG1QuF7nIF2N0xc8dxdlAc-CGYAXHbDk2Q",
+  "rarity_rank_hrtt": "3081",
+  "rarity_rank_stat": "6163",
+  "name": "Whale 990",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/x6CPSlOeV2coRnjj0u2wL3M_46_DBxMW6zFdMxaIsqk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headband"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 990"
+    }
+  ]
+}

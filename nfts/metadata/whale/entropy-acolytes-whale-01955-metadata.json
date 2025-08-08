@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6VjAF76UamkttFBagnKXqW4m6RGnPM5QnaBUskb13",
+  "metadata_uri": "https://arweave.net/X5G4a7EW23wQ1qESzXc2NP6OuXuLcUxz224svEdLZpM",
+  "rarity_rank_hrtt": "7583",
+  "rarity_rank_stat": "6573",
+  "name": "Whale 1955",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/VPqoNA9dE18rGtzbgnNeJBnp2G-tcQ6yuBf1GnknOng?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1955"
+    }
+  ]
+}

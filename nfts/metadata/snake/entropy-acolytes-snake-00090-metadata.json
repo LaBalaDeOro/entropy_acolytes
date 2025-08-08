@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVoA9Gy5NP3nA6SsWRQzR2CTbzZoXFE9mEzPHz8J1k",
+  "metadata_uri": "https://arweave.net/2ST-1Vv387ZchsakmX-hDxOxR2t5GCmkY9RIQ7tEEjA",
+  "rarity_rank_hrtt": "6022",
+  "rarity_rank_stat": "4037",
+  "name": "Snake 90",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/eNSLTIemhEs4TThD_EuPP67e1kDUdUijMvi_F2926yk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pale"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 450"
+    }
+  ]
+}

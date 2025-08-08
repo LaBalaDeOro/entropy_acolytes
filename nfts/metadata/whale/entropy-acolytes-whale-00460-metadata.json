@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2MBsCuRASQjzHYQpQgWgHTpCGm5svKAWuvPARhaTf",
+  "metadata_uri": "https://arweave.net/VOyrph9eS74drNfRoX6DxkhtKlVBlIht2Rym2ybU4bg",
+  "rarity_rank_hrtt": "515",
+  "rarity_rank_stat": "2043",
+  "name": "Whale 460",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/a13lFB8_p6D17yU0PeDKvnby1VCbiUJUtmTrD3utNXc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Horns"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 460"
+    }
+  ]
+}

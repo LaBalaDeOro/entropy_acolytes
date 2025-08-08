@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5zwbcrQgjXqNXiL3YA4WcwX43BrQT8tLLF81R9EBy",
+  "metadata_uri": "https://arweave.net/QYaRbkAn1JhEPmp-U65d6vyuCm4KfuJnQTDNw_Cmlx4",
+  "rarity_rank_hrtt": "1701",
+  "rarity_rank_stat": "1245",
+  "name": "Whale 1760",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/3Cegfyh9AdEewazZ4JvjlSHNFV2izhtefUjbhaazu28?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Laser"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1760"
+    }
+  ]
+}

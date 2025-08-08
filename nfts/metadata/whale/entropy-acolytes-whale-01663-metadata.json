@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5gu5NXKujgz8upnNRxEp3xZicVscsMuSXVGSj3QiA",
+  "metadata_uri": "https://arweave.net/jfcEqSrIuiAoEyh7jzpPz2GIoY4sqbX3ZdOIZVu6g9A",
+  "rarity_rank_hrtt": "7793",
+  "rarity_rank_stat": "7657",
+  "name": "Whale 1663",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CsXMJ7Ld2LoimdVspphJiwceJQEVJBxcASA32OqnE5g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1663"
+    }
+  ]
+}

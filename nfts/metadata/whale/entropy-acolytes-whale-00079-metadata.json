@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAZuBKmjCaqPeRC6LbzyBXHcXwKqaDMYLPwQeLFvHwB",
+  "metadata_uri": "https://arweave.net/S-4pbm2SsOttXERe05SceIOD153-rX3jsw9KbrxuCbY",
+  "rarity_rank_hrtt": "1611",
+  "rarity_rank_stat": "764",
+  "name": "Whale 79",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BrpoAgdNd9eqcUB9FPZoFIg75R3OjfCFYKWed9aqUeQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Tinfoil"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 79"
+    }
+  ]
+}

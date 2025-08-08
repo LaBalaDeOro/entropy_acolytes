@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZu6Z8EiYdwfbwy5dYosCKJzDACZC4TNpgjE93b7JE",
+  "metadata_uri": "https://arweave.net/yRYFZ7U58q7Z7UvQB7jUUtk-ojmHqr7HUktpnL08XZI",
+  "rarity_rank_hrtt": "413",
+  "rarity_rank_stat": "2229",
+  "name": "Whale 78",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hAPF4vlpIpzoyBRtZDivfv4fNY_LB_N8e-_5EYX8kCM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Goat"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 78"
+    }
+  ]
+}

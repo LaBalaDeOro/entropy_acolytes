@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA79KH14wiEuasoP8bcjQGEvDdNNq3BXUjcAvPJedJJ",
+  "metadata_uri": "https://arweave.net/vc0P_7Zv-4rM3O1L1NZdJDKLA-5bfzs3kTkCGrQYGXw",
+  "rarity_rank_hrtt": "5656",
+  "rarity_rank_stat": "8185",
+  "name": "Whale 2188",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/P3YTSe1xqGuq7EAKI12bLKtOKqbb1SeVnKiT6El1RbE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2188"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXvJq2G2Zz1zPb1uWXfQoMyp43prx6Vm6Kr8WncntH",
+  "metadata_uri": "https://arweave.net/7WbCRYsHE99EnGiA-W6ELSHHs8dMZKcr5GN3qkDMLkc",
+  "rarity_rank_hrtt": "8406",
+  "rarity_rank_stat": "6047",
+  "name": "Snake 620",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/cRr3E1KyK8lHUfFJogVG5_nEuARnXXbQyAVNaG3QSGc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3096"
+    }
+  ]
+}

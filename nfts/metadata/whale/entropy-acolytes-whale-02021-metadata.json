@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6f9A9APQhz2ALLEvS38qB3hBM6GeqyHEVDZT9auVz",
+  "metadata_uri": "https://arweave.net/gNtQ-J9LYnP1iJpd64fWcYruyF2lhrI-fq2zAMcSSXs",
+  "rarity_rank_hrtt": "9577",
+  "rarity_rank_stat": "9387",
+  "name": "Whale 2021",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HyqVhdZhB7vYYeK2E1LDJLYXLvRnw9KAZeZ1lY3siso?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2021"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArkeBrm876nEkER6q8mJ2cZDVfSirbobU4pjFfyaCj",
+  "metadata_uri": "https://arweave.net/TvoQocAgr9XHOGtp6mgLOGlolu4h6j9FXCEZhtvVuVc",
+  "rarity_rank_hrtt": "6359",
+  "rarity_rank_stat": "9072",
+  "name": "Whale 62",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HmfAg1RnGBTorLAEd2Iz6IVmOrpd3hszFh2ESxB9rEA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 62"
+    }
+  ]
+}

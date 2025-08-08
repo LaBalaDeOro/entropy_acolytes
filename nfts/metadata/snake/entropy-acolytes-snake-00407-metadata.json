@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAqyJjy5Y1QnEDNtazndCFC5r9u78mrQmbXVYrdUT6F",
+  "metadata_uri": "https://arweave.net/8qYqcDdiGhk5jcqazE5j-UjMTR9NOc4nevz6n243wU4",
+  "rarity_rank_hrtt": "3310",
+  "rarity_rank_stat": "586",
+  "name": "Snake 407",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/w4orpMzCWc5XBKTc_OVW5HP22QPnhUTXaWzSe6qidPs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2032"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eANkYigH1XYDXDTYjd6DDZfrW9vVVKsrfgMaHfWWyKy",
+  "metadata_uri": "https://arweave.net/gx6VT7sKNRGoVbofJfgDRJCpWgbeASbHQDmkeXVd3no",
+  "rarity_rank_hrtt": "5564",
+  "rarity_rank_stat": "2437",
+  "name": "Ape 1689",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/1gwptkj9kZKy74oJ1j3jYUN6mkKuji4Yk_vN_VjF6Mk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2815"
+    }
+  ]
+}

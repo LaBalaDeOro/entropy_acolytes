@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAeE31i5QNkbGUgnUnuK1PjYvXLu8wspZeuhPxJBysU",
+  "metadata_uri": "https://arweave.net/sMx_Kx9c_Ez2DKb_LGkWCFgRsa2ZD-fVgbJ3PtTm7gI",
+  "rarity_rank_hrtt": "7452",
+  "rarity_rank_stat": "4148",
+  "name": "Whale 2010",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dsMJv1Dj-fnFGCdLFQSHeAJaC5qxctGkPjvdpDQN8no?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2010"
+    }
+  ]
+}

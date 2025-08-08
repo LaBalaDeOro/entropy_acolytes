@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMQjd5cv7jP2tbvgsWwcv7N9Aug3dvg7rXki3dsrLp",
+  "metadata_uri": "https://arweave.net/cShaxQiglGRo0BQbIGm0-x993XVnzkYL8TzwsO7lp6w",
+  "rarity_rank_hrtt": "1888",
+  "rarity_rank_stat": "219",
+  "name": "Ape 1344",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/145LFA6os3C7DQy835zfjr0efRnJt4UU4IQ0Puyb_to?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2240"
+    }
+  ]
+}

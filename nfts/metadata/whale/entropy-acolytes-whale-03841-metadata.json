@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAiemH5DSn6FAxRndaNeZPRfgYf61y6fdro4WWwtfUT",
+  "metadata_uri": "https://arweave.net/fJlT7Pt2FLFtuC24ZECyBnIReXEgCoOTvba4DbC8pgQ",
+  "rarity_rank_hrtt": "8763",
+  "rarity_rank_stat": "8119",
+  "name": "Whale 3841",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/SjU2k6ksS9z0BJ9TNyQmswiHXISPov1QjEadfD3l4Vg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3841"
+    }
+  ]
+}

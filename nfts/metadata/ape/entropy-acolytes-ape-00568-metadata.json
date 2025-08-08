@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJBxSFzWYwgJDwceaMQK89tHiGDZzeTrQxXDjKSxSt",
+  "metadata_uri": "https://arweave.net/JblFjKZq_nGl-lOJMNsfyxPkHbNCr253XztAFl10FGc",
+  "rarity_rank_hrtt": "813",
+  "rarity_rank_stat": "306",
+  "name": "Ape 568",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/zl_p-e4Shj00Tha0KP6QlsA_uWdWJsHNImp-GIHpp7A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Masked"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Mask"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 946"
+    }
+  ]
+}

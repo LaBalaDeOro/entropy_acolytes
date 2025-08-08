@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAriWWmBkYhFKogPUW5P7u3Bj2oUSBQqqSwJxFC6Axt",
+  "metadata_uri": "https://arweave.net/Tn7eKpLwg2j76KhuPWPcEgPCFnd81fr-Fqeo4N5IPeA",
+  "rarity_rank_hrtt": "3",
+  "rarity_rank_stat": "2",
+  "name": "Grail 3",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/N0VscodIDTAIPENktLSG5xEtAHQY1T0XAMgKKeQ2G0g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Grail"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Vomit"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Vigilante"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chair"
+    }
+  ]
+}

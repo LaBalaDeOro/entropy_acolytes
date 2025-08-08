@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJSYm1NLK1LoG8ZbubkpjaMUkDEe1rD2CN68gaXXny",
+  "metadata_uri": "https://arweave.net/ClfHiueIMffUmPGT-QmpSVbzpJeRHRiwe6bO2nu3jBU",
+  "rarity_rank_hrtt": "4129",
+  "rarity_rank_stat": "3848",
+  "name": "Ape 636",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/xlnZX4xzxfazeZi-k7srplsml_Onu63lpNXGmYfHi3Q?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1060"
+    }
+  ]
+}

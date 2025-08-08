@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3XttuBzK5uKU6w5cnB7XWPdGTgLCUumtQgfkZwMvt",
+  "metadata_uri": "https://arweave.net/eMFI583aTbi-bl8Rrq3ARydB-9kcZGSokX-PbBquYpg",
+  "rarity_rank_hrtt": "2131",
+  "rarity_rank_stat": "2321",
+  "name": "Whale 859",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/w4XIktM2sBdVPXfJkTOS_5G61u_fmMie1i6xD889h1U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 859"
+    }
+  ]
+}

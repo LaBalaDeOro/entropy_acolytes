@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAD3HVcPBVuNa9ZdqKVTYhdQE765kkuegZsagCoMZxE",
+  "metadata_uri": "https://arweave.net/iHlNffLOPlzUXLJxXSwPHfAHguDFTldCeqmvY990vFo",
+  "rarity_rank_hrtt": "5539",
+  "rarity_rank_stat": "5538",
+  "name": "Whale 4512",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/LSd7R__yRjFj0Vw7cTWKLCEHIo7Pw6Nrqypcxo_Maoo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4512"
+    }
+  ]
+}

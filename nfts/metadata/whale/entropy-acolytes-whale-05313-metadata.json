@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAt27HodGfwjSsqrUN77y6Cj5JiVY7hxGa4uTVs4MWu",
+  "metadata_uri": "https://arweave.net/hgO5c9u0i5nf7apfPBsFMFFWugNSvfFj68yjgi0xHMk",
+  "rarity_rank_hrtt": "5363",
+  "rarity_rank_stat": "8814",
+  "name": "Whale 5313",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/s-qAzA3WwPvw0k8RUJlCMb7KrLUceuQgAfjjhtYGb1I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5313"
+    }
+  ]
+}

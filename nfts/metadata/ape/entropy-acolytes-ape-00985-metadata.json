@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKygwB8rjkwPGT4PEq7DSUNDjoSFYvmzNmS2GkAxVp",
+  "metadata_uri": "https://arweave.net/uH2dyt6BnawZMPxAxL_BhOO14SCJnopZmHHmOz8rHPU",
+  "rarity_rank_hrtt": "5386",
+  "rarity_rank_stat": "3543",
+  "name": "Ape 985",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lYe9vGmu-DrFQRHjGqSyBbc2ptKLqPbFaqxraX0B3yk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1641"
+    }
+  ]
+}

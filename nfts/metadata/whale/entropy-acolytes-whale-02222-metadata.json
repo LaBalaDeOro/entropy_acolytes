@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA7ELrJZ91vrth3M53WeFHq3S1PocZ3QGvF7AV1njBE",
+  "metadata_uri": "https://arweave.net/lmfJn7nTFFmnfGnED5C6YA8GIWdYcv6crxa5GR2ePB8",
+  "rarity_rank_hrtt": "7266",
+  "rarity_rank_stat": "7980",
+  "name": "Whale 2222",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/rDok4VoCXAZqzJMX3hfbKD_ImqZqb6qTKEQzEG4np18?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2222"
+    }
+  ]
+}

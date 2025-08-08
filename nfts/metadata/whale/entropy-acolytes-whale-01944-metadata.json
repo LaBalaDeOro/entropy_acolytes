@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6TXWrNW1dBxeAb5a6Z5AMXNd3SH4JN5Zzivv7LDLX",
+  "metadata_uri": "https://arweave.net/Rf2E86312D9uaY1kTWpfqajf5yaBjAIpn3Irk2ZW1vE",
+  "rarity_rank_hrtt": "7959",
+  "rarity_rank_stat": "7540",
+  "name": "Whale 1944",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pnhY3GBXImZ8D-oqefz57-8KsOmIlnb6mryTsbpYc2g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1944"
+    }
+  ]
+}

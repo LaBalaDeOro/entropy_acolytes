@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQnKB6DnCMaxsd3irCDigWdmMuPY9NuzRRb8Dbe73v",
+  "metadata_uri": "https://arweave.net/2ewoxahp7wgS2XT_BZdrqdNPhAPkgSEh4_ue0ExOnIE",
+  "rarity_rank_hrtt": "536",
+  "rarity_rank_stat": "662",
+  "name": "Ape 2160",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ge3FNa7IVyfGWPdk1jcRjwHRBEIgnxdt01EAPd5G_Q8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Horns"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3600"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAAK69gNttQENYXmv83K2WbcrJgdrJxmNqQfRd54Gsp",
+  "metadata_uri": "https://arweave.net/obiUXWkc_TR4qzA2MMtMzrvcypODI_VdWmu-Mw7RRp8",
+  "rarity_rank_hrtt": "4196",
+  "rarity_rank_stat": "6501",
+  "name": "Whale 3480",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/6ml6L294Wetn6J5aF6z1qP9BlvlH7VYuXVGdPQ88Lyg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Deleter"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3480"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6cHWor42aLxe2WQqimZnfgEwpEjMeWiToa9xtn3rW",
+  "metadata_uri": "https://arweave.net/Dnq5fEtXVTa_Ub-LxeGo-TMAUV1vvQ8d8VmNT7xEJwY",
+  "rarity_rank_hrtt": "5658",
+  "rarity_rank_stat": "5934",
+  "name": "Whale 1991",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/m2avyJpHpRp_m8YNnY8Mp8lOErM-DX1A5uGdnVYeK-8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1991"
+    }
+  ]
+}

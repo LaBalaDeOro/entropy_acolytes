@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAY7qxrxeC2yrPDVjDWnpQ21Un1CE1gSGDnBQbaXHrb",
+  "metadata_uri": "https://arweave.net/tsTkORtRtgwCsh6F54zx2Fx68MNoYf8XsMg12XomBIY",
+  "rarity_rank_hrtt": "1798",
+  "rarity_rank_stat": "1835",
+  "name": "Snake 666",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Z_7Q4UnnNKTIe6sO_rMidZBuZg2lfIXzd0T04eGRFAI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Black Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3326"
+    }
+  ]
+}

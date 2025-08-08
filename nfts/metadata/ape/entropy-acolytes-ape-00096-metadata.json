@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGK252W3B1ypmZskzezAvPNJYp76SZhw3DKLWJsBvF",
+  "metadata_uri": "https://arweave.net/RzTEvgo9SzDst2Uq7PL5JO7lNrWFmt1y2QBAbQm_39M",
+  "rarity_rank_hrtt": "8489",
+  "rarity_rank_stat": "6711",
+  "name": "Ape 96",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Np_QsnoM1LPy8_rp6b-nmipFDT0t4mmwmko5qYMwKVY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 162"
+    }
+  ]
+}

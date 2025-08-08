@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAK846VvkHY13RkaeBXgdviTL7UWqszKGuYQdJSToUA",
+  "metadata_uri": "https://arweave.net/UpLELUnmJUf2Slkq54h5ekuilRhFSRxHVoCJ6D57VRc",
+  "rarity_rank_hrtt": "5890",
+  "rarity_rank_stat": "4571",
+  "name": "Ape 795",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HvWDeOVGl8vPcXn_umZoF9l4xNSqJ0ceM3aD98842wg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1326"
+    }
+  ]
+}

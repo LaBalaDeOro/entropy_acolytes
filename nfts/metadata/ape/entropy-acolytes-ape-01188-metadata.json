@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAonecruJVwHStSF7XyYcKEq2NnqBWU4bhWf8aDW2JW",
+  "metadata_uri": "https://arweave.net/LCQCJ8CtTAA3atL_UffYXtiCzYi8Rp4APLsDS2Miwxs",
+  "rarity_rank_hrtt": "2430",
+  "rarity_rank_stat": "793",
+  "name": "Ape 1188",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Bayiem16RWiL_phFZ9Ncp2_ZhYcZfUSgQR7r6xvYD6Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1980"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYAnd9B7iQz8FcV8cZdikBMQ7DmbWKSqwaUGA5LCWi",
+  "metadata_uri": "https://arweave.net/toOo8ykb778QhSRPmCr4aZUapWjtzeKjc_33qieQjvo",
+  "rarity_rank_hrtt": "1220",
+  "rarity_rank_stat": "958",
+  "name": "Snake 680",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_vvjFvX3MXpinWIpOdrFrHLA-JpHnssA35Bqb_I7Nhw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lunch"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3398"
+    }
+  ]
+}

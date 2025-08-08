@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVdkkaEtjmy6o18chh8UkqgzYwVf9cznoH5KER1qnk",
+  "metadata_uri": "https://arweave.net/ucZbASTwv9Cyd26RdPqH9WYBmYVae4iQHiG-2OggwCE",
+  "rarity_rank_hrtt": "2418",
+  "rarity_rank_stat": "1540",
+  "name": "Snake 57",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/p8uoZCNR-4w5ERtZ0XLzWscu4fHiRAINf7mjOedG5Dg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pink Garter"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 282"
+    }
+  ]
+}

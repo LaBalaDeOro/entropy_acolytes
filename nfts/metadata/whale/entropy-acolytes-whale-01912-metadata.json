@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe1Vf7dacGvjsCcQApFi7DHv3kTV4a4tcs5qN1z2T6",
+  "metadata_uri": "https://arweave.net/434VR0bjB5MYBIZWSFYcInRl0Uo4cKFxn1g0Zs_WnX4",
+  "rarity_rank_hrtt": "4945",
+  "rarity_rank_stat": "5368",
+  "name": "Whale 1912",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/l-WrFUfVDXUimTPQr4dW9Jn-HW4ycRAVucz8YVshGBc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "CWM Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1912"
+    }
+  ]
+}

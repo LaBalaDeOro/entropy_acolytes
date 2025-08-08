@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe6Ar77hnSSGutA2ijqAwrhzXCtX5uTNG38Jdxjc7x",
+  "metadata_uri": "https://arweave.net/Jx3cNLHFt5aHbFXLXQg83jFxemlERihme6ZoNsK48f0",
+  "rarity_rank_hrtt": "4002",
+  "rarity_rank_stat": "7181",
+  "name": "Whale 1952",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tljMj6VHjc2Lj-MCKn37mXrvdj2CqmhZ1re5R7tXIuo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1952"
+    }
+  ]
+}

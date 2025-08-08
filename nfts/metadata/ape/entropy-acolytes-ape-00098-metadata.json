@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAnoeZLLK1JLHaktC62WEvX2WfwrHF5jWiCkjM6ax8w",
+  "metadata_uri": "https://arweave.net/nhpxfYmdySoGYYS2fVyWF8bPNb427q971KwVt-37U1w",
+  "rarity_rank_hrtt": "8963",
+  "rarity_rank_stat": "4940",
+  "name": "Ape 98",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YeyXbkxc8jldZ_NTwo2F49TMkJrWwni-SU29v7xmSbs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 164"
+    }
+  ]
+}

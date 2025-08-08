@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2qDhpqa24pqaiw5w8soDoNrqpR1sMQiSE1GLF1jyh",
+  "metadata_uri": "https://arweave.net/GnDGVlyPHGQvqm_B6TgBdvnt7Fs0EITa-KL8VGuhYmM",
+  "rarity_rank_hrtt": "8154",
+  "rarity_rank_stat": "9104",
+  "name": "Whale 646",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9CRh-EF0P0zTU1ieXPsKVAH12cQy3mbnufMI9w1xft0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 646"
+    }
+  ]
+}

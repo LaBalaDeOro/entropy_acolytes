@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAL79nPeYJ47JGNGbw9gYs7hvVSyW6sFHWQFLRf18Sx",
+  "metadata_uri": "https://arweave.net/vXJrnYJ8HaMsNNAbDcwXDMG71akLzicBKSaWAlHXO04",
+  "rarity_rank_hrtt": "191",
+  "rarity_rank_stat": "1180",
+  "name": "Ape 1011",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/WLM_JFF7m7N8GfU_qlsQXblwRdIafcCuurSD7HZEpAE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blood Diamond"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1686"
+    }
+  ]
+}

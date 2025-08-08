@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVyRDj5XRf64GzGwotqp5kXKE8TRdB1unkNMQE9cKA",
+  "metadata_uri": "https://arweave.net/e8Wx9dk03VPnFd0KpJpZmNa75DqwdXrV5psk5aQl4Cc",
+  "rarity_rank_hrtt": "7330",
+  "rarity_rank_stat": "6895",
+  "name": "Snake 140",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DxPDu9b0PLoYlLnuMo7E5f9vyZrUbmTZcpCEsvpAyJ8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 697"
+    }
+  ]
+}

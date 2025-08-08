@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbNBTcFmc4oss69Mi18wHQYRET6PheroJQNqRNzMqK",
+  "metadata_uri": "https://arweave.net/fSKjGoWysDfxH49DuGLc98FjeYDBtFZ2S0LAZVM4P5w",
+  "rarity_rank_hrtt": "7975",
+  "rarity_rank_stat": "6867",
+  "name": "Whale 747",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ahQj-iIlaerqMEw9B5l_yh_M5HmcLOHa9tN6kGVFRJo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 747"
+    }
+  ]
+}

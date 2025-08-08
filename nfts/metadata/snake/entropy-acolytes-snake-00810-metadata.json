@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYd7a9EMQq1U32o2W728bvAmttjegQbSuF1z8enfn3",
+  "metadata_uri": "https://arweave.net/Yo5qhIS4iH0JzMwc--ztqvdLy8xfK-UE9wYrGxslvwU",
+  "rarity_rank_hrtt": "9832",
+  "rarity_rank_stat": "9188",
+  "name": "Snake 810",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/v80unO9kx9GZb4olGOtssjU6SO-99wreJdsoi4X97-Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4047"
+    }
+  ]
+}

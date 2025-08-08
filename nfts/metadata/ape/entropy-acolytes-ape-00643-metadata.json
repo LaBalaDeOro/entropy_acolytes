@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJTSgpn1U7G6oShMVQHAix7Vd2sQhDqBEjXC8Vnqg1",
+  "metadata_uri": "https://arweave.net/WM74FvBdOr9rF0WAaY5_Lo-ASjvLx8He4RoxQhIImAg",
+  "rarity_rank_hrtt": "6744",
+  "rarity_rank_stat": "6046",
+  "name": "Ape 643",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Fx3u1xkhwx6IeXxiu4SotmBJ6C7dsEhVAByiZKNw-BA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1072"
+    }
+  ]
+}

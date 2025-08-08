@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAaLXYDip8LmWNMc9uKBBVpUj4Q8tJaJnMrU862GWew",
+  "metadata_uri": "https://arweave.net/Pyo2S3qsiaujPuP1SvXbCiAWHsriwGG7Lf7-qv6yNIk",
+  "rarity_rank_hrtt": "2770",
+  "rarity_rank_stat": "2138",
+  "name": "Whale 242",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/3eyNRwbCFKpfE8q_1VKtblSGONyN77DwpjxGXz0SYRo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 242"
+    }
+  ]
+}

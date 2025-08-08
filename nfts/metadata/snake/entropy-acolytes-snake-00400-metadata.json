@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAX9Br9WTzVWYHmMy7H2xXAzaVHKKYVjzyrqeDwzR7f",
+  "metadata_uri": "https://arweave.net/qt2Av92JiP0_EXtvHtftBxGUN3RLmLPwBDnzc8Mr24Y",
+  "rarity_rank_hrtt": "8696",
+  "rarity_rank_stat": "6733",
+  "name": "Snake 400",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/GqHCKWq2wrVRbsBTU4QxRYVigYVNHz-gTugFZ_vuVgo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1999"
+    }
+  ]
+}

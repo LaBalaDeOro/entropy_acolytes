@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALgr5YUHbVLgE1S9xZCD22tAT2JWe4Bz8q9GCUMDCK",
+  "metadata_uri": "https://arweave.net/OhvrKoQH4KyDKlCo7rC0eNYprV1rSFJDmESeYftTNaI",
+  "rarity_rank_hrtt": "96",
+  "rarity_rank_stat": "94",
+  "name": "Ape 1168",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/QbeQl7Hbz0p-mkbEC02Udq2y3m2rFis3bnS_a9LcsIc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Thug"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1948"
+    }
+  ]
+}

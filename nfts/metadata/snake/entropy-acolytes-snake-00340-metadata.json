@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWwgPfaNNjHPsW4jjKG5A6yxAFGyJ3FXJrgin71PHj",
+  "metadata_uri": "https://arweave.net/ROh3PnmUXUADYgGDbe36SxEQ8XGD28spTFkMHP5OrCI",
+  "rarity_rank_hrtt": "1847",
+  "rarity_rank_stat": "1827",
+  "name": "Snake 340",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IolKhVEqclls7b40jWTP0HaiCPR72lmC_vzE8pApIOc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1698"
+    }
+  ]
+}

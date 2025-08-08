@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAtDv2btGouSvr1LBA1T7GFeCp2kQAVe56k6CiQ2FNW",
+  "metadata_uri": "https://arweave.net/4BL4SEHQqCZjY0NWlxRq7VUJUVoG86U8eU20y1ww9gw",
+  "rarity_rank_hrtt": "4469",
+  "rarity_rank_stat": "1710",
+  "name": "Ape 209",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/yuyQ7CxX1bCZ21UzKsvvbCRFwfpfambd-NPd6vX5IXM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Prospector"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 349"
+    }
+  ]
+}

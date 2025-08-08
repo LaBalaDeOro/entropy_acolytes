@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZuyEEi9E91tVimjPUL7RfgUGpBQtFikvT1kRmVntE",
+  "metadata_uri": "https://arweave.net/JqKaOXFdV4wbt0Tk708Cuut-qZcd6XNCoIyh6TxEzns",
+  "rarity_rank_hrtt": "3882",
+  "rarity_rank_stat": "4892",
+  "name": "Whale 83",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/jnGdbQSaIxpGotmu4qCpWdZxa7NOKEq9l86K0yV2L7s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 83"
+    }
+  ]
+}

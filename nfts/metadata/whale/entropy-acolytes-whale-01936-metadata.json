@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe3pqRG3gZftCKaTfakicSH7jYh9SQE4ARwnyruGxD",
+  "metadata_uri": "https://arweave.net/g4WoR3flAQLo30zmDMYH2BVpNEm4lX0eYkp5-oLgTJQ",
+  "rarity_rank_hrtt": "1484",
+  "rarity_rank_stat": "1755",
+  "name": "Whale 1936",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/xJMmlzT09Aqz5-kdNtpkQvVQBkiEeceoFO8upTvHHBU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Cowboy"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1936"
+    }
+  ]
+}

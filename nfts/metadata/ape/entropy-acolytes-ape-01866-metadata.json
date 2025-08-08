@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPZzX9hExvZPvb2cDiw4VMtrhbczZ5izQvh6yiPMbF",
+  "metadata_uri": "https://arweave.net/jx4l1dnnl2oMYJ-VDDvcfYm7iKjCwHhJzGhcJg5U9kw",
+  "rarity_rank_hrtt": "4311",
+  "rarity_rank_stat": "4095",
+  "name": "Ape 1866",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fkBFZv36MDUpFJFYyxgyvIW7kNDyWchnIlnD5WxO59c?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3110"
+    }
+  ]
+}

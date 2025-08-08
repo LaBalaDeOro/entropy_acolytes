@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAV4wjj6qsi6AWgf7o47Z6nrn5z82xakJE3YhJekNfk",
+  "metadata_uri": "https://arweave.net/KdRpdY1HfyHy-_hCP5ORIYg-Nb4iNHGcB5sdP_N7IDE",
+  "rarity_rank_hrtt": "7994",
+  "rarity_rank_stat": "4060",
+  "name": "Ape 3256",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JOZFCc-l3sCESKIrSN_YmHtAjAEfNrtmM2LeuYWzX8I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5427"
+    }
+  ]
+}

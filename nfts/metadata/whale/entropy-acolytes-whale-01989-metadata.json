@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6buRL6uT63Yk9NR9GmJcuMMZrkdXtaDcoz5hHXBsv",
+  "metadata_uri": "https://arweave.net/9n7Khel9VSBq517cMRVSGY6XNbdRaxpT82nBYkZHzpo",
+  "rarity_rank_hrtt": "1093",
+  "rarity_rank_stat": "3688",
+  "name": "Whale 1989",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/C6U7nQOM4xoG8rZspFTY8b6I9xkQP_8b4sVdveOxI-A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Black Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Third Eye"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1989"
+    }
+  ]
+}

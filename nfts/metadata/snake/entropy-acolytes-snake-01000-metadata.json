@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZKjk35ruziDZZXkgcZNvdZAq3YgdsoVtdEnEDMJms",
+  "metadata_uri": "https://arweave.net/lZjufR9qZSpaSwOzotsUGQz63uDzeiAs5KIYthko8WM",
+  "rarity_rank_hrtt": "731",
+  "rarity_rank_stat": "692",
+  "name": "Snake 1000",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/7AvUVu-y_1rnpGzK3LN82j8Dz0x__RGa5TPhAfq7Vac?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "HNT Maxi"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4996"
+    }
+  ]
+}

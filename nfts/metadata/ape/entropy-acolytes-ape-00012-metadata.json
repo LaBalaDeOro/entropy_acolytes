@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAnjso45VSAzH84cRk9c9H1XVXwBjDqPH2Z4dackkLm",
+  "metadata_uri": "https://arweave.net/t4ebKmzV-9cr5vD8hhQpLi2m39yYn3mO3nMMdCvDdpo",
+  "rarity_rank_hrtt": "6794",
+  "rarity_rank_stat": "1043",
+  "name": "Ape 12",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/7X4adl05oUSMabuRLaydUEw89kmMcS6D5RV_gBXu_0o?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 20"
+    }
+  ]
+}

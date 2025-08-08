@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQ6E4JUrHvXxKMMXHM2TjzP4qvfH42Zf42AqrFdddU",
+  "metadata_uri": "https://arweave.net/anFatpZqb5bU6AOGxLMEqa87KluP-nA1-o41kQcIeCg",
+  "rarity_rank_hrtt": "4327",
+  "rarity_rank_stat": "2954",
+  "name": "Ape 1980",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/GrLb0_e1B_ImK8ZuGf0fK2iljCXEUxRFojmzvoXQdTQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3300"
+    }
+  ]
+}

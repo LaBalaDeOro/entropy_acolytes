@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGMDPFYKszCtWanJfxXmXcEpMWhYL38r1Jd9ckq9oc",
+  "metadata_uri": "https://arweave.net/da-laox-ro4DcbFxNJrB0NzpaPf2MJO-uqIIJ3MJjVk",
+  "rarity_rank_hrtt": "8184",
+  "rarity_rank_stat": "6826",
+  "name": "Ape 107",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/SGj3f3t6zCqNp6DkHvzNNGruLsgb9x-37kTyJBIXvoI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 180"
+    }
+  ]
+}

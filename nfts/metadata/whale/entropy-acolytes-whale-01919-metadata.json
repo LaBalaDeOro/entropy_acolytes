@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6Q7MHWrMmGCipV2KgRTM3Cqcoxn39BxMgrmSdReed",
+  "metadata_uri": "https://arweave.net/-d7JToo9Sjd-onG5T_Y0U8p7zNnChFt1X-5PdOSNHb4",
+  "rarity_rank_hrtt": "8698",
+  "rarity_rank_stat": "9101",
+  "name": "Whale 1919",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kgbf3pVSUk9pjari5noytDUxksGfv7S1y_A0HjT-TvU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1919"
+    }
+  ]
+}

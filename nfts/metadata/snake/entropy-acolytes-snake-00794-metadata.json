@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYZ2w87v3i6MM88vWpQzDaeUwccCsZdQQpXtRjid58",
+  "metadata_uri": "https://arweave.net/VoiICn8kVkmJKgL0jrbZgxH397WD8qIY7J3EMq609I0",
+  "rarity_rank_hrtt": "2198",
+  "rarity_rank_stat": "1115",
+  "name": "Snake 794",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YLbaL3-qA4fZTuI_0r699dVxfC2gxH7uLNCUYbNSa_0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3966"
+    }
+  ]
+}

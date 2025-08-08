@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6MjTrTjJphTX4H5Y49vokRvJehSR5FjxpQYuos4K1",
+  "metadata_uri": "https://arweave.net/3ODYNVsG7JkgAqkHMHECWb7fA00-xUE_z7_0n90n1u8",
+  "rarity_rank_hrtt": "8324",
+  "rarity_rank_stat": "8245",
+  "name": "Whale 1914",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/SqkNBOuDbLH9TmSN-f0FsXnfqVvzDHlgzQrNcuW8b8w?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1914"
+    }
+  ]
+}

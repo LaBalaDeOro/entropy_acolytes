@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJCsdEERvTjx6FNMdAGWFdAiMdbhcssepmyQsFX4yq",
+  "metadata_uri": "https://arweave.net/1GMgwQSLaSxf15toBZwpBZHox9u0Z2P1TOnVN6q0puQ",
+  "rarity_rank_hrtt": "3003",
+  "rarity_rank_stat": "1328",
+  "name": "Ape 572",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/yOQBuPIBvHcdBYX8iBmZECnUVHdkHOwtK_ETpAqBtw4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 955"
+    }
+  ]
+}

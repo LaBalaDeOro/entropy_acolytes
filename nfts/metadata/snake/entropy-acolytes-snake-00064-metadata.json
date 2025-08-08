@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVeP74jJmSoGRAjiy4pEufu1dpkDaJ2Nj3mUfPnhkQ",
+  "metadata_uri": "https://arweave.net/iQ8x5s5d1z4ElDoPSIvgIqyazuBzPrkBh9TboYtvp3U",
+  "rarity_rank_hrtt": "2082",
+  "rarity_rank_stat": "1614",
+  "name": "Snake 64",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BYFGmX5C6VlcVkBj_2LCeOaJI6x8nI1wR6a-BKSdEZA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gap Jacket"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 316"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAX9WGe2dPYh2zzMsFhvU7QGUmvpVNqxX1vq7B1QSJZ",
+  "metadata_uri": "https://arweave.net/qMFN5tjX5tN6fqvHMKNCrFZSb_NN6k7M02C06w--rgk",
+  "rarity_rank_hrtt": "8953",
+  "rarity_rank_stat": "7773",
+  "name": "Snake 401",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JkWFFs9rqYTL8nmfavS-WynaXzhKVjUrBxPHtQrCMDc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2003"
+    }
+  ]
+}

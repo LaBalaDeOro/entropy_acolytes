@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZBwtRym8nzieXvAgSbQp9zEgGu9PR17WNm6LE63nm",
+  "metadata_uri": "https://arweave.net/ifj0Z-tu_xiPJnEdhfqXCSOQEW1Qy5Es3i_zXUj3reA",
+  "rarity_rank_hrtt": "2066",
+  "rarity_rank_stat": "2028",
+  "name": "Snake 959",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/wieMHoFXtH5OP0PmU6kGm_fcDg4__oPPLYR-mG47nKA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Vigilante"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4791"
+    }
+  ]
+}

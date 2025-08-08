@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAobByU68ssrjFrQQBSyVpDEMapr9WiTtZM4paSAvtH",
+  "metadata_uri": "https://arweave.net/8IpTZzWkg1b5Yx2sxChfhc6dgr8bgXrwFzHGYRGLPoI",
+  "rarity_rank_hrtt": "2564",
+  "rarity_rank_stat": "2006",
+  "name": "Ape 901",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/g12M55LsZCBh0L2BmSBXHFTfd3X0PbHITPrUFK3zO7I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1501"
+    }
+  ]
+}

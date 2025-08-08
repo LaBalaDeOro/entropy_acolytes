@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5pfiB2JkVvvuiyvuG8Zf3pc7smgwDEp3fy7AdbjSC",
+  "metadata_uri": "https://arweave.net/eG0KcR7rAoI15FmVUx61UO46Q-6ymgseftKjMtX20uM",
+  "rarity_rank_hrtt": "110",
+  "rarity_rank_stat": "2369",
+  "name": "Whale 1706",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/F2LYenUHeVlOK5FueVqq-piUs5e5-dqU-3bApgvI_iQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Vomit"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1706"
+    }
+  ]
+}

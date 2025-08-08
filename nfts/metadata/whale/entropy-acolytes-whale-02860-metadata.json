@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA8mT4CWA7FzDqh56jdidWMGVhCbhMzQ1U5waDuCdGc",
+  "metadata_uri": "https://arweave.net/OuyA8n-K1opHJ4TPpztBbngeYFoKce6F1nj72IoLgWg",
+  "rarity_rank_hrtt": "9619",
+  "rarity_rank_stat": "9790",
+  "name": "Whale 2860",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Hy8UFGKsyzEEVlfZelZ-p3naZg6m_Dm00tkZ8KZU8WM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2860"
+    }
+  ]
+}

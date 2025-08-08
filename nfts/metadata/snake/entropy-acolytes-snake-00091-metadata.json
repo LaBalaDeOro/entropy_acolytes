@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVoFQuMeEaFazNrMuSMhVnem7MANBe8SoNEVjfhzsA",
+  "metadata_uri": "https://arweave.net/yzkxP9Oosp5SFikVPStrQSu4BeuEuWIwwU1nX4G3kFM",
+  "rarity_rank_hrtt": "2906",
+  "rarity_rank_stat": "3827",
+  "name": "Snake 91",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/2OIhl4kSWOHOACFP_qOjJ5IUkhHaJMDeoxD5ZYnJpeE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 451"
+    }
+  ]
+}

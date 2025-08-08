@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbnidUpH4NzueVQtXFEZGcZVRekTyi1WAGZomSPLUr",
+  "metadata_uri": "https://arweave.net/aCqrnQjk0zaA_AdIIKRbOdQ0ha3S753ROoyo9URcylk",
+  "rarity_rank_hrtt": "3481",
+  "rarity_rank_stat": "7370",
+  "name": "Whale 950",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CpJt_8z-Rvbwt704L3PUnMlE3-3wgG0wm6WNJ2uIxKM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Pout"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 950"
+    }
+  ]
+}

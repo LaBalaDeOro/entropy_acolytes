@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQC3XtXj3Xj6qJi8855m93bWj23JTXCh5aaL9mBWTc",
+  "metadata_uri": "https://arweave.net/ebjNqXi2xpIpfSi62eNJ8qdhd2WPsJr2k76cZOqQK84",
+  "rarity_rank_hrtt": "8985",
+  "rarity_rank_stat": "6079",
+  "name": "Ape 2000",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dpRYDN9AlRbyIV-Pcvqlbx5hzqysb9FQiKoS1k7bQZw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3333"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeELd9PqeXcmxHjEA69kiq1Y8MBKMbVrLi2D3MS5wf",
+  "metadata_uri": "https://arweave.net/bCxVVJaPCp70zOA493pXH4NkO6OpUDeJ2412_HLnYAk",
+  "rarity_rank_hrtt": "3786",
+  "rarity_rank_stat": "4279",
+  "name": "Whale 2017",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/sDgcIeLx6ZXufUDbjbN3YNqxxpTjUUrJG5DjA077Luc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Pout"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2017"
+    }
+  ]
+}

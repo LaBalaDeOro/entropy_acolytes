@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYthKHLkrj5xPECNcqKVzmM2WeEfgYQvUkLFcrTjiS",
+  "metadata_uri": "https://arweave.net/0RZlZuMq-YG2QlfRsOsIGoqWv9oor3VbXYrYSaY5wQw",
+  "rarity_rank_hrtt": "1395",
+  "rarity_rank_stat": "392",
+  "name": "Snake 875",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9bpZpqbyFcKJIXIB6hOs482hAEXGyyHUUmiiXHpd5LU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "VR"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4375"
+    }
+  ]
+}

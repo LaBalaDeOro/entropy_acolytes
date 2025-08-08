@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAFvhrSZqP2HBAQ3owWgpx9MuGFy1AxwCbzmZyMhEnN",
+  "metadata_uri": "https://arweave.net/oyi1PEmWQueTSxRuqEUvqXoSf-H5ugQf3L8bOg8PJfI",
+  "rarity_rank_hrtt": "2391",
+  "rarity_rank_stat": "1977",
+  "name": "Ape 2",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/NP9GAqiE7WGCUY0xA9xN5_WQY5y9ECzTsReFDce5IQ8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3"
+    }
+  ]
+}

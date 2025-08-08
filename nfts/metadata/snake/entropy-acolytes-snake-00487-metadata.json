@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAr7FSTpSjhFToFnLD4heNuc3SgEwdc7tm2FZYojFZv",
+  "metadata_uri": "https://arweave.net/LUKEXb-bGDiuuH0nH-_1MGAkASqfmFMvVBAfsSEosPI",
+  "rarity_rank_hrtt": "4383",
+  "rarity_rank_stat": "5463",
+  "name": "Snake 487",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/KmvHlkOQx591-yYN_4Ga5Z4024VAKrsEFnFKYDY2TiU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2431"
+    }
+  ]
+}

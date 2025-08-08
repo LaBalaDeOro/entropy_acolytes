@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA15YgHgsE8YAWoJMZb9QUnZStmxCVfAQijtC2KEBfE",
+  "metadata_uri": "https://arweave.net/m8Y48YKy0tNZSWtmVsUBlK7U4S0YEe5eW2N3kKzuxxU",
+  "rarity_rank_hrtt": "6398",
+  "rarity_rank_stat": "8187",
+  "name": "Whale 28",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/eqxsxmgz-CVG-2gv9PLbpRMwNHrCRttDDcGA47lh-mo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Deleter"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 28"
+    }
+  ]
+}

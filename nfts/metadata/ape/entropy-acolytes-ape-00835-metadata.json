@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKNQhFw7TMyCLVaGTASBW8J27TdBWe9fVUoVx5zcTG",
+  "metadata_uri": "https://arweave.net/DBPhxUhaQZcyVDaJBldDfvm0tpPecgfW9aJo4TlkvBY",
+  "rarity_rank_hrtt": "2355",
+  "rarity_rank_stat": "726",
+  "name": "Ape 835",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YUJwX1ULLfYMT8hqPi2gBLCcojnwJROtWYP3ON5lPBg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1393"
+    }
+  ]
+}

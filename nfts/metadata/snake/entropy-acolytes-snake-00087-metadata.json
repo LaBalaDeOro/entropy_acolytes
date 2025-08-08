@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVnZN42do8FB27LtVKdjQsEbVH7NuFNGrXtwTyoQcD",
+  "metadata_uri": "https://arweave.net/VRTJd03vC3j9QY10XH9Sda0nwYBGyOuqByqiubUnJx0",
+  "rarity_rank_hrtt": "1446",
+  "rarity_rank_stat": "835",
+  "name": "Snake 87",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/LzBrrwL1vjuG0onEuzW-JCIdv8aP-tuF6YaJ7PPwABA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Warped"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 433"
+    }
+  ]
+}

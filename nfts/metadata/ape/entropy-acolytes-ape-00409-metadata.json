@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHVikEvyiXrVPt3zkCvmpFdjB3YKN8qHQiBhLLSk7P",
+  "metadata_uri": "https://arweave.net/OnXV0SFMdG1nKvgG6SNfNCnT7t61c5htzrRJbccsw0E",
+  "rarity_rank_hrtt": "6645",
+  "rarity_rank_stat": "2541",
+  "name": "Ape 409",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/daTbtGpSUrLEiIba03kzxCJV2R9QsxvKwy7VJPzff_s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 686"
+    }
+  ]
+}

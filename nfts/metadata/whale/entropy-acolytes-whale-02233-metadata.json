@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAef6w7bYjW1aSuDBR5v45yNKUJa5tohY9dFCJsHqeQ",
+  "metadata_uri": "https://arweave.net/Xm7_O9L3CS-SX2kJSJc3iN5t2mwYzG6prF0eGGxBvOA",
+  "rarity_rank_hrtt": "1490",
+  "rarity_rank_stat": "2283",
+  "name": "Whale 2233",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/gKodRaqsSN-ioRF1fwkeslU9WGsyPXIBJdtZEjg9fNg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Purple Flames"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2233"
+    }
+  ]
+}

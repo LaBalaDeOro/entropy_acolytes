@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMby4tdD3B7NN4GgrCie4YNd78p8euoviyf9nfhdb4",
+  "metadata_uri": "https://arweave.net/P51uQQVHRlucstOUqvXzvfBeBIMoSwkumIyDolFoHxk",
+  "rarity_rank_hrtt": "1371",
+  "rarity_rank_stat": "126",
+  "name": "Ape 1394",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/rTEPKw20YED3MY_sPnO4ZcnbMgseQObE-2QFst7GiTs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2324"
+    }
+  ]
+}

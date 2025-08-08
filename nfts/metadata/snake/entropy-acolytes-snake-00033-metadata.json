@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqjdNu7PNSS99VbvrJhdcMhZLvqZQJAP7iJe5Ku1T1",
+  "metadata_uri": "https://arweave.net/Pc7t-0vy1w3qYM62BxBwlvTGD2t3dDeFBa0FWgUTbqk",
+  "rarity_rank_hrtt": "7187",
+  "rarity_rank_stat": "7570",
+  "name": "Snake 33",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/V3O62I3nVx2N6BQ91YRrlYaOcOiPAh-aB5AeOUeJIHk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 162"
+    }
+  ]
+}

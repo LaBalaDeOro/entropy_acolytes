@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3b8RLyCDQhKBKZEe8QtiVyZsmAivV3mMqfrSvnHjD",
+  "metadata_uri": "https://arweave.net/DzQjYh51Fp-WYQMY46wdZxcKW-hWmK7Az61AFQWpxrk",
+  "rarity_rank_hrtt": "6001",
+  "rarity_rank_stat": "7295",
+  "name": "Whale 879",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Ljub6SS1P3DVzd4wDQPLFw1f_1Z8GElRk_oeBmIefPM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 879"
+    }
+  ]
+}

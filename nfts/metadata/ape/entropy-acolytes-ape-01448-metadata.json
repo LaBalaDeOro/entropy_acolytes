@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAtXgTbFmvCGjZtBjQFo9WcXvbVyjNhDbVXVwyU6tTH",
+  "metadata_uri": "https://arweave.net/0MEPnC0jzRk37n3knDS0PADZ_lWBN4X2njM9C0y95Eg",
+  "rarity_rank_hrtt": "1021",
+  "rarity_rank_stat": "14",
+  "name": "Ape 1448",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/MgT2tGX4e9nZToU9hnNyCLs9ZTcsYL9mwCO17-pvfE4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2413"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe8h6cX5rrx1PLT2Gk6HLLGJRVPkRyj9X4Yij4sF4V",
+  "metadata_uri": "https://arweave.net/qCjzNbCHyRDkfSjxw-QCpZe_SlZ9ejhnkm4YmsRZw5I",
+  "rarity_rank_hrtt": "3989",
+  "rarity_rank_stat": "5789",
+  "name": "Whale 1974",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/u_DwDywzDAwT0lwt08dE5CEauO_NLnztv8PuswITNRk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1974"
+    }
+  ]
+}

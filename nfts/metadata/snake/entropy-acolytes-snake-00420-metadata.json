@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXDCPKw1LUEE4pjEhG8wBiMZCN37GsdAyhV6VEM1YP",
+  "metadata_uri": "https://arweave.net/XQQe2MuUDjnqDVuB_vQkTwHB2fB5ysMfRfTI280Jvs4",
+  "rarity_rank_hrtt": "1221",
+  "rarity_rank_stat": "3584",
+  "name": "Snake 420",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/w6wOAPHsqWOA-iYrJ_eZ2axXmwMUrui6s2XYSASCMts?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lunch"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2097"
+    }
+  ]
+}

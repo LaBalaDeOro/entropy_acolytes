@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAis2hweWj6pz6ELU68EwX6KRVAEu8JARQtmAPxkzo8",
+  "metadata_uri": "https://arweave.net/_SfEhxDvt7m7t3y4g6tDqk--waDSsPUrp6hCfr4EAYE",
+  "rarity_rank_hrtt": "2455",
+  "rarity_rank_stat": "6844",
+  "name": "Whale 3920",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/qoGJoKzYiO2zEIzTjJZ5JlqO6ibGLrvwBNpijAhMxkU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Racing Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3920"
+    }
+  ]
+}

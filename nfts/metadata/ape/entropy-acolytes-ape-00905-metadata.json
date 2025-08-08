@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAtLSMkjLDGi5p6KSVndnhYx9g1P12KmLZReG6fJwuj",
+  "metadata_uri": "https://arweave.net/Fn_9XCqVdLdxnn1WdsSxCbjXsjRcrhwFHS5efunP5sU",
+  "rarity_rank_hrtt": "3745",
+  "rarity_rank_stat": "1353",
+  "name": "Ape 905",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/i0Mt5lvWAY7Zvc-7zUta7VBLaR9qQr3cnUpes-wQWOs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Prospector"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1508"
+    }
+  ]
+}

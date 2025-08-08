@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPw4HDYL9rxJi4DWcHAwNDq16htfwHWyitJbb9AbSa",
+  "metadata_uri": "https://arweave.net/-g8xPAQvXuZiPlLpEajIUy2f00nHjubAzD41beof7rI",
+  "rarity_rank_hrtt": "4835",
+  "rarity_rank_stat": "1024",
+  "name": "Ape 1944",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/1_2jlhUhWlf67N9U63ar8-XAxZ-Uo2m3VTsEvPPMO8w?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gap Jacket"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3240"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAENDry94gtK6wwJa2FrFhhd9M4wqkJYHTk3g2Q2bvq",
+  "metadata_uri": "https://arweave.net/PC5OBa7HUJweSrvVgzyBf-mMhND9CYG5oeLg8we9oqw",
+  "rarity_rank_hrtt": "2547",
+  "rarity_rank_stat": "3650",
+  "name": "Whale 5004",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/oBS6QOTr7u1fBt_FNyUaU1vuJR43akYfVHJpvEsdWQk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5004"
+    }
+  ]
+}

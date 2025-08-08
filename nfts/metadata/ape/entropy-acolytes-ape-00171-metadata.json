@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAnsKdJEow3eytRgURabCthtMR8hVcaQk43vxzbiUst",
+  "metadata_uri": "https://arweave.net/eKhwC2m4tuQKSgicrXYCeNnUuQ2LMJzT8fv86akR8mk",
+  "rarity_rank_hrtt": "3493",
+  "rarity_rank_stat": "1176",
+  "name": "Ape 171",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/39_2_K99jgxgmjD5eB5Kk12UF3CGteaiS3I3qd5gdaY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 287"
+    }
+  ]
+}

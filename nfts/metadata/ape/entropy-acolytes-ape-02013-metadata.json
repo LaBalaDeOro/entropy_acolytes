@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQFdsBHHXEEPY5n4VyEu8fJ2tN36SiMNBkRMxY8Kzb",
+  "metadata_uri": "https://arweave.net/sgW6yXjrMlzHUIUoTrRUhDufWqE7-eHvyuMGs4rDJvM",
+  "rarity_rank_hrtt": "8663",
+  "rarity_rank_stat": "7287",
+  "name": "Ape 2013",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IP_ocsDfy86dw12X-kJLlVgrK3pfFCoeydD0L50leT4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3356"
+    }
+  ]
+}

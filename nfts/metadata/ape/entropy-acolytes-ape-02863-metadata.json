@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAqHfgGp4gR4yiPQJ8q4mSn6HfMZ2XHTR7eG4RPJJQm",
+  "metadata_uri": "https://arweave.net/3m0pr2VTgWTxGrSg8YGRrKiw7G8zCl2XvMex-_hzZuk",
+  "rarity_rank_hrtt": "1079",
+  "rarity_rank_stat": "406",
+  "name": "Ape 2863",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dKBV353t2-jNlHAOJnetUu9mWwvxtF0LizPYkKwmjLE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Brazil"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headband"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4771"
+    }
+  ]
+}

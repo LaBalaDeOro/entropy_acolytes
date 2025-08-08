@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe6xm9wz4yWVQACdWFnzw6tfQyYZYEBryWiZDAQF4K",
+  "metadata_uri": "https://arweave.net/SuGCMG1qJfhDO5JpyuDBy9ln334cVqezd_VD_R2Nms8",
+  "rarity_rank_hrtt": "1520",
+  "rarity_rank_stat": "3752",
+  "name": "Whale 1958",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/U2AF58R6vk6JLuXs1JOQE5Qv_fN2Ad9v2NIogK4qtsw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1958"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVR9XqXyaaR6y8d24LzbjQturWig1gBy1fTzMoKZyY",
+  "metadata_uri": "https://arweave.net/8MrukIGh-NVmhilpMGcIvs0-Ne3qZQthabnedSZ1H1s",
+  "rarity_rank_hrtt": "9933",
+  "rarity_rank_stat": "9697",
+  "name": "Snake 11",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZZgxN5EgL1EDadZMyO9fXhSdiXOJjzs3ypA1RXk9VYk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 51"
+    }
+  ]
+}

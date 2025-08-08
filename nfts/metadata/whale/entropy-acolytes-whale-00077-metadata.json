@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1EmieFERJ4CBut7isnkogbX47Xk13TxEHiuMdNRsM",
+  "metadata_uri": "https://arweave.net/cTSIBDXyC4GYQZOKPsV7ZWBMWoSgy-FhpGZnrgjeonI",
+  "rarity_rank_hrtt": "5271",
+  "rarity_rank_stat": "4943",
+  "name": "Whale 77",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/M01XyMLbWTMm6UDQvar4gQb_4KygmO-39C9DkCPX2BM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 77"
+    }
+  ]
+}

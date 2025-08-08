@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXREJ1eH5aDf2tA5xoo3mPPNd1wKiU62f1fKQ9iSgs",
+  "metadata_uri": "https://arweave.net/AS1WbORLiNZIoYb4zWh2qizwSdbEQSgffa5-e0sV2mA",
+  "rarity_rank_hrtt": "1231",
+  "rarity_rank_stat": "468",
+  "name": "Snake 483",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/cy48zrI-fyUsboz35qzO52YU1FnTnhJUsDRy7usrJbM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2413"
+    }
+  ]
+}

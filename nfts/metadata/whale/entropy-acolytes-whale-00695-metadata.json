@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA31bwBWZ1ExKydX1GnVHoHJkiNDZ19dtzNw1L3mqML",
+  "metadata_uri": "https://arweave.net/5akujMvBEMSTnkR-qKV-vo_xNoj1kfCUwhCPJDU4Ygg",
+  "rarity_rank_hrtt": "2089",
+  "rarity_rank_stat": "1635",
+  "name": "Whale 695",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kk7_hAtpOosf_YUjO_2_dxujXalMyGJsJuyOTtoDHBQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 695"
+    }
+  ]
+}

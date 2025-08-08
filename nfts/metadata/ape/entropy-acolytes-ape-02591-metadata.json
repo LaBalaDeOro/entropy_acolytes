@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAq58iLNiXCBAETDsk7f9bZ56tTgEHczxXx9befS9cN",
+  "metadata_uri": "https://arweave.net/ZGFYlTh5kyeOcQfK1diwzPJjEbPnagDVdr6UJR6m8fw",
+  "rarity_rank_hrtt": "4214",
+  "rarity_rank_stat": "3246",
+  "name": "Ape 2591",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DJO1A2Vv0yvtRmWjpDO6wyZNJUK87rSR_AOcaDxdlSQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4319"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5GgK2BxKv1csi6oYGsTp9FsqhrVZfVoQHRxGhSXwP",
+  "metadata_uri": "https://arweave.net/ltItBiBi5pceQ3yQr4jxuelMQ2p5b0VqcKSzOPTIoRw",
+  "rarity_rank_hrtt": "5188",
+  "rarity_rank_stat": "5897",
+  "name": "Whale 1510",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/6AlrJEEf6SLdnXTK4Jg1xbFCGFsodUmnis_iNj7N_0o?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1510"
+    }
+  ]
+}

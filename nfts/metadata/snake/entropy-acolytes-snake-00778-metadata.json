@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eArP8237ZFGp1NRmx2QWU5STugmUyzd6Qvjbam8hxyA",
+  "metadata_uri": "https://arweave.net/rQweigrqJr_OujyQocON9sGB8dW_KZsRZz7o7vg1llY",
+  "rarity_rank_hrtt": "5325",
+  "rarity_rank_stat": "2154",
+  "name": "Snake 778",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ER7Qywz4kRC2TrTVEQkmWKyfNBKFrawjbIfuRaAng6Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3886"
+    }
+  ]
+}

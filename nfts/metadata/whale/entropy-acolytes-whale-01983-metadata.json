@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeAS6wqC54QRPkzMeK3LQ9NNLQWZa17HFe8pg9NhGt",
+  "metadata_uri": "https://arweave.net/uxZ6wuUMW3Hqz9peidKzJnntFy7Iv_OKQhmmVK_WR_g",
+  "rarity_rank_hrtt": "8951",
+  "rarity_rank_stat": "9834",
+  "name": "Whale 1983",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/XVRcNWc0-f8TVt8kM6rg85kKYVcV3hlWXyRTEanUYV8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1983"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eArRYzGEwhpjogWmnXF8Puvo3Fypf6Dg4fbKEB7Q2uk",
+  "metadata_uri": "https://arweave.net/ul7Sv8AK9mTfZyqygtN2MvprHQi5tZie0qeJB05UzHs",
+  "rarity_rank_hrtt": "2493",
+  "rarity_rank_stat": "351",
+  "name": "Snake 816",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/-HC2p8mWUjHhnlwklIZIO3unFs0K3l4FAsmQ2bmZDNM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4078"
+    }
+  ]
+}

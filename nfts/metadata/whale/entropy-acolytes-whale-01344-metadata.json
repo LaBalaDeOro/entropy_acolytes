@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA4rJB9ZJo3AzyVS32TRT2bi6veJE81Y8W3y2htk8uV",
+  "metadata_uri": "https://arweave.net/KSrVWXoGBG7hP_sadkMGDCdU7FG0SST5QMiBjfVcotc",
+  "rarity_rank_hrtt": "2578",
+  "rarity_rank_stat": "2960",
+  "name": "Whale 1344",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ULl3UFmfvFh9Zl4ZmKIEwXS9SlQc0Wza_0PiEhcoqRU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1344"
+    }
+  ]
+}

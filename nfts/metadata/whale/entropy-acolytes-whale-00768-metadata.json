@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbQweAGnKNqCCUrWf8JXBUoGKeWjkmx4uHWSZjcFaM",
+  "metadata_uri": "https://arweave.net/ywFMFClOBQJ5OSGRMml33Na_wxCJj-M9LIUgJ7IY8L8",
+  "rarity_rank_hrtt": "958",
+  "rarity_rank_stat": "3256",
+  "name": "Whale 768",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dLNrSG76vgBP3OpMY5neuxELNGQG635pj1vO-_4e3a0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Drooping Tongue"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 768"
+    }
+  ]
+}

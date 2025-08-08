@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1WFrHZv3Zra21uY7o3pFcrv3J9o7ymJiXWrRqawgL",
+  "metadata_uri": "https://arweave.net/WXYXgr-QWBeM2sHM3r8tZdngBn8eN1pc5Y-6l2FLYDo",
+  "rarity_rank_hrtt": "613",
+  "rarity_rank_stat": "3286",
+  "name": "Whale 192",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/yfrtfDEzaENqXB0t4G--i0awcxb6aO_auZ9lHybI2Ao?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "HNT Maxi"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 192"
+    }
+  ]
+}

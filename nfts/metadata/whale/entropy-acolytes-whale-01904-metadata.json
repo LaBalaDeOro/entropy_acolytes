@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6KnxsrCDad1A5SWeKP8mTvjnYSXF9dfExS7YB1bu4",
+  "metadata_uri": "https://arweave.net/SXeIMFHcKUyJ7oVE8g1mNbPIwdlwEtaP8eZik-6vGBI",
+  "rarity_rank_hrtt": "1938",
+  "rarity_rank_stat": "6223",
+  "name": "Whale 1904",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/E9Djl2fSRdZr8Q5k3B_ImdZHOmZI_WwE1rc6BKTD_Ao?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1904"
+    }
+  ]
+}

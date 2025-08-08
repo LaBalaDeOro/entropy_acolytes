@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1TrBVoHtzhKX4Th6HeVUEr5FsWtXjWhxQiDp695iM",
+  "metadata_uri": "https://arweave.net/mAwJKvPDEN2C08ktuGng7wateh2cvX2wXMZ5HVffJ9M",
+  "rarity_rank_hrtt": "3006",
+  "rarity_rank_stat": "6487",
+  "name": "Whale 166",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/nE9iGLVlPRBr7Bqn4RcZbKUmhnKBnTdRYXSXHP2fYeY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 166"
+    }
+  ]
+}

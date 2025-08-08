@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6qZcyGsTfJ6HuaXy3eewWQKLMMnFKUeNLFTi6jERv",
+  "metadata_uri": "https://arweave.net/Ubz9MvvdqEk4iSnU2G2ykp1XUZscQKN4SWH0Eljyevw",
+  "rarity_rank_hrtt": "9688",
+  "rarity_rank_stat": "9720",
+  "name": "Whale 2091",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/VeYS9Nm0xbPXv6kvcNdqgDCblYay9QLCtTvm3PaDPg0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2091"
+    }
+  ]
+}

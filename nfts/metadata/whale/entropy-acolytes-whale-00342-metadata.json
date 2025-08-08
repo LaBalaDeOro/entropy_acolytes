@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1zXaRreFe7mw6YcMVwHFPgH3N2seVKnKCTAei36Nc",
+  "metadata_uri": "https://arweave.net/ZfH5ACWFAxM1gApXrKmoXEOa0m__H0uHrPj7xA8_B4E",
+  "rarity_rank_hrtt": "22",
+  "rarity_rank_stat": "436",
+  "name": "Whale 342",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/xOYe9TsiPC1AYnOQZhnafjlZQnLho1S4N9_3tCd27Dc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gorilla Vest"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Vomit"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 342"
+    }
+  ]
+}

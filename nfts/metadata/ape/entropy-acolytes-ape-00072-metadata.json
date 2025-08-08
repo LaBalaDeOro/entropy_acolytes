@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAnnBDRwQNoVdRRe2JHggmWdH3WxAyo1x8pi5iB2BXS",
+  "metadata_uri": "https://arweave.net/PCWMyBdGLgGmYrmzSAV6Jrp2OkulPw3bXtKeqVxiivc",
+  "rarity_rank_hrtt": "6150",
+  "rarity_rank_stat": "1325",
+  "name": "Ape 72",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/kHx1CypOaG1LXKbgDaM12P9JWBj_vwURsVmFKlUlquM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 121"
+    }
+  ]
+}

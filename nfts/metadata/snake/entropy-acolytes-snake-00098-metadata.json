@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqm2qqefGofKKUe5pGsG2S2mFGe6CJSzmzDU6vFJse",
+  "metadata_uri": "https://arweave.net/CUka4AqruA3ey0jkcNdJZkhH_YNRzrfgQ-mDJn9aaCo",
+  "rarity_rank_hrtt": "1367",
+  "rarity_rank_stat": "564",
+  "name": "Snake 98",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pv_D9ZTT1cs7lLx_0aQqM6vCQCD-4ddhDVPRU4UqSwo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 488"
+    }
+  ]
+}

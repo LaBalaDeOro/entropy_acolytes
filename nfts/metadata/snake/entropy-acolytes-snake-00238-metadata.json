@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWTkCwvp44RW1h2fCiwG8gqsznpGDTBsE9Abq6wXgr",
+  "metadata_uri": "https://arweave.net/FsA5YrjR2LJ-nabN8zcrHJDzcKFsK1BD_pjMM3X0qxE",
+  "rarity_rank_hrtt": "4625",
+  "rarity_rank_stat": "3168",
+  "name": "Snake 238",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hdMfNUhaUfPF4G-QdSWQODuQh9aL6N7XPmt5Rg9ut2Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1186"
+    }
+  ]
+}

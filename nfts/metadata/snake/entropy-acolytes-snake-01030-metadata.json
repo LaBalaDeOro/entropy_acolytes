@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZRS3mTHkn1s8u46ja1kAGdnRaASzt4T9cLh94kWmC",
+  "metadata_uri": "https://arweave.net/LSgF_5RXIxFwFmBV1WF8hGCN7XrnEdkFjFp7c9ee-W8",
+  "rarity_rank_hrtt": "5172",
+  "rarity_rank_stat": "5965",
+  "name": "Snake 1030",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZBgYZzhRoFBmhH5qGUXf3rf6A97KiSlbwmZluC48T20?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5146"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAb7rBpHSijZ3654utSYkSzcemaEr3HGfN84yK7EN2B",
+  "metadata_uri": "https://arweave.net/FR7kEauwQZZnpO-N8VLJ4k_REyiwFvf5Y2Szs-20428",
+  "rarity_rank_hrtt": "9695",
+  "rarity_rank_stat": "9054",
+  "name": "Whale 642",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pGZfKShcP1TfwJnDuMyiHnEP8hJV4eKBiIjrlLDPEM4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 642"
+    }
+  ]
+}

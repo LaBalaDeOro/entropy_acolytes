@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA4S87stKmgAmHKeMUBaJRJ1FWUu8CgrBta29zAnTJZ",
+  "metadata_uri": "https://arweave.net/QWp3IKYJrENHHg5XVl0-qrLHdr644wO8mdDcxBK1lk0",
+  "rarity_rank_hrtt": "4918",
+  "rarity_rank_stat": "5034",
+  "name": "Whale 1200",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/uXc07tGTjQQoF2E_bUBmwA_1iX_lBLZ9PMhVhcjDugE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1200"
+    }
+  ]
+}

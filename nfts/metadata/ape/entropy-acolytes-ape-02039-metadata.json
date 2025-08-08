@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQNY2X4Lg9SaerWSZ793cqvDfXfT2Fk576JbtQnMWn",
+  "metadata_uri": "https://arweave.net/3us6M7dTZKsA8_67BxocA0wyF7xWH4uVhbSqqzm4nwU",
+  "rarity_rank_hrtt": "1785",
+  "rarity_rank_stat": "808",
+  "name": "Ape 2039",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/0lmAruly0wVZQr6YrFehCspalKQd10VUxwd5ZVP5S64?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3400"
+    }
+  ]
+}

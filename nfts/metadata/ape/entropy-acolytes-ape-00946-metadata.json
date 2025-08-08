@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAocaiDAbsv1SrhoTmyV9fbZfE46LHmy83K2VtRv7A6",
+  "metadata_uri": "https://arweave.net/YzqmQMwjUdNvi-a_IW-dZLLMO9_oxsIhJGyq-uFjYLE",
+  "rarity_rank_hrtt": "3473",
+  "rarity_rank_stat": "1212",
+  "name": "Ape 946",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_7hAQKa5bM8-_vxVWi3CvNG1iLEsULvnS7MHaIOEb0M?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1580"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAnp5zZYSr27wPXro4aoQKDn6WcZdbdWy8F9DWgxVbD",
+  "metadata_uri": "https://arweave.net/hxicgRgYSAF7Epoqe8uLaCPwuDEiwOlmJV80rfcmXQk",
+  "rarity_rank_hrtt": "5916",
+  "rarity_rank_stat": "3969",
+  "name": "Ape 111",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tjijlaE3xiaezpGOxyGN9ovmY4RgeEITsy0u_NeVf1A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 187"
+    }
+  ]
+}

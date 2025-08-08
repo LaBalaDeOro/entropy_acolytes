@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAeBf8x4UVwjjsbTs7HhpFt7m76GWyQGBrnNQSDsraG",
+  "metadata_uri": "https://arweave.net/xS8GGue_tIuNEtnU5952_Urg2kZORsTRVMs_eAT4bgI",
+  "rarity_rank_hrtt": "6010",
+  "rarity_rank_stat": "2724",
+  "name": "Whale 1998",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/-jfYcIDwG5kJdU15EemzT52JWQuE7YpNQ2A-moPHUXI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1998"
+    }
+  ]
+}

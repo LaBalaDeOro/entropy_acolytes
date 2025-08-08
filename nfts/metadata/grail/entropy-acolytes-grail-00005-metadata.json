@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArijGjjYCSpLdjLUWRZJLtKjBAgAcpLpnMSndJi9ZR",
+  "metadata_uri": "https://arweave.net/qBYnF2gQbTgrUWRCrQPJUAZ4Sg36WWE0h_0cVI_0sBQ",
+  "rarity_rank_hrtt": "7",
+  "rarity_rank_stat": "5",
+  "name": "Grail 5",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hMKGCbSHRTJ2zGpWxRkuU08DmVawxd-1j3v8XsoN9LI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Grail"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tats"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blood Diamond"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    }
+  ]
+}

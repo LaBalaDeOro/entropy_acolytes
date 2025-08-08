@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQHFMe3moox1AeMz5FMXJZEBiRYMGpagywnSYBn5Z2",
+  "metadata_uri": "https://arweave.net/60wmlgqOKgevhZhoOUeVq3onffpQM-8NZdiKa5kLqoo",
+  "rarity_rank_hrtt": "3635",
+  "rarity_rank_stat": "3089",
+  "name": "Ape 2020",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HyHTfIDLwQ4hWZQlN1y16lPO4Psuu7DLGpbQoNYcD4Q?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3367"
+    }
+  ]
+}

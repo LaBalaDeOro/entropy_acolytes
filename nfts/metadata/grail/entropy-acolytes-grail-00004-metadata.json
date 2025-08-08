@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAriZx7dJFgTojSFjAtebfdztMMS4kAwBAieyvobZxK",
+  "metadata_uri": "https://arweave.net/7odDfODfFsqtttbfzBVYFNmeobSuMShV21JG_9qKteY",
+  "rarity_rank_hrtt": "5",
+  "rarity_rank_stat": "1",
+  "name": "Grail 4",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/-RYSNCzmThEcKv_GYLF-DI-vuneGQhLlsSvUgE0VBQo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Grail"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Purple Flames"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Energy"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Scar"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    }
+  ]
+}

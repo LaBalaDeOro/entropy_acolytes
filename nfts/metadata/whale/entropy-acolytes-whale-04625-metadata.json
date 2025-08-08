@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAkSbF2GXhmMA32Zr7ZD9Rgs5y2V4Cx9sJwPjPUP9zm",
+  "metadata_uri": "https://arweave.net/IW67Ez6LE4oA4x98CJFN8W3pmdluonqPstHgROwA4iE",
+  "rarity_rank_hrtt": "9361",
+  "rarity_rank_stat": "9680",
+  "name": "Whale 4625",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tUlbaRSJaOsJUYaZApqWTJY-Wf5i9oqoZWlbsb_7cp0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4625"
+    }
+  ]
+}

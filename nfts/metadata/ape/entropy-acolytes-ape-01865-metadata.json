@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAtjqeBrvCVwnHwvg7jbLZ7tR8RmUcG85GyUr2Rc8BX",
+  "metadata_uri": "https://arweave.net/j8Xu3texNPjEA-FWC4QPtolNvsEwNXHKLeKeoHjhS98",
+  "rarity_rank_hrtt": "1053",
+  "rarity_rank_stat": "647",
+  "name": "Ape 1865",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_EtzEqr901l0mw7lBReaslNEvuE8M64lu6k7-BbMuQI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Third Eye"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3109"
+    }
+  ]
+}

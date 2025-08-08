@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6EamkiefEjSWPoyQLbhZyjzpYoYrP88KV7ZdbFZtx",
+  "metadata_uri": "https://arweave.net/CLs7LCXCU8hA6aw8ldn1WqcGthjjWk6GXSLUxSqLeFs",
+  "rarity_rank_hrtt": "8167",
+  "rarity_rank_stat": "8034",
+  "name": "Whale 1865",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/sY86eoFw3JKxKueGISJ65GWnJgc1H3G6yjTyZJi4UyE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1865"
+    }
+  ]
+}

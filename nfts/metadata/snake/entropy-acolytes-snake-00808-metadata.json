@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYcDBBk4he19sEuyaymPQSUR37XFFetda3hGWgBLcA",
+  "metadata_uri": "https://arweave.net/5i7rKYIjsvi0AXEl--SDfE7hwaRcH8JNTVYrfuWPRm0",
+  "rarity_rank_hrtt": "376",
+  "rarity_rank_stat": "1675",
+  "name": "Snake 808",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/zp4jBsMJ75MJr89wYcP0iJ1_3xko8HmY327JDi2357Q?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Coral"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Sewn Shut"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4036"
+    }
+  ]
+}

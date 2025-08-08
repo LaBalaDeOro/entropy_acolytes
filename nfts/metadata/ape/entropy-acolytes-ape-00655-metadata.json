@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJVzfWYhuNdMRxswAj252vh7AcgEYoDBwJbo6q9gW5",
+  "metadata_uri": "https://arweave.net/3J7CJBWCEKcdVRb7VU7LORN1Zs-uaYq1XU5v1cdqYzA",
+  "rarity_rank_hrtt": "248",
+  "rarity_rank_stat": "178",
+  "name": "Ape 655",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/0shfocquLLsbCwSnOwHeCmq-TC06Y2Wa0EsODd6t5YY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Gorilla Vest"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1091"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAFVKNVy5HJ6UU8TCYntQUxouxrMwFeBYPhtzecrW3x",
+  "metadata_uri": "https://arweave.net/eNAEJgjx9llVXfqEcCVuNtzNf2MvIpw1S5wsGFx70Ng",
+  "rarity_rank_hrtt": "1177",
+  "rarity_rank_stat": "2999",
+  "name": "Whale 5413",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JwZw3DsBv1KnzaptzRfBYFNpsZCy2lTuW51lLytnr1U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5413"
+    }
+  ]
+}

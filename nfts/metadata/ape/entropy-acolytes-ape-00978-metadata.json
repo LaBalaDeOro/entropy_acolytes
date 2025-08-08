@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKvzApv2vvVtLdkpHb13g8yuXargz9ZGjVp1F7RLzc",
+  "metadata_uri": "https://arweave.net/MP4JuCmEX4VNgEMsNkRj19wU-_fgK1mWEOq1PvXdaYA",
+  "rarity_rank_hrtt": "2107",
+  "rarity_rank_stat": "1640",
+  "name": "Ape 978",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lGMmAucOexSRZW3iqLreNY3WS8DCYhzzp89UOhRvtfE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1630"
+    }
+  ]
+}

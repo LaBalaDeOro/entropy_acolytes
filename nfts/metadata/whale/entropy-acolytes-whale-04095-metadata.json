@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eABpJmoBtNCzw1GwtziPqMmTht8jBNii6i3PVdiJX1P",
+  "metadata_uri": "https://arweave.net/QWcfNQaGYrDN9dXygUnFVw7ml_t3i-iCa3trPkFLwVo",
+  "rarity_rank_hrtt": "1800",
+  "rarity_rank_stat": "5668",
+  "name": "Whale 4095",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/THYT_hgnPZgxY-P4_8XF4JK-5JIUd1Rn_Nper7IVEXo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Whalenciaga"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4095"
+    }
+  ]
+}

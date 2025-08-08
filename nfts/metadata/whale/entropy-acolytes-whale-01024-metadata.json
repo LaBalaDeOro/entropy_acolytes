@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAbyGKqafjTZP3obDCx3k4gSrWmCEtepS14UBnPcaCq",
+  "metadata_uri": "https://arweave.net/EzZ7Nsq4TPFscq_YnWlOPE4VvOJgGA9vtI_qVYgA5Uk",
+  "rarity_rank_hrtt": "1167",
+  "rarity_rank_stat": "285",
+  "name": "Whale 1024",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_bvkSC0tJV6j0JVU-u9qqkJyUXTmk4Nvd84STyO9KQQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1024"
+    }
+  ]
+}

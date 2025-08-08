@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqvrxongkgNqAmfZ2MLfVGzkwkg1X4eNkQoVwWyivf",
+  "metadata_uri": "https://arweave.net/ZaYMHxfhe0jTvueJJ-xWH-fXgl6Era5RBvv0r4xTbNA",
+  "rarity_rank_hrtt": "2879",
+  "rarity_rank_stat": "5330",
+  "name": "Snake 369",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/wMbqelJMf6N2S6m2RG5oBxJ04GPNipaqfWMrZ2JoylA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pink Garter"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1842"
+    }
+  ]
+}

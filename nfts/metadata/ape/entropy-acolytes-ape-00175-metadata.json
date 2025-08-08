@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGZQF2kXHcw8Xw1qM6sBe7XVsNBrQ7jKayLFiZTd5J",
+  "metadata_uri": "https://arweave.net/YE9kq-bfFhfDa4zzLU4EWl5EUFc0Wg-z2wHFzwl0eFk",
+  "rarity_rank_hrtt": "2575",
+  "rarity_rank_stat": "403",
+  "name": "Ape 175",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/VnNHXrOWM937Qy_edS2tTB4eE8GGP-sGMo0k4mUdRJ4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 291"
+    }
+  ]
+}

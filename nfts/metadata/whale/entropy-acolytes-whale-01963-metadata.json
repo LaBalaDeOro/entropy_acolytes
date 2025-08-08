@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6XfZ1ZDp8SDxK5KbbyW8Xy86jANAwDhCPe7m6zweG",
+  "metadata_uri": "https://arweave.net/ijbRcUy5Y_bMBneS5US-oGv7-Tbd5Hgwu09wAUdfh3E",
+  "rarity_rank_hrtt": "5793",
+  "rarity_rank_stat": "6432",
+  "name": "Whale 1963",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tgK4tloCpqc5NhMFHD5-IC45Th_LMCVVxBGZET-tXjI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1963"
+    }
+  ]
+}

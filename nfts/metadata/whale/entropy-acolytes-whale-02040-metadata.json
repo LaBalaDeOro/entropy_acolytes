@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeGwFm3B6QtjfKmFaJ2W5AdjAYmYNtnsKPSRKdMkmZ",
+  "metadata_uri": "https://arweave.net/9EVmrrL9SQZXprpCJaGem8puZRpZphAgJqpt4c-DjRg",
+  "rarity_rank_hrtt": "6372",
+  "rarity_rank_stat": "7935",
+  "name": "Whale 2040",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fvmkYtwgWY0v-gKyzi9erqQN4HaRH54FEsLIUtXL1es?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2040"
+    }
+  ]
+}

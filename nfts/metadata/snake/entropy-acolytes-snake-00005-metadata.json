@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVPyCAKGmsNMWkib7gD3rq2PgiTReK9CSaWpyPx7G5",
+  "metadata_uri": "https://arweave.net/cySPl8T9bbC8vBvbquIW83YzmMo3KFChIB6iuGgL6Z4",
+  "rarity_rank_hrtt": "589",
+  "rarity_rank_stat": "621",
+  "name": "Snake 5",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_4KZuBrYMSQ0AtUwuUjH7s6LwGMGGE6yStlzxlGEF4I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Third Eye"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 23"
+    }
+  ]
+}

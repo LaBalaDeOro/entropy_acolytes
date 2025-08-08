@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6djSDfK9txC9sL8kMaGzVr2uuxwgPHBhMiBbwHbTh",
+  "metadata_uri": "https://arweave.net/ADQgzzjJi-bkbFIaRlM6Gh2PN0JIvufA572wnkAtA64",
+  "rarity_rank_hrtt": "4774",
+  "rarity_rank_stat": "7798",
+  "name": "Whale 2012",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BS1vJrcU1Q0wfqGqP-9CsDnA7m8S_fi_Wp8t0fOs8QA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2012"
+    }
+  ]
+}

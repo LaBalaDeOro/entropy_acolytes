@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAatJoiEkgAZXu7pSMzyFh7NkiY92r3zLHWTBUASVQt",
+  "metadata_uri": "https://arweave.net/QberNALqRIcJfR7arLI1AWy3ri8q8XjGnyfDiGjXQW0",
+  "rarity_rank_hrtt": "4151",
+  "rarity_rank_stat": "1965",
+  "name": "Whale 553",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/y1tffX2xFYh8p-YqS_iek8tJa9TTvYlLY3q_3cDw_gA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 553"
+    }
+  ]
+}

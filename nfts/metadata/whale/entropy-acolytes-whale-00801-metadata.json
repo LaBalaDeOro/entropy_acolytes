@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3LdKwRdBq2ARW5Rnb1tH9W8DY8jW6fkxkJpWojJGn",
+  "metadata_uri": "https://arweave.net/4CixzZTfX3peLaC8dwdlyocJodocmuWc-mZg8Hx5UCE",
+  "rarity_rank_hrtt": "2446",
+  "rarity_rank_stat": "6391",
+  "name": "Whale 801",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ihF0tCnJv39IjZ_NMf-a_fT_l8bRmtk0MxL90znX5o8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Beast Mode"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 801"
+    }
+  ]
+}

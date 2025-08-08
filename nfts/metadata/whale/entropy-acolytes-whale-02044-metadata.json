@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeGyTbaJ2GhSWUDfMfqq8X2qSbpVmpxDSr5N5STTqA",
+  "metadata_uri": "https://arweave.net/G83iYu4yZjWCQbd_NLpJx34FVHgpuHre4jmP4zjffIA",
+  "rarity_rank_hrtt": "1773",
+  "rarity_rank_stat": "6221",
+  "name": "Whale 2044",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/SEMaicQvZzrelSXuotTPcP02eLckR7EPSqcIWXDBlnQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Drooping Tongue"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2044"
+    }
+  ]
+}

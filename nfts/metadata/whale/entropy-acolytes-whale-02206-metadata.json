@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA7DEWSM1gckK7YqwaMgVo8jZp1NMYJFTnT2RTN9TMy",
+  "metadata_uri": "https://arweave.net/s6ODQXmzb123UZdQT4tEtqbKlgK1noryN9UpJfUOeF4",
+  "rarity_rank_hrtt": "5867",
+  "rarity_rank_stat": "6721",
+  "name": "Whale 2206",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DS8tRY-ug6rBgi4IG2PY3T9kznpzjQb9gfVLQqpRQQQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2206"
+    }
+  ]
+}

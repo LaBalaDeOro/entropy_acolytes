@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHm2yGY6JacA8hcHi5bwfd195HEsPi2RjthF6vr6GB",
+  "metadata_uri": "https://arweave.net/iF4zPdmbJB7rIfZ28lULW92J4WssvBEWwgQE1jYAfpU",
+  "rarity_rank_hrtt": "1281",
+  "rarity_rank_stat": "537",
+  "name": "Ape 468",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/rpO1ac6g7QuiK3kCS1LZAsMTE12hZPtalG9OGt5WL5k?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Chain Man"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Selleck"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Scar"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 780"
+    }
+  ]
+}

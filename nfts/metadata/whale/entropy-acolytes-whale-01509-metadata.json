@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5GeBEWv79FTGc3RveKY56LmwfNzdC91FDhEAa2kwY",
+  "metadata_uri": "https://arweave.net/vF7YieWTioSvaDzo0TRnSlkA2LOUBZGDUFzomHof9xQ",
+  "rarity_rank_hrtt": "457",
+  "rarity_rank_stat": "2754",
+  "name": "Whale 1509",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ND-b_8vgvwZHEXPyfByz1qSr0W4m0Qq2um_od32tZ2A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1509"
+    }
+  ]
+}

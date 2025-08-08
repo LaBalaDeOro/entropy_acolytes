@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA7H2oJ7Gsj92GKRhqud5PvAX7hcwS1LC2n6JXhoKQV",
+  "metadata_uri": "https://arweave.net/31I0L_DwtE_wded7Q9j5Fa8NAa3z_SgKo34CYosltIg",
+  "rarity_rank_hrtt": "2005",
+  "rarity_rank_stat": "3520",
+  "name": "Whale 2251",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ELv5hPcWwAx3ho7JhEXNVnRirVEJ_Ss5PwNMwgZhmtM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2251"
+    }
+  ]
+}

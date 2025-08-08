@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAsGfdEmGMQxDsBCo4Ks67ScqmTewBW2gLYPVTd5VpV",
+  "metadata_uri": "https://arweave.net/3j2CjznpygO7NuQaO3hfJtU507Fl9qo9sTG5Mk9LcHg",
+  "rarity_rank_hrtt": "4591",
+  "rarity_rank_stat": "6515",
+  "name": "Whale 2419",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HF2ZSvtjJVSXslKi_oIvL-u8zDTzt2Vgx9p_N-RIoew?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2419"
+    }
+  ]
+}

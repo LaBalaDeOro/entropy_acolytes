@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAoa9oj36Chix43qT8PVxQhTYGfTnmBUskVscyAwXa8",
+  "metadata_uri": "https://arweave.net/r5EdLVIqNXCcv0aewi28J2rutJl27nV2WtqQs5vwmrc",
+  "rarity_rank_hrtt": "5170",
+  "rarity_rank_stat": "1885",
+  "name": "Ape 893",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/r4gZukJaC_DVIPhyikzpnZkz8Bt3M9MHDIcRGvpWGGs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1488"
+    }
+  ]
+}

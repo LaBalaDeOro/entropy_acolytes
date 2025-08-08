@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6d6YnC1rozjQ1zxUB4fq3vbBF32ztBsEHEbn9mD5w",
+  "metadata_uri": "https://arweave.net/VY7UVipMT-hhCM4eWVg4LQMVxM5jSeqiqKkxMxLEvdg",
+  "rarity_rank_hrtt": "9440",
+  "rarity_rank_stat": "9662",
+  "name": "Whale 2008",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/e9ZTQJIz_nb-deELuvpcDmtcy9UW4USKyDZnXnsWzdw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Foreman"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2008"
+    }
+  ]
+}

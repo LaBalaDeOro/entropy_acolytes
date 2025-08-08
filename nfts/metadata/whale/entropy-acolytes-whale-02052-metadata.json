@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6jJmvVa1MkXLtqNhUCGK7h2wzht4ck3bkA5iAMBaH",
+  "metadata_uri": "https://arweave.net/xbXnPtxm6e5TBp77k2o8YjsuweUDMsZ0n_fuHcTMz1E",
+  "rarity_rank_hrtt": "568",
+  "rarity_rank_stat": "3560",
+  "name": "Whale 2052",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/q06tq9zNpf808nzGqlueIL29oYkf9iLQtmXm6huLUPI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2052"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZVBpHoKATVHz8BFA9LcQJ9Xexpf9pv2MJFrpyMNcy",
+  "metadata_uri": "https://arweave.net/GwTPeI7o7yazP2_xMvsg-0C59cZgXuD_kcBxcBip8O0",
+  "rarity_rank_hrtt": "55",
+  "rarity_rank_stat": "1218",
+  "name": "Snake 1038",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/KyxA8fPA6OuxWFM7jZOhtCASDVnb0Eagyof_kGAZba4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Martian"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5186"
+    }
+  ]
+}

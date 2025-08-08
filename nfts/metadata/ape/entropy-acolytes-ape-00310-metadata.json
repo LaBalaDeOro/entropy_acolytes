@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAH2Td71pt4U4PB7bGckLcLXG8yDLEXTfUYxPzVWAoy",
+  "metadata_uri": "https://arweave.net/1y_bg1P70uoNM8kkgo7y5WfKb0QlDUZLsnClHY8_nOA",
+  "rarity_rank_hrtt": "3840",
+  "rarity_rank_stat": "2344",
+  "name": "Ape 310",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/GlwOL2SLuXcYNiOZXg8l7_aqoCekx3x5c2AmNkNWlA8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Black Beret"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 516"
+    }
+  ]
+}

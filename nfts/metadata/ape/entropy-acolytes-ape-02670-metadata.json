@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eASmkdGmMuz9oBbmp2KUJ1dUbFhaC4WcH8yrumVxs3a",
+  "metadata_uri": "https://arweave.net/pNbnOxgnz6TCjMQO9l-Q5gdcTiJrg256y8Z9BCebupI",
+  "rarity_rank_hrtt": "2265",
+  "rarity_rank_stat": "992",
+  "name": "Ape 2670",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/NUHq6gNY2SjDV1Fi2ywQCNOriJ8XeLFC6Sf_b9g8Nxo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Warped"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4450"
+    }
+  ]
+}

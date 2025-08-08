@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAUivAkN6gNwpZoFaD84L2e4ikyHCMrakZ5nUyzXmzL",
+  "metadata_uri": "https://arweave.net/qoOghDzNxX6ObSyWu-3ub5OXcDLR_rCaZmlgfJSpQUE",
+  "rarity_rank_hrtt": "6210",
+  "rarity_rank_stat": "3961",
+  "name": "Ape 3168",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/m0h2HSoryqeEGUHfzetikv85hPZpxZ8bNT577L_471U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5280"
+    }
+  ]
+}

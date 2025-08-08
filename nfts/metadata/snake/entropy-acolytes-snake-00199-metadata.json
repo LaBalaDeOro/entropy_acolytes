@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWFrehKBsuTRBp1GLpapfB7pidz5MPLBKK4oaNWUry",
+  "metadata_uri": "https://arweave.net/TNWoKDe9D1c6yRd5AGKUL7zOL3e8tQody4u4DinOeMo",
+  "rarity_rank_hrtt": "1710",
+  "rarity_rank_stat": "1309",
+  "name": "Snake 199",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/JcoWRvUlnGF6gnrI1hiqwi0XJmtrq9RuWaikVNHvAiw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pink Garter"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 996"
+    }
+  ]
+}

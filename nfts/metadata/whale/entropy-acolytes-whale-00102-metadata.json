@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAZzZfyFAUFMRfTVpZdYJKG6Zs8kzbcoYxnsHGCJjUY",
+  "metadata_uri": "https://arweave.net/TFIwaFMnVQ5B2WtXPthmJK37b16heCL7L1K_CT4CV94",
+  "rarity_rank_hrtt": "5290",
+  "rarity_rank_stat": "5424",
+  "name": "Whale 102",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/-eVPke9oNu2eo5vC9_OfaiCiF0aGxFsUL8OvHRSFdLI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 102"
+    }
+  ]
+}

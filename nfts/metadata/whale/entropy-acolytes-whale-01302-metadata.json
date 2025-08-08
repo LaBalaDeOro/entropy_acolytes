@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA4kKSqckw3gT6KTb6k98N2EtxVhyQ6BPEEPgAPtskJ",
+  "metadata_uri": "https://arweave.net/hlCxJ1xYfg8305E7ZNRnm4uPXF0_2J6JrsfHMdO6rjc",
+  "rarity_rank_hrtt": "1162",
+  "rarity_rank_stat": "5745",
+  "name": "Whale 1302",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TNcZOtC0q15jyRQEnWrElPDTvu_-eil8jz-3LUXhZbA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Beast Mode"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1302"
+    }
+  ]
+}

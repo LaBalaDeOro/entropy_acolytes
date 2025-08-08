@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZXP1kQpQuqcC2cWWU9Rx6M2YkjY4b6aiG6faPoZVk",
+  "metadata_uri": "https://arweave.net/wtcJyqrvYYcHWt9OJNVGe-xczYXMeTGEAEjjbSEHmCQ",
+  "rarity_rank_hrtt": "7033",
+  "rarity_rank_stat": "6420",
+  "name": "Snake 1055",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/gDFy-3ZyBbGGWTORii0N2cQ52bCCEmreeBKVGB37QUA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5273"
+    }
+  ]
+}

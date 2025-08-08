@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqivHJrWoNTrhhsPfY4k2GRwzgxJDAX7DTKh9PGTBs",
+  "metadata_uri": "https://arweave.net/QaMLF5Q4p1vrhO_R9Ll6iJGeoFLnuJoBFhqx6WEKsQI",
+  "rarity_rank_hrtt": "5974",
+  "rarity_rank_stat": "3825",
+  "name": "Snake 29",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9XJb9qgi1oTLIHQSwsi_OVFlNnhdtAc_E5MK1dSOcOo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 145"
+    }
+  ]
+}

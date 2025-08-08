@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAat3fYkfEgLekcfkfRpt9w5yz4m13Hdde4NeZHASpc",
+  "metadata_uri": "https://arweave.net/wUOQ3Fr_s67Q45j9v7WVge99bPDMb07YJ2yF3bVFfio",
+  "rarity_rank_hrtt": "1453",
+  "rarity_rank_stat": "3907",
+  "name": "Whale 539",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ndmnl0GSWt4hyS4vs-9HcDEycSdTMXpcE7C3ZjtnzJk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Power Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 539"
+    }
+  ]
+}

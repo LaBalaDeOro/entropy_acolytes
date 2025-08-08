@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPsPhqyofcuKV9VBsorvqWLtFgfbnVon9pJGHF1Sj3",
+  "metadata_uri": "https://arweave.net/FFo4mPk8N3e4LVG79gC0HLxSWxV0-vuBuxvPALWvqEs",
+  "rarity_rank_hrtt": "2533",
+  "rarity_rank_stat": "758",
+  "name": "Ape 1926",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/a7psBWyGrQF7ifrKeejCKa4bdh2-kQKzJLoqxV7Bub0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3210"
+    }
+  ]
+}

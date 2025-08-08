@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA65em4eteTRaPNCK9eaK7uhECrMQHmtF8U8TSHECGH",
+  "metadata_uri": "https://arweave.net/i7BVauO7Ov8hmbb9EkSJKeCRaE_dDGLT1MZC4q04cWc",
+  "rarity_rank_hrtt": "6580",
+  "rarity_rank_stat": "8847",
+  "name": "Whale 1790",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/g1zVLepuYwTeRGVVcjAHQPQi-8EEaybhMc5hG9tss0I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1790"
+    }
+  ]
+}

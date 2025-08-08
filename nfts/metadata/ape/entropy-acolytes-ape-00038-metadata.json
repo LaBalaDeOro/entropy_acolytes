@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAG5SaKYiBcuCWPAfN2Z8qUCaixPARxM64oy2CYqmuK",
+  "metadata_uri": "https://arweave.net/OgChuxCEDqNGnKo1Vu5QyxN8uuJS41BEDK77FDi9w0g",
+  "rarity_rank_hrtt": "1824",
+  "rarity_rank_stat": "117",
+  "name": "Ape 38",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/x_0klb7Q7QnyJlpMFo7o3AKP8Ot8czoluPwWR9INBnI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 63"
+    }
+  ]
+}

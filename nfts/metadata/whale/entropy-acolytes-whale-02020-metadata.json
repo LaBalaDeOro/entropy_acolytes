@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeEUSEweLhSsLn4XSAY7dUxqVMrfUwFjN73cUr89ry",
+  "metadata_uri": "https://arweave.net/4s-3fjXRI29_e302gsRgkU9XwVB4oUt_dDyYPwM9AVU",
+  "rarity_rank_hrtt": "991",
+  "rarity_rank_stat": "5427",
+  "name": "Whale 2020",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/WjIikxs03nhxLzubgKb1F1AFwxXoNiEXGuC-ltSzmrs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Salmon"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2020"
+    }
+  ]
+}

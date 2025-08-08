@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2uLEe71wwEmufDjb54hMABwaFUiZoTsDEqQ7EEUbd",
+  "metadata_uri": "https://arweave.net/fy1b6QsohJv4CcrNq-WLBe0aGI5Sqz7rlIfyWGbvtLw",
+  "rarity_rank_hrtt": "1189",
+  "rarity_rank_stat": "844",
+  "name": "Whale 661",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/66jfsSu7PfvTf1bRuK6Kknq16iKg1RbOWBcI2vNl4aI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 661"
+    }
+  ]
+}

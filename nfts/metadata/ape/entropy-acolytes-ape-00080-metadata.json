@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGDvXUXgFbkZ2GvcRmQpgsL71jg4WGJKkQrABL9a1s",
+  "metadata_uri": "https://arweave.net/uLEul5i0ApC04piAl82-C5L05aKtwBgCLzaKdYbokwc",
+  "rarity_rank_hrtt": "3488",
+  "rarity_rank_stat": "895",
+  "name": "Ape 80",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/merpQH9DpVkKL8N48koZIVYmDMxwAPXgrdICqqA0_iQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 133"
+    }
+  ]
+}

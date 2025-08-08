@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdyrUQWYf3igymurgp1fdkBNknF25vF5pw4pj5a1hW",
+  "metadata_uri": "https://arweave.net/LjMmIccT8CpNEudWn0fBzGI3AUCUYAcD2S3W9v9-KxU",
+  "rarity_rank_hrtt": "1369",
+  "rarity_rank_stat": "1690",
+  "name": "Whale 1898",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/MObvgTahgmE1S8sYlTKuOft9H3tIb2WncRFnDg5TdMU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1898"
+    }
+  ]
+}

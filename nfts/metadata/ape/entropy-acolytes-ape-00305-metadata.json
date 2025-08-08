@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAH215jKWfFkvL8WsLT9nWWNE2occ9Dv6HUXDJPNoLP",
+  "metadata_uri": "https://arweave.net/-y3fy6Sc0Fx5MYqisjk8ujBq2imuDsKsn85kiFxWipc",
+  "rarity_rank_hrtt": "4245",
+  "rarity_rank_stat": "2732",
+  "name": "Ape 305",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/cSdY7wly_I-JP1yXeJ19rzeeRtv_M3MOQEngiLbLP9Q?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Durden Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 508"
+    }
+  ]
+}

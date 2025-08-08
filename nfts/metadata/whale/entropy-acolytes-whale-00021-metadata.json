@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZn7qvzRuKA5t9p84aAABgzXmsgmsh5ca2HuWi55U2",
+  "metadata_uri": "https://arweave.net/9ovg_kdy8bUjZDzJ2yszjqnaYAa5aoHU5dv2-WKYrO8",
+  "rarity_rank_hrtt": "4740",
+  "rarity_rank_stat": "7804",
+  "name": "Whale 21",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tok_GzZAb82g4qvJqiEgJI0ZPzSi-uf73v8ls_6CKsQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 21"
+    }
+  ]
+}

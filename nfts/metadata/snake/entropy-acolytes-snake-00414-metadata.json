@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAuLqcGDhvEXCXRE2X6iPUREPU8HNE15o5UjKXtNr6p",
+  "metadata_uri": "https://arweave.net/WF641b6qFW8_1UY6t81-21KogIS4OkbdHwnAEdcbNtQ",
+  "rarity_rank_hrtt": "79",
+  "rarity_rank_stat": "267",
+  "name": "Snake 414",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hqsyZg-sVi6KU-0xBXSMes91XD4K-UKg8k9BoC9QmZ0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Avatar"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2069"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZLXq6L5DxatNYZQQKh1SwAKTKUgL6ReAyHWXnHKdK",
+  "metadata_uri": "https://arweave.net/drab-13v_mgEM-Jy6fH5fTkayMWXSVhIH1J0AMypMJA",
+  "rarity_rank_hrtt": "4823",
+  "rarity_rank_stat": "6503",
+  "name": "Snake 1003",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CtBv_-DumwgMSpsaNWWsiqSD3kejwot4bllhciTTO2g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Black Mamba"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5013"
+    }
+  ]
+}

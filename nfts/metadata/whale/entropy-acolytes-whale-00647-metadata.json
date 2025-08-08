@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAb8R5XTXo8XrNZ9jB6eTdX6YSrBLx5p14aDzPqhg4m",
+  "metadata_uri": "https://arweave.net/gl9rE3vvNbheiTDSvL39Ohbkr7UfJdZzBgc2iaTVPlY",
+  "rarity_rank_hrtt": "2729",
+  "rarity_rank_stat": "4294",
+  "name": "Whale 647",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZDMY9G4PvbQiKCOSB48eAdtWa2q9x5rWgqFrtt7pLtU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 647"
+    }
+  ]
+}

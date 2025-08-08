@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArkaqWcc7MCTbZwoBMBMKuq7Per5sbGfDfz5fvZQtH",
+  "metadata_uri": "https://arweave.net/x2MwrO1Jpix1R5il4OI8vyHbljxuCtVOhD-UsqwX5RA",
+  "rarity_rank_hrtt": "154",
+  "rarity_rank_stat": "1775",
+  "name": "Whale 30",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/glvCvCdS6ww17Oq2UpNCV0WAJb3CBWeaTGU1F4n_zyE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Energy"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "SOL Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 30"
+    }
+  ]
+}

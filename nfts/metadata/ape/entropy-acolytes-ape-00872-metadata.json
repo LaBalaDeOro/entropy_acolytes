@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKVN7p6aFZnfvrbFkTq8yRbFaXGoTVpBiKaZKDaX6U",
+  "metadata_uri": "https://arweave.net/-3uYdiWX9DK0TppbaoDZ3816wFMSfeBCJu7gkzJZ4Iw",
+  "rarity_rank_hrtt": "5224",
+  "rarity_rank_stat": "2730",
+  "name": "Ape 872",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/sdntcL0idLQ2eQPR2Ta0c5_WvoIpq5QALtSbGhMpOgs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1455"
+    }
+  ]
+}

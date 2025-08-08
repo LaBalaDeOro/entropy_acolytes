@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAc96oYPvPHoVRosessAEPydBvdStDLs1d4AJQRGYny",
+  "metadata_uri": "https://arweave.net/nNYs-nmKu2lIj-o59yLMXlVED_IsmL0RI3qra3inue4",
+  "rarity_rank_hrtt": "7165",
+  "rarity_rank_stat": "7670",
+  "name": "Whale 1100",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DC0kq0xTv0KmstM7u74GIgt_d-sqaL_Ts8T9OBA-lHg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1100"
+    }
+  ]
+}

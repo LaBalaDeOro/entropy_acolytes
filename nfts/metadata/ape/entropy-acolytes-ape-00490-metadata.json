@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHr3evtemmXQTDYX5t9RcKqvwZGvUQ52Bks2JbRyvo",
+  "metadata_uri": "https://arweave.net/_a_UjdIV-wQKU_142fNKMkTcOa3N599ZsN2vx39l7jI",
+  "rarity_rank_hrtt": "1568",
+  "rarity_rank_stat": "1449",
+  "name": "Ape 490",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/amIJKw2l0h1PAiayfzA5DFxZUr5iDNh1xSNnH6nf-80?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tetragram Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 817"
+    }
+  ]
+}

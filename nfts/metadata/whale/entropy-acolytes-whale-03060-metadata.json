@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA9NRpZv1HTt2D9SEz5SB2G2SbAbye65cbVT6xNpVgX",
+  "metadata_uri": "https://arweave.net/VkBd7W7GmRdFSZR9y9KSXxPeFvKd1Pz8Zh4bW_YNYVc",
+  "rarity_rank_hrtt": "4979",
+  "rarity_rank_stat": "6444",
+  "name": "Whale 3060",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/a0KLk8RUjdxMkvlm3Re0qXl9DU4tb23S8L-yPNabAC4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3060"
+    }
+  ]
+}

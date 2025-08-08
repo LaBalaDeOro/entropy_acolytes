@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1CsPnnRpMqo99PYfpnkkCfDfY8yNFQ8NXZQQMQqaJ",
+  "metadata_uri": "https://arweave.net/uQoIhQ7fQ4cdhuOxcS16v744kzyBM13V_ybSn9p0TUc",
+  "rarity_rank_hrtt": "7662",
+  "rarity_rank_stat": "9571",
+  "name": "Whale 72",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TuMG9_wGjt9sjl1LgdWMcHnFMyQINcl20YOsdhhlELM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Durden Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 72"
+    }
+  ]
+}

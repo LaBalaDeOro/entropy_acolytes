@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbhTPAMg4QpogqA1yeYVSSKBgWXX3WpBL8rjTPS39C",
+  "metadata_uri": "https://arweave.net/zZ3xgZNWNWfib6I8S-tgZ7eZ3W9vbgEuAI07QhP4MSk",
+  "rarity_rank_hrtt": "3083",
+  "rarity_rank_stat": "3817",
+  "name": "Whale 905",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/8jxFdRXKaxPbAVTd7mf8LsxXK4H64syzaA5CojP4dY4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tats"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 905"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKcYEXiGgfq3r8UQmBLMmNn2io1MgQD72Qo8Gp8x8c",
+  "metadata_uri": "https://arweave.net/ozoymXZC3_enDnGJamQJT0qbLD3j8EuAJpOf2SVuebg",
+  "rarity_rank_hrtt": "3822",
+  "rarity_rank_stat": "1519",
+  "name": "Ape 906",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/keRk1dvFlKI9teTgjASsKtgRPUlpDHYfUSTqfiw1oCo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1510"
+    }
+  ]
+}

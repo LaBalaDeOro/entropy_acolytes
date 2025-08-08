@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAX6N27h8WUBQt4rFELTwQT7fLY6J4JxpLBJRNbGN1J",
+  "metadata_uri": "https://arweave.net/upT3KDjEcpkhmb5vwbScuaOtBYF2-vPWlJ8KtCm-aWI",
+  "rarity_rank_hrtt": "5016",
+  "rarity_rank_stat": "4853",
+  "name": "Snake 384",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/KsP7xIMKzixBGokd5VuPU7O_c9xY_wFVxUek_nnJFl4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1917"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6ajKakosES5nCfXojeKXTGNGLT66kbnGCCm7zrxmx",
+  "metadata_uri": "https://arweave.net/xhlgSuO7uHlfVKki1hGoGpqnUJHHUp2rP2eIafacrZw",
+  "rarity_rank_hrtt": "1196",
+  "rarity_rank_stat": "2056",
+  "name": "Whale 1979",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/o9COgGsSpViHjH9FGFvzrkfT_KqNg8vb2XAmL2JyhPE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Laser"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1979"
+    }
+  ]
+}

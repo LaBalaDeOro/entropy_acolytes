@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAFziHFvnLL22bwvzAt7sMu6qe4pWGg9NPr9ZjidCwt",
+  "metadata_uri": "https://arweave.net/dhqqeRrwKRA10vJgyzWeGXddnatNT4HNAtHZRtidRJg",
+  "rarity_rank_hrtt": "609",
+  "rarity_rank_stat": "175",
+  "name": "Ape 22",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hT3bL8p1sNHipQWuR2ydpO3ZdxrLhIDDQbqMzHLPSOI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Masked"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Mask"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 37"
+    }
+  ]
+}

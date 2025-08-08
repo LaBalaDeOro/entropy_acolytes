@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6HEW85eDjSEFCbviBE2oMv9acVQ2KZXfKBEnEVp2T",
+  "metadata_uri": "https://arweave.net/NT6OX-6vwNTkYMWZCQ9Riivbm65RFg-SICWG_4APf_0",
+  "rarity_rank_hrtt": "321",
+  "rarity_rank_stat": "2155",
+  "name": "Whale 1880",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DW-eljjuJ9XYJ_v6b1aFu9GjCCNC1SUJgm1EQwDa7Z8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Snake Energy"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1880"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVN9DJvn9vf2jb7TFR53Qc9E9dk8dChcJbMNrSYn1Z",
+  "metadata_uri": "https://arweave.net/L6UJGlGXyTIoeMmBXIMgKLtinEcgglGD1_QJ3cKgVL8",
+  "rarity_rank_hrtt": "4440",
+  "rarity_rank_stat": "6024",
+  "name": "Snake 2",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/epDxx13YFIETXGWMXmhxbahe4d2dBKTojsAEQWvNGTs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 6"
+    }
+  ]
+}

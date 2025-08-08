@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3zV1pyDxDmPajfhmAouVV3mT4RDxUF56rzQuk9NS3",
+  "metadata_uri": "https://arweave.net/Fq0i-N9la_uxQNhv1N3WvCRHfKVq83hTKjsg1uyKl7M",
+  "rarity_rank_hrtt": "5716",
+  "rarity_rank_stat": "7968",
+  "name": "Whale 1021",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dmPwQqVWfQc5MnujFLrKv6DE8v1jLEv-N0iGW-CoPxM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Chemical"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1021"
+    }
+  ]
+}

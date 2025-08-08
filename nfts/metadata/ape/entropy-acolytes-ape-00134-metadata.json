@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAGSJQRo3QGvEpGQXAp8GrefTDtqJXuFyzRznztfN7V",
+  "metadata_uri": "https://arweave.net/Ng5av1dof__JqGPBGlVpbFL6mtVLsdvoOD35WRBPBd8",
+  "rarity_rank_hrtt": "4955",
+  "rarity_rank_stat": "2345",
+  "name": "Ape 134",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dYXhWspshVM_RnMSWTd6m75XXSnwGKDF0wqkrUe-DzE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "DePIN"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 225"
+    }
+  ]
+}

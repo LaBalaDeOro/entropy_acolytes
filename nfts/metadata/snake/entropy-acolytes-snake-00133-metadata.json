@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVweLt2rKGCPTDjZNebKJpMTTURLn2hJpiLLCE7C7j",
+  "metadata_uri": "https://arweave.net/mdfy9rrraeOxpPpcTSf3bPT9NNRHnF5Ux5RMG4J-S3Y",
+  "rarity_rank_hrtt": "1127",
+  "rarity_rank_stat": "300",
+  "name": "Snake 133",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Icot5Qz1Ca7XOP4kON_ERZDp7HOiHuq4N9GvziMGMeM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 661"
+    }
+  ]
+}

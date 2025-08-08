@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAe9enpc8xTSH21dW18MDz5r2YWpxtj5YrwmXEyZE21",
+  "metadata_uri": "https://arweave.net/hqSwJI8-JbvjenGRjtHDy9RCr2DusfP2VffxACKxR3E",
+  "rarity_rank_hrtt": "1667",
+  "rarity_rank_stat": "4498",
+  "name": "Whale 1976",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/wvy43ROUFl4rrHeze2WghYehaTBBdI5A_b9VKrISWqs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "DePIN"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1976"
+    }
+  ]
+}

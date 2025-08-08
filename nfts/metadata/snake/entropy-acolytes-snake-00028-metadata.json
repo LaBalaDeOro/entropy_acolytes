@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVWb5p2f9MGK1cB2Tpz574cZ4tARG24m9EGb4PhTYh",
+  "metadata_uri": "https://arweave.net/IEP2yM7J5NimkyazmCVMFSj6XPd3WCD17OyFdAFPpo8",
+  "rarity_rank_hrtt": "2306",
+  "rarity_rank_stat": "1900",
+  "name": "Snake 28",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/9BGdUD4DqyFgVGszPLDEQyYBhIU1xC-D4kFonYnKJNg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 141"
+    }
+  ]
+}

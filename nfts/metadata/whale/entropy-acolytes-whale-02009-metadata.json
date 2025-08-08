@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeDWSykV1QEa2CdAN6J6GmyMecXpbBJyArL3ZyQaoM",
+  "metadata_uri": "https://arweave.net/ojin_Iz-fBrxXcf0sN6V_yZOmOCZeinqnHKNB-f-8jk",
+  "rarity_rank_hrtt": "5511",
+  "rarity_rank_stat": "6325",
+  "name": "Whale 2009",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/br7uWLeGfBS2hJhmJCgzw8i7g5impqyebkXZ1RBUs5U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Quilt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2009"
+    }
+  ]
+}

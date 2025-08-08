@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqjxMBgafDgdbyWAaUBcNRvNcypc13WKzZR1VJkWfa",
+  "metadata_uri": "https://arweave.net/eAElPDVGKwnYjZj-OqklgYz0jY0fNdGe_z86AHVQbYM",
+  "rarity_rank_hrtt": "309",
+  "rarity_rank_stat": "1035",
+  "name": "Snake 43",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hndfQjlonhUfjkeflxo53YXB37nB5KJm4nyt3cOmzeE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Sitwell Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Big Brain"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 211"
+    }
+  ]
+}

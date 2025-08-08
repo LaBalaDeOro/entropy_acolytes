@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAG7ua5bJTqxTdhyanPodWQUtc8fpbPbLvAEyRHHpfx",
+  "metadata_uri": "https://arweave.net/rtQIvN9TRJIyYSOD_bb8uwzpY-pLTjdrosIr_xQqxpA",
+  "rarity_rank_hrtt": "144",
+  "rarity_rank_stat": "64",
+  "name": "Ape 54",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pqLTi4G0HJ_8mubGTKPJZbK7vKUYWPBlWND6tumnAA4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Yarmulke"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 90"
+    }
+  ]
+}

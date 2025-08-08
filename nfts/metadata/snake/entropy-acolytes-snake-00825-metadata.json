@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArTCQPBx6VXwQfnmKPs81rLz2syceGjZFSXsCipYoD",
+  "metadata_uri": "https://arweave.net/gQvPiIEUqE02lFCOdiXAqTWcSTza8ADvu1ortDyGcTQ",
+  "rarity_rank_hrtt": "8780",
+  "rarity_rank_stat": "9051",
+  "name": "Snake 825",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/MgweW5JGFlE9bZ9eZHf1zFsP2dPNUbz2-bvOI567Z5U?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4121"
+    }
+  ]
+}

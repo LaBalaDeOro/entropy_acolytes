@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAaHS7XkEkz7g9KBfHGD8QQ6ZxSwqBCV2fZGUtG4Bz4",
+  "metadata_uri": "https://arweave.net/h7iDPWpwRBfQt6cpK4yClGWiheWkFyRcsRlB_RQzEK8",
+  "rarity_rank_hrtt": "3937",
+  "rarity_rank_stat": "6947",
+  "name": "Whale 199",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/QQWbZeBpzTXYl0WuSe3miofKuyad1WWMALdC66vMfiY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 199"
+    }
+  ]
+}

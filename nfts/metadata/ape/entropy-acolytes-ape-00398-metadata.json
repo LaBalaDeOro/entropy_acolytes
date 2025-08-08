@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHTSQWwvin7ajcJJxacoYYfbAmQoGAC6JKiPbeFeXw",
+  "metadata_uri": "https://arweave.net/bJOAF4ELBSzsyJLtDZjUxtCGY-HC6K6Afw4gZ_EYq0k",
+  "rarity_rank_hrtt": "8928",
+  "rarity_rank_stat": "6002",
+  "name": "Ape 398",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/t6z1xvRrlwx_qDZPpXnFICT4OslZ9BidVctXtaTVlP8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 663"
+    }
+  ]
+}

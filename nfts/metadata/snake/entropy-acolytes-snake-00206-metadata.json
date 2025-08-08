@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAWKAscjYp1kpr1TYgNF9pzRjbbpji8e3n9YfyYB1hP",
+  "metadata_uri": "https://arweave.net/oEte41uD4-8ofoU_-tNXgK1899_JKKZ-uDMUfMznjhg",
+  "rarity_rank_hrtt": "2232",
+  "rarity_rank_stat": "1047",
+  "name": "Snake 206",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/amSTy2MIsqH9SOVq2NS22ily1Mhix2D7t-m3o0wGz4g?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "POW POW"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1026"
+    }
+  ]
+}

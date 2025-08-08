@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdzUaC4GFgQTmBsz7b1HohPmpJQhJCSZ2EvBa2B5BN",
+  "metadata_uri": "https://arweave.net/vovzieTGxdRs9_Dq7JG0zMX7NxaiA7uIfRvmEFAZwl4",
+  "rarity_rank_hrtt": "1527",
+  "rarity_rank_stat": "5968",
+  "name": "Whale 1908",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/HRu97stT-f4RZ3Cyaz10i9AWhTeE7Gfos5REDnlWBYc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Brazil"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Pout"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1908"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPmBWDB7Wg5Q2LSTFgskXR5oT2i2ChbWvp5v7ALJgA",
+  "metadata_uri": "https://arweave.net/hnn5iKcVMmxsq7P1EqR_71bmk8Z_t9TT2UlbB25F9oc",
+  "rarity_rank_hrtt": "1001",
+  "rarity_rank_stat": "979",
+  "name": "Ape 1902",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ef18FtZexiDKhOqE3bq8Eqf678nduJHwo0ndfaRrfZY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers II"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3172"
+    }
+  ]
+}

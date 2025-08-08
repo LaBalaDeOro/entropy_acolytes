@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAG2w9gFBit5FSjXUt2q4W3z2utfGVTHhdaJprVfch7",
+  "metadata_uri": "https://arweave.net/qw0n84-3g3xbKfPKHGefeaTrazi3ChvqOXpvf2eu04Q",
+  "rarity_rank_hrtt": "5585",
+  "rarity_rank_stat": "2813",
+  "name": "Ape 30",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vX7iSkSU8QNwIa4aTkH-y5BP8lv1lPM9uSbwRvn6Km0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 50"
+    }
+  ]
+}

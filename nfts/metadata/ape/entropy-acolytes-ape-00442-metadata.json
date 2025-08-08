@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHenDUU8mA9WgJfNHsyJpUokW1WCAaAGtD1xtQWzcp",
+  "metadata_uri": "https://arweave.net/HJIo-6pTCWu1pdt-NWWq6keMsXjT5X6TW5iLOHqL1Y0",
+  "rarity_rank_hrtt": "473",
+  "rarity_rank_stat": "256",
+  "name": "Ape 442",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/bwQAuLlG6dkAz1ySHTSb5frbugum3eEaapc8L2sWpow?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Horns"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 736"
+    }
+  ]
+}

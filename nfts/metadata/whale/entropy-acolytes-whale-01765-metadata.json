@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAdfmzQ7hycGRdFu3vgqVYSrrYC2qToGtoac3B8RfuN",
+  "metadata_uri": "https://arweave.net/2MGv4-DNL69-H9oCJzAYa-r2iJOOiRqMB3efl8QzxvM",
+  "rarity_rank_hrtt": "7387",
+  "rarity_rank_stat": "4920",
+  "name": "Whale 1765",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/FdLFF2-WlS-OZ7rPnbwOHNRfeVaRXP5JCNF53cqkjvs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1765"
+    }
+  ]
+}

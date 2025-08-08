@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAo1k6xQqKGktnTMN1gPyheVqji9xzjzXaA9Yq2E9QX",
+  "metadata_uri": "https://arweave.net/klJeCdTSzZveO08cqn5E3iV8IUEgFO-2ikdN2rl6JtE",
+  "rarity_rank_hrtt": "3094",
+  "rarity_rank_stat": "974",
+  "name": "Ape 320",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_1OZBobyMhHiG9AYFZ9mvMaIrfExz-YWR9lGAam3czw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 533"
+    }
+  ]
+}

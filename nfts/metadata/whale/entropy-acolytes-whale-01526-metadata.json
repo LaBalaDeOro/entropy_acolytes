@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAd9F6sHLprrEjAsfvvTQ1VPZXnKVKhQezPHhMUSqRi",
+  "metadata_uri": "https://arweave.net/aU3aY0Sb-36ZD2PX4K_NyIKR2eC1XqSuajZi9fNYDX8",
+  "rarity_rank_hrtt": "1213",
+  "rarity_rank_stat": "1434",
+  "name": "Whale 1526",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CfjbCeynRipJn8-aNFOecbGpK_31FgB-IZYN6y7mFyE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Masked"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Welder"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1526"
+    }
+  ]
+}

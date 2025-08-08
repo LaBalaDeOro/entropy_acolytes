@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPrA4wgKQ5yNbbSsHvCyjN48JBUWF8czXJfp3QbbiU",
+  "metadata_uri": "https://arweave.net/EdmNaPFjhnhJON7jtAd_ShjJYnwa6tMCPBHpg2V5o58",
+  "rarity_rank_hrtt": "747",
+  "rarity_rank_stat": "296",
+  "name": "Ape 1918",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/jiIpFy9yexvmK5M-1Zhgj4GNdJlgWDEsXX4bJG6i5NI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Kanagawa Pink"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Pink"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3197"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYguJumFZKt6PLhNcgCnX4Bqp2i2JT96C987q6aFV6",
+  "metadata_uri": "https://arweave.net/pHxCLCkeIXjsTMyt9dYjnUFgZDOuElGsHgDG8HwmuXA",
+  "rarity_rank_hrtt": "1934",
+  "rarity_rank_stat": "1133",
+  "name": "Snake 835",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IgKs9ziHhe-ph--8jYB0_qy6i3EOigPrI3PuuBlHlAw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Noise"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Black Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4173"
+    }
+  ]
+}

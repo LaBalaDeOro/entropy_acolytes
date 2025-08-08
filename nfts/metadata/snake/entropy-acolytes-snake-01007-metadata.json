@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAuYjn8nPzyf2wDBbZ2LPz8fkcKZpw322GdbTKyFUog",
+  "metadata_uri": "https://arweave.net/beLAmNv7HdColFivDYVMZdX6qo5Scsqx32zRFai_x7Q",
+  "rarity_rank_hrtt": "5217",
+  "rarity_rank_stat": "4534",
+  "name": "Snake 1007",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/LKAdsfH5wCyovrpy0c-rynBE2WnP_2tXynRLQuEPTeg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5032"
+    }
+  ]
+}

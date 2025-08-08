@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKhTQgiNbeZiwCRPRdkNgzGcWsyJqxbDG2NsCJwhb9",
+  "metadata_uri": "https://arweave.net/y-wqSMOUQpg-0l_VU_fgmv5Bg-EUiN1eXpbcEPa1CEA",
+  "rarity_rank_hrtt": "4376",
+  "rarity_rank_stat": "3011",
+  "name": "Ape 926",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ZxHmjf-UDjCXPrtJmCpuoHG-cIEy6dJbZrbd7l4rU20?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Quilt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1544"
+    }
+  ]
+}

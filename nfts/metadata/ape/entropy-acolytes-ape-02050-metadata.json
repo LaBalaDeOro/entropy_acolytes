@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQPJ4Aixk7AW6BUwev4XovCVjAUzosGjfJzuKHj4JT",
+  "metadata_uri": "https://arweave.net/9VqjTtQW-eHcZziRtnzezOV2PcO7UB32OeYuYFvXEbY",
+  "rarity_rank_hrtt": "4315",
+  "rarity_rank_stat": "1776",
+  "name": "Ape 2050",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/LVJNCXwL1zLHI9T9HyQHY8dN9yNpKiusyDzhAc1gfkc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Selleck"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "POW POW"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3416"
+    }
+  ]
+}

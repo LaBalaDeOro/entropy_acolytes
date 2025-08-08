@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXMDTADtqhpEurJqZ2FTFVu9ipYbLwbQ1Snxi2ShqV",
+  "metadata_uri": "https://arweave.net/p-Rriz9U7foPaXiY1wD3igDwJg5oPzDA8e8YNwq8U1Q",
+  "rarity_rank_hrtt": "2744",
+  "rarity_rank_stat": "2414",
+  "name": "Snake 463",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/S8qe-zkWE1gN7cbFMaZTtFTwFvjGsiFx74-sRZsS3tE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pink Garter"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2311"
+    }
+  ]
+}

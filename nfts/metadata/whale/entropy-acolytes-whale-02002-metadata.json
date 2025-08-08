@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeD57iUHFRFUdsoJwjpkACwfaWCYdDXgFwswHRhTCH",
+  "metadata_uri": "https://arweave.net/NOGWZWy5kGVrA1GTYITUpPWcqzJgFvOvOlaSfcToQnI",
+  "rarity_rank_hrtt": "1831",
+  "rarity_rank_stat": "3513",
+  "name": "Whale 2002",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/iBQ1ZfnMK_rW94FBL9Sp-Mk9r8QbuZmP5ZQMsjSGtqU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Beast Mode"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2002"
+    }
+  ]
+}

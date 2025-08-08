@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAY9N3tpXqgrL5bek8CuYJMjkxumgcqX7A5qwAxBX5W",
+  "metadata_uri": "https://arweave.net/hJmsYZRNM3JZFT1EGyeOyW0k3cGfoeZa4taK5FZXnHw",
+  "rarity_rank_hrtt": "7011",
+  "rarity_rank_stat": "6933",
+  "name": "Snake 675",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/gTLkrOXIRzT0HiTKNwOzDHBWW80OXNFxyi0wN3gAg30?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3371"
+    }
+  ]
+}

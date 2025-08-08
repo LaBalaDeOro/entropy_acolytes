@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAaZxtjRCBf7WasEcN5zU18Tawc5QfNAC8FBJ4XNMjL",
+  "metadata_uri": "https://arweave.net/k5CqYXRWWrjKPblLD15tUP3g8FdKp4i16cgEBNfJkrQ",
+  "rarity_rank_hrtt": "816",
+  "rarity_rank_stat": "2190",
+  "name": "Whale 355",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Vus6D5DdEQzzXmvg-2gpN6scYtsXbV2MtvmlqDKHTVQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Masked"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Squinting"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Mask"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 355"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXRckpReFKZLGqtfuMPHgrdWTPTxm3t7P8hvqiscN8",
+  "metadata_uri": "https://arweave.net/aZI6rXB9vBnTvydbOQpt6pJ1IoHTZ915C0PrqgSFGPQ",
+  "rarity_rank_hrtt": "2741",
+  "rarity_rank_stat": "1210",
+  "name": "Snake 488",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/h_RSqDCATMzvPVIdLT5AvhHwN59Rq85fon55PkHM4C4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2436"
+    }
+  ]
+}

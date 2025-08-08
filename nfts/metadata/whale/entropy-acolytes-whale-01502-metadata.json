@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAd5ZYZKChQGFbF1J5aQwYE3z4afY4syTbTdcWYCvme",
+  "metadata_uri": "https://arweave.net/IcSvDF_3fAJFQWC0AS_JtvNE4jbJYToGEE0Aji8VrP0",
+  "rarity_rank_hrtt": "1767",
+  "rarity_rank_stat": "4039",
+  "name": "Whale 1502",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/UAANCTh607U7UJGRzScBqh2CmjlqFxSrBPRz0epWnDM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Tinfoil"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1502"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAsYhgD5aJny6YH6KsW4iESzQBAx7HJbd5JUfsSyH7F",
+  "metadata_uri": "https://arweave.net/oPPGMVK0KLYOJPCFBnkkMJ8vX0DBbSJODlL1yoCbZSA",
+  "rarity_rank_hrtt": "660",
+  "rarity_rank_stat": "1465",
+  "name": "Whale 3058",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/RhDRmL6cAg4IdessdSrGgGB4oXV8o-14aqLpOmMUvw0?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "3D"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3058"
+    }
+  ]
+}

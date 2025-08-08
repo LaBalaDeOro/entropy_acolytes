@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeBVZ4LQEctGnS5Uy3Abo1uXdJTJbL85FJmnSeY8uP",
+  "metadata_uri": "https://arweave.net/MhKfnNexT3QFz6L2W1qXnYQf1JNfVn7q0_3UeZsRi_s",
+  "rarity_rank_hrtt": "1397",
+  "rarity_rank_stat": "3629",
+  "name": "Whale 1996",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/O-vAE8tueJ_myVRLePpRJykAOg5u5gH4v_tj4JVriEM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lunch"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Patton"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1996"
+    }
+  ]
+}

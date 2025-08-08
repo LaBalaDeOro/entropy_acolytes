@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAm6o2TZH1U1wMTVvCzDPPupVgXAvhZJAqake4twjeX",
+  "metadata_uri": "https://arweave.net/8H4yzI8ByRAGxD3nv-pb-S7wOXwYusH0DH-ZWgeapxI",
+  "rarity_rank_hrtt": "5623",
+  "rarity_rank_stat": "6286",
+  "name": "Whale 4910",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/EZz2xd9TkIBejtLDkU4UP4Diclf5s9Jynq-veroyrBs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4910"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKBMpGzfBHjk7CjwojxctWPkC94oBJS8yZHnwJzQqx",
+  "metadata_uri": "https://arweave.net/axBebXwtMn0uaDi69-UaXL8jxiqb_PM7KYyLKcMGwxs",
+  "rarity_rank_hrtt": "2024",
+  "rarity_rank_stat": "397",
+  "name": "Ape 806",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ja_HbzBsbSBozBPsxO5DSu3hoCtBboZQF-Ac7ivmj2Y?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1344"
+    }
+  ]
+}

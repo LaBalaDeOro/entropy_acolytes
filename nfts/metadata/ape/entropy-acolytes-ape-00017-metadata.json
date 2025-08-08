@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAFz6Fy9hs5z3JoUTScYbELFajL1aPDwtmJbyo15joX",
+  "metadata_uri": "https://arweave.net/GYynC5gUAuZOfaNMGXEWJhAX1mN6xJ04vzAkWllqmeA",
+  "rarity_rank_hrtt": "5357",
+  "rarity_rank_stat": "4081",
+  "name": "Ape 17",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lCr2W36sgKoFLoL7c6MEcbAth_pD3EYq6-AxtYXIxj8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Deleter"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 28"
+    }
+  ]
+}

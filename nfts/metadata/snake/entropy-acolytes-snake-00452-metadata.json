@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAXKUcRqiABSjrsUxVWJ5YsJLLPC5eBNXYkBwKaVESh",
+  "metadata_uri": "https://arweave.net/16wxcmdDVAjUy845Q62IC0tt3SgI6uZWVp2OFAOlBUw",
+  "rarity_rank_hrtt": "5143",
+  "rarity_rank_stat": "3198",
+  "name": "Snake 452",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/hKTEIbOhP25DZLYRywEa1MB2lISXH0gmvqdXgUsxJTs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Black"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2260"
+    }
+  ]
+}

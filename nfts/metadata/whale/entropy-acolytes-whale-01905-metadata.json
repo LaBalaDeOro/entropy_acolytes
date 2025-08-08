@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdzUAqicN6MwEaqk2b2wD4sKEAzrmsrWxWvDCKJnij",
+  "metadata_uri": "https://arweave.net/E5vKKdnZW_eHTt_cRBMv-B32LGtyMX8Z3lDe1vUGibg",
+  "rarity_rank_hrtt": "932",
+  "rarity_rank_stat": "2496",
+  "name": "Whale 1905",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/mxziKlM0AzvgBWBIiXbDAfzbofh9sQlZzSkiNvzOC0s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Third Eye"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Sombrero"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1905"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAKtidi21wmiaUZ3Avqy7G25gtuhMTCAknJBgUovhtT",
+  "metadata_uri": "https://arweave.net/s_zHnu5Zpc9dHVN_GqNl9TEv3Ypf8c6hI8hdffS-sN0",
+  "rarity_rank_hrtt": "7791",
+  "rarity_rank_stat": "5299",
+  "name": "Ape 968",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/XFWs9e1t4fbHczHH5qlasaDnB8zVH-Bn7JNEZ5REgZ4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1615"
+    }
+  ]
+}

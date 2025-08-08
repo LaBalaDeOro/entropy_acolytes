@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALoAidsb6duWGc7GDL6GgW74FujiWZZ1WLWxcC62ce",
+  "metadata_uri": "https://arweave.net/oUuKpdICLWg3eTmnBBYJOl5enEW74pP1Ofh05phexCA",
+  "rarity_rank_hrtt": "8362",
+  "rarity_rank_stat": "5624",
+  "name": "Ape 1202",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/jAnVCvpdTqv3ibFxVltX4txd8kUt0J2sA4ps_uQ9gd8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2003"
+    }
+  ]
+}

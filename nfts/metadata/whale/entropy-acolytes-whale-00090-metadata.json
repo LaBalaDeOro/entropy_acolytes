@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZvxS8TCmuwF25iLxCfv9duVz9uYgJYT9MFf1WLSrW",
+  "metadata_uri": "https://arweave.net/a4I1dqRRzz1cym-axN84f1haHaFtZH_N4DhA-U1IBuU",
+  "rarity_rank_hrtt": "166",
+  "rarity_rank_stat": "1485",
+  "name": "Whale 90",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/QBoOwy2RTY92DUPhpdYk6veEw-p3nTIDYV6lBvbKGYA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Yarmulke"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 90"
+    }
+  ]
+}

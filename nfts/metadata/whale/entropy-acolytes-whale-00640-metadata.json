@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2oo9nLte6XT73ptDP6Ukp61gvjurCfjM2Kn54uEZt",
+  "metadata_uri": "https://arweave.net/Yeg2AC8yiI9hy2IiO0Y3Jq9QY7-UqsHdXDE1rhjNUsM",
+  "rarity_rank_hrtt": "3364",
+  "rarity_rank_stat": "3652",
+  "name": "Whale 640",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/zPe_rrmCnXglDe8flJJ1tCLpSSSEFxFqCPznxfeiOQo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Galaxy"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Gold Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 640"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdruUcu31vCEQzuLSEJz2qyPioogwUBKhpCozGtBgL",
+  "metadata_uri": "https://arweave.net/B9NeM_JsSTdC6J4FoOtTEZP9O1pSB2SVrp5jVaKShtI",
+  "rarity_rank_hrtt": "7520",
+  "rarity_rank_stat": "6985",
+  "name": "Whale 1846",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/5sx6AZm_SeUbViBVEOgI8TT6wDV3LmSVfJLuwYGx0Vo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1846"
+    }
+  ]
+}

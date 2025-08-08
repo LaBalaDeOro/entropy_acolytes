@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYkWsDtSq7a9dKTSqaL71eYCkuwHaSzjQjL7Q3USEX",
+  "metadata_uri": "https://arweave.net/j-NJH0_SdAam4-gRVu572fNx-5OGwid1K9Dj41dJZEM",
+  "rarity_rank_hrtt": "4931",
+  "rarity_rank_stat": "4216",
+  "name": "Snake 849",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/PYdiy82rTwzh3Q43_BwhZXwgswQMh6yoGttMA8AesT4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Prospector"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4244"
+    }
+  ]
+}

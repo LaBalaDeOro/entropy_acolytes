@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZgnsFHCbEZZS7SvEdKFkxgfeAuHvXNNcV1obzdgnR",
+  "metadata_uri": "https://arweave.net/BThDVsiJLT08m3iJjLUs-Kr7zwN9_4wm0OuvFWmtLGs",
+  "rarity_rank_hrtt": "1131",
+  "rarity_rank_stat": "5315",
+  "name": "Snake 1095",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/FByY9OPfWGSU2TUfSyfW7HsrC1e_EtI22CZL5v-iAjA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Coral"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Static"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5471"
+    }
+  ]
+}

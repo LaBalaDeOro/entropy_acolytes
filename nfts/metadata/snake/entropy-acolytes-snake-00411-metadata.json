@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqziZeWns4sFs5k9z6Czgj2Sa5cwjVR7SwqZHX5H9H",
+  "metadata_uri": "https://arweave.net/RubhbHVBWgXwti7uL7Dnj-oJFtwVeTM1SWNFykMnpBo",
+  "rarity_rank_hrtt": "460",
+  "rarity_rank_stat": "774",
+  "name": "Snake 411",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/U8nSGWtlnfwdl4HXgbD_YQWYbFWiqsTj-ZPwhHGkCnQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2052"
+    }
+  ]
+}

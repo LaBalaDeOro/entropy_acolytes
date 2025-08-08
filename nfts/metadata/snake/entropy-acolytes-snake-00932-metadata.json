@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZ7aaoMT2GJXcDRFG8XU81YkrchfKK6WKgjNgWLt4f",
+  "metadata_uri": "https://arweave.net/VIp9VkmeOmX5AVWodF61wnSpxyMbD8U3hCuG9YpC41c",
+  "rarity_rank_hrtt": "1791",
+  "rarity_rank_stat": "3381",
+  "name": "Snake 932",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/GnAp6aFmC_T45xjIy98iJ4KMJfy3F_0wKZ7PrklNw-4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Cowboy"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4657"
+    }
+  ]
+}

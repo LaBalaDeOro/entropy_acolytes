@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAr1H1hY59XzJ8nyEeDsrq2tmDTFLq2p1aSHm66XqSw",
+  "metadata_uri": "https://arweave.net/m4yenIE0JkwN4ZwPzyclma9fsFx5LsLGV13SlHfnLk8",
+  "rarity_rank_hrtt": "9518",
+  "rarity_rank_stat": "8827",
+  "name": "Snake 419",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/_d2HRsurM-gftYR99GqxchrjK8rGjkC6vaKfJqSa6Bk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2091"
+    }
+  ]
+}

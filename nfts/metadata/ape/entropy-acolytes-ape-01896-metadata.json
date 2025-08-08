@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPiV5Tx9Dgh8BkcY4uMfCcMM659PtEuyqgz29aTneo",
+  "metadata_uri": "https://arweave.net/jZXRhTkfjVbLJYu3Qq12faVI-CZrvpZ4WYag-OTosLc",
+  "rarity_rank_hrtt": "4178",
+  "rarity_rank_stat": "1420",
+  "name": "Ape 1896",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vB3LxptNBF4gqK3G4XGN18zC3ordD4B1TtzZItHA8J4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Racing Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3164"
+    }
+  ]
+}

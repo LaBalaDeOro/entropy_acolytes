@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHUoTNPro1SsMK2wWXEy4hC3hF9rKPikgPS1EovsEe",
+  "metadata_uri": "https://arweave.net/KPR3Z-19AeNoJZ9fMqtxp-SKLKBj88C2_DUXfCq8YoY",
+  "rarity_rank_hrtt": "3636",
+  "rarity_rank_stat": "966",
+  "name": "Ape 406",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ui5oJOlgaNd4UmV57gYdFLDc7u9wVKvVgDk7K93-Fq4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 681"
+    }
+  ]
+}

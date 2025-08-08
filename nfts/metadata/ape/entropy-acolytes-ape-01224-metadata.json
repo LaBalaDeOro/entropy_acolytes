@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eALteREkcxwfjkTYubUqePUDzZ6s1r7Y52aLoVcoxYd",
+  "metadata_uri": "https://arweave.net/6-UqO2VRYmQBe7UofBwOqewxYByFowBN8G5U7e4IIus",
+  "rarity_rank_hrtt": "4733",
+  "rarity_rank_stat": "3206",
+  "name": "Ape 1224",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/3t415e_MecRpcCGSeNV3hC_MZsAb4YS1J3wEtnOP8JI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hanfu"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2040"
+    }
+  ]
+}

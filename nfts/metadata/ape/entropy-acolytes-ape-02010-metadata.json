@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAQFMPP2y7TYYBZXzckKoAuximmXVRwgC1aDKGp2eKG",
+  "metadata_uri": "https://arweave.net/TImQoDw_MksPincr049YKGDr7pbkqbIIL1TA-n0Cqn4",
+  "rarity_rank_hrtt": "6169",
+  "rarity_rank_stat": "4596",
+  "name": "Ape 2010",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/w4VFrxsTJIy_2GzF6nJjmgvBxQGd1MIBchu0EPALaqw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3353"
+    }
+  ]
+}

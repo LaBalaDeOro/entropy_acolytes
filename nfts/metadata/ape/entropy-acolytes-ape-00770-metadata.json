@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAK1qmAxRwt8YFsyznD6F8iuo1ttDNpTV8Da7dVubNA",
+  "metadata_uri": "https://arweave.net/3F0gUNGoFxONlgGgD6rZQVp3nJufHVAumomZNhooSXU",
+  "rarity_rank_hrtt": "1834",
+  "rarity_rank_stat": "145",
+  "name": "Ape 770",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/dbtc2gtrGJexas5uFUPC0U5JCYrlb5XBW_VJEWJgAa4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Steady State"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Bald"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Punk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1284"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA21bcQpsafFufvx6eg5575GdWo5hizBbmw6nkmwa2W",
+  "metadata_uri": "https://arweave.net/wWHXPtFx5jazlU9runCIylZbn8nnK8K76lykHfeWlac",
+  "rarity_rank_hrtt": "7359",
+  "rarity_rank_stat": "7742",
+  "name": "Whale 365",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/seTw-AnuX3iKCE6g7fGI4OttAIZyTzRo6n79OtnjDGg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tracksuit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Shapka"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 365"
+    }
+  ]
+}

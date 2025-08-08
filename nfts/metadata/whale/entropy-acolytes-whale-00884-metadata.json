@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbcvixfmVmRGS1KPBzSh2HeKByMcW8JCzorfxNp4kw",
+  "metadata_uri": "https://arweave.net/tjQaVWawdj1MioPJOAtVWINu-RhYkQQbql9Lu_RwcDY",
+  "rarity_rank_hrtt": "6968",
+  "rarity_rank_stat": "8793",
+  "name": "Whale 884",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/xqMsunLbL92A50hs6LG20EUZeUy35fRoJizsUDlKBrQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 884"
+    }
+  ]
+}

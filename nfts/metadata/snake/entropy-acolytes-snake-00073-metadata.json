@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVhLZ1kwff9oJWL47iCAqnUxv4mMzTX2CUrd8w2KTz",
+  "metadata_uri": "https://arweave.net/tKf3g-WyR5SNDH6X0SKELagM4hqcDxN9uA8_YENtqR0",
+  "rarity_rank_hrtt": "2210",
+  "rarity_rank_stat": "1936",
+  "name": "Snake 73",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/4VoD6m7i9F3WRChQdecVdULB0KC4cmeGBCof4CCIs_A?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "CWM Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 361"
+    }
+  ]
+}

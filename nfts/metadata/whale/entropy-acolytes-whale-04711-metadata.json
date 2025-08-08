@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eADZjpskoeZGdXm6g3gPZS11G4sBYfUqpqGQFujgYxY",
+  "metadata_uri": "https://arweave.net/OvKW081bgwimQdyWuPef1e4_hMDZhoKUK15ItlQjJTI",
+  "rarity_rank_hrtt": "2449",
+  "rarity_rank_stat": "7439",
+  "name": "Whale 4711",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ilg6fEAMB_EFk5A5fM2W8JrCrTVGt3CXDGIZv4O4DpU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lunch"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Doe Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4711"
+    }
+  ]
+}

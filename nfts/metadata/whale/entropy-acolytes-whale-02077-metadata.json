@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6nMYF64CG7RJb2B1XjuHagcJXBFDVZv6ycdFWSAG7",
+  "metadata_uri": "https://arweave.net/rLsuilfgbYzQnfc5BydbkL9Dqmh4Tjo8oI1YKL9a-nY",
+  "rarity_rank_hrtt": "1270",
+  "rarity_rank_stat": "2778",
+  "name": "Whale 2077",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/g_cm5p0WB9FvBqPwQHLvuFt4uBAaOmSlnG3WxdEnqXk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headband"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2077"
+    }
+  ]
+}

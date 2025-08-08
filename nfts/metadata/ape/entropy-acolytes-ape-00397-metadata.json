@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHT7kfFKe5tXWPxuVZpDq4PA4Pd1JMxgYAzRyTkTrZ",
+  "metadata_uri": "https://arweave.net/CkQeSbl9qHiMq3c1ylnx475845DYZNFZ-492Obz8wB8",
+  "rarity_rank_hrtt": "906",
+  "rarity_rank_stat": "41",
+  "name": "Ape 397",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/WfF61EsEqNuQxYbrz10ii025kgPFfXJ-q5Ye0PWixTw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 661"
+    }
+  ]
+}

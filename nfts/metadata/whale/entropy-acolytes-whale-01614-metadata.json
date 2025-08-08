@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5b1td6nKf2sbe6Cvmc4YRdWzWyNGR1kn4pK9bP7bW",
+  "metadata_uri": "https://arweave.net/kjX4-FDQeUu4I5sVk3lZAkfivJ9pxbHbzIQFOuTBw1o",
+  "rarity_rank_hrtt": "2016",
+  "rarity_rank_stat": "2761",
+  "name": "Whale 1614",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/bsLtGZ0QDdaje9EjI8K4dhEysP2KR3FLPa9yAUjbqCU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Smoke Rings"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1614"
+    }
+  ]
+}

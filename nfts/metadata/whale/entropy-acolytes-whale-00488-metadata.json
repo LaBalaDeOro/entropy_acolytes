@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA2QPtWX3qqBwEk3WqBHonzgiAwRcQCBrKFoPLvK39L",
+  "metadata_uri": "https://arweave.net/mtvgCiYucVe3jCaMuEcqrro8aJJvmMt68OO4BcyQNiM",
+  "rarity_rank_hrtt": "1908",
+  "rarity_rank_stat": "3344",
+  "name": "Whale 488",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/TJjermdMiQa0q9ojZRBYPwkUhheE0dw7hOm8skPZEQ4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tux"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 488"
+    }
+  ]
+}

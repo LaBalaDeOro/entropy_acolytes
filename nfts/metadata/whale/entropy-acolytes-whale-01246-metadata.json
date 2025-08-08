@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA4ZPUhaiPF2JdbFneqrVfzqtAkNTVxymVR5BccGCpD",
+  "metadata_uri": "https://arweave.net/p6B5n-IJKmuuOq6EPGWoQex_npzvvhkhLUKTbkpkUoQ",
+  "rarity_rank_hrtt": "1857",
+  "rarity_rank_stat": "3225",
+  "name": "Whale 1246",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/6p126UPbA3ayrSnjKZ4V3cX2g7XTQolIj_zx4oUj-fw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "JD Fan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1246"
+    }
+  ]
+}

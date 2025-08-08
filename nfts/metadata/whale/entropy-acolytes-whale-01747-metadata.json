@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5vfpFuct7PiptwKZBJmMUh37d8mh75TuyYCPs1aVM",
+  "metadata_uri": "https://arweave.net/wnjux91IPwxCzQhTAz2v8WrL99Gyoc7f3RB7RNuZiYM",
+  "rarity_rank_hrtt": "4492",
+  "rarity_rank_stat": "4912",
+  "name": "Whale 1747",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pTbWLtbRlNx4V6djssZ4sz9V_jfOBgEdtbDsPnvwygg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fishing Waders"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1747"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA8e7MYosBiK7Pd3WHVg4Dq6RWeJF56ovZmxvATkqPh",
+  "metadata_uri": "https://arweave.net/XWaRIdzSwdYryQsNpXNVQsg94cmPpc9fYi2i_orkGDw",
+  "rarity_rank_hrtt": "526",
+  "rarity_rank_stat": "2566",
+  "name": "Whale 2805",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/u8tecnWolQTCssO3FdtUS8EmyjKhD3zo4MUSTFOvjrw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "CWM Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2805"
+    }
+  ]
+}

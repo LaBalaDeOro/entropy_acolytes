@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA6JvJydutz8yv4q8GNhAohBeKGfaPQuXiV8yiZbMhK",
+  "metadata_uri": "https://arweave.net/6Uo5KEyVDhgbe3hzau1ViiU5BUEvL2YULOZtbyj0FR4",
+  "rarity_rank_hrtt": "5264",
+  "rarity_rank_stat": "7735",
+  "name": "Whale 1893",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/meQUquEPW_XzzQSiYB50kPfrXcn4U2uBXyHcyJ0QVf8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Mesh"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1893"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA3cEazYzLwbu9bD8PpS8bmBscY2xiGdJuwcgv61aoU",
+  "metadata_uri": "https://arweave.net/HEVjrvwAGaXCcM2nlT2kAFDdw--QwXOrwqsVXsPGpRc",
+  "rarity_rank_hrtt": "5430",
+  "rarity_rank_stat": "5731",
+  "name": "Whale 886",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/87bMzN1_8imnOyJcJB9-H83IqEYPgepFeCVOr0SPFmM?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Bomber"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Flame"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 886"
+    }
+  ]
+}

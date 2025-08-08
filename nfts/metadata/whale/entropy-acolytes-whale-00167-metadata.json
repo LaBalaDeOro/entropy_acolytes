@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1U4i1jQnJmmzq7MQ4J32zYewZVWHMbtZVMJjMkKHb",
+  "metadata_uri": "https://arweave.net/By8vPtAImENlxs3y3L5CxXJSLx7okh9GYVpQljCycb8",
+  "rarity_rank_hrtt": "775",
+  "rarity_rank_stat": "2920",
+  "name": "Whale 167",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/bZEzf5Jy5HlgqZH0DHHUWbYWhatvA77yHMbv0HerQBk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "3D"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Black Rag"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Bucket"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 167"
+    }
+  ]
+}

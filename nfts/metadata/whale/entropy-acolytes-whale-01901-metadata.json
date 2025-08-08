@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAdz7MTnTRzKCBTsehaq7VJ7dpHE93HSGfVeUbYHY5B",
+  "metadata_uri": "https://arweave.net/nKsrtfear4KBCV_xaChDISHwbAYshHXJWxmPx7LUCLg",
+  "rarity_rank_hrtt": "9959",
+  "rarity_rank_stat": "9929",
+  "name": "Whale 1901",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/8JKWMXZzM8EEjI0mSdsKAWM7rW9Fhv74G-xcw2Os5V8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1901"
+    }
+  ]
+}

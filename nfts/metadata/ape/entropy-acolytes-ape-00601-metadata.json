@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJJN7SpNhGPQ6FH3VMwL1E9UGiYSSNetGD9ctC23sZ",
+  "metadata_uri": "https://arweave.net/-eHsXNQAi3OAuEeURe0c7nDe9Ni0MTgMBSZV33j1drs",
+  "rarity_rank_hrtt": "1144",
+  "rarity_rank_stat": "137",
+  "name": "Ape 601",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/qc4_XL7TKALTUukflUesnQdpD3-RY5SfIM31XzqYdFo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ghost Bees"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Tats"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1001"
+    }
+  ]
+}

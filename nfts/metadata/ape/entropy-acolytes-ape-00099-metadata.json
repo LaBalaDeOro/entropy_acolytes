@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAnp5MRpbAL9LnPFwVEH7d9dvUrCSpXMpnjC7yJDjj5",
+  "metadata_uri": "https://arweave.net/Z99t5q0yGAHubkgNjNmoOIs89AFoYDg0Dk7JUtOGfJc",
+  "rarity_rank_hrtt": "2566",
+  "rarity_rank_stat": "2350",
+  "name": "Ape 99",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/1fNOi_rB9EL7Jk_nClwzDcl6sQjp5-foOIbA5jBcRdg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Slav Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Hawk"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 166"
+    }
+  ]
+}

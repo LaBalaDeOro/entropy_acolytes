@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHX7ghu9EW9UmKiTE3rD8ExC7CQR1WEK8BN9YKhcQE",
+  "metadata_uri": "https://arweave.net/F7930DqyBchp-UYenqf6IcXmfjlWBv4CMG8yrlDTj1Q",
+  "rarity_rank_hrtt": "4919",
+  "rarity_rank_stat": "1841",
+  "name": "Ape 420",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/XUcxKrriJJ6ilMJ7QPHp-D3-982dcNPkRZihzjYCYXo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY White"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 700"
+    }
+  ]
+}

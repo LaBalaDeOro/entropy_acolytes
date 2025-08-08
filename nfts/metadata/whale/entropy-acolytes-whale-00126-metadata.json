@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAa3tkFbRFkbQPrMgdB9jAS2axRgCdTEYYfqiferGSP",
+  "metadata_uri": "https://arweave.net/e0uTTObvalW33UMbXnlTl75MNExRg8VMp94OecBW8wk",
+  "rarity_rank_hrtt": "3022",
+  "rarity_rank_stat": "8052",
+  "name": "Whale 126",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/x2GxtAbGYTvh1TSATUX5UvPaSj1sbxlUu4VSyNMbX00?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Beast Mode"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 126"
+    }
+  ]
+}

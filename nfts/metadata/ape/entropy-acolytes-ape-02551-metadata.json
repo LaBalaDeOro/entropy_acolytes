@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eASG9rFT3vyGnMS8ZU48VYjRYwddg5CMRUBdDp8LDrT",
+  "metadata_uri": "https://arweave.net/iqcVkd2U7EcxjmS6f2lUrOk9r5qa4US60YGiPyxds64",
+  "rarity_rank_hrtt": "4470",
+  "rarity_rank_stat": "2956",
+  "name": "Ape 2551",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/U4xtIic_XK_gSuaT8AptpJoOYbS5QZgfjwPP6_ebQ7s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Scout"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Frowning"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hoffman Lenses"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4252"
+    }
+  ]
+}

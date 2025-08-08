@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAqxnNu1mvCiSTH3eacDD6KGkrP5FrdxihoxgcVqZR9",
+  "metadata_uri": "https://arweave.net/f7gyofKqEAtjO3bIshDbqB-6-VZ9U_xbBKfL2GP9lZ0",
+  "rarity_rank_hrtt": "6878",
+  "rarity_rank_stat": "6657",
+  "name": "Snake 402",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/75KDT-fjIm17cOsnNCgd2lnTwKYdgIARuyjQzTQ8hfE?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2006"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA15LxC3dXy9ssDB5WrYaubAxRHwtESUk7V8uRqhQ5s",
+  "metadata_uri": "https://arweave.net/R8NGn1S6vhrC2o4gn7h1U-K3gJXHYtWMCmdV9nSCdYA",
+  "rarity_rank_hrtt": "5072",
+  "rarity_rank_stat": "7926",
+  "name": "Whale 27",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/B4sAIgZ7JYTzvfjdgRvcuOATPnOAr0n48QljjqTaZuw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Freddie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Burn Cult"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 27"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA37oGhsyUQNmwPBy7QDDn8nYNJrwkrWPNGRXiuN9Yu",
+  "metadata_uri": "https://arweave.net/RhglS0KRNWxugWBcUpBThRL1njsyyg6HJm-8KG7X6sE",
+  "rarity_rank_hrtt": "85",
+  "rarity_rank_stat": "5753",
+  "name": "Whale 737",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/NXgzI4PFbkqlLc8H1bBnoaPFBnO5RGDNZsGf_aNQBc4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Orca"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "PAO PAO"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Empty"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 737"
+    }
+  ]
+}

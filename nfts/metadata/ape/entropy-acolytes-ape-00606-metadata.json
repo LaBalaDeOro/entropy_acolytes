@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAJLaapRYBx3xqtpYvxKdua8FDak2uS976iUtzRtDkn",
+  "metadata_uri": "https://arweave.net/oJE61uOCA0gZytAgNkscJqKksYMlYYOTyTxFtUF2g-E",
+  "rarity_rank_hrtt": "3860",
+  "rarity_rank_stat": "2033",
+  "name": "Ape 606",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fQlox_BtIaCNt3Pd9oMwNQpo-7wU0LLZ7SQAxQrZL2I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1010"
+    }
+  ]
+}

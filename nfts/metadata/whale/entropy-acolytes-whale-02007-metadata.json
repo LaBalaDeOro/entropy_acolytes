@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAeDWGhAddbondDvzTh2oQgs547Mwe9fp48eYmheRcB",
+  "metadata_uri": "https://arweave.net/tUmTTvZY3o-Oj0T0slZkaYo2QTEbIxBA2nb5TY7uNQw",
+  "rarity_rank_hrtt": "5175",
+  "rarity_rank_stat": "6647",
+  "name": "Whale 2007",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/IQqgCsKObkE1tzN0ondZSytMCn-itzh4BcLbZ1VG4i4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Patience Is Advised"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Rainbow Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pink Eyes"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2007"
+    }
+  ]
+}

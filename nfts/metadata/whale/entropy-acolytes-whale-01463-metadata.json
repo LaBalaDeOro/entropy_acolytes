@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAcw2Y7tYDC7qzMCfgEu83afHaGQdaQtiuV3uVLxTSg",
+  "metadata_uri": "https://arweave.net/FOSMQ6zRQqgPVGpp8dn5viHbceURaj-B9fSQ5ouoiiM",
+  "rarity_rank_hrtt": "2572",
+  "rarity_rank_stat": "3511",
+  "name": "Whale 1463",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YSlLnxUTmqgKfEp3lgEr3W4Nra2ZCWDzUdpjJpL5iEA?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Varsity"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1463"
+    }
+  ]
+}

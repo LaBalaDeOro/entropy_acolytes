@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAahu34fymRNKGLMtyPWMc9xuRHfVjMTN7VBeXKM21W",
+  "metadata_uri": "https://arweave.net/ZH9l_7xix4A355xMUyMSNkLWApuxq_ZRNJD80UTq84Y",
+  "rarity_rank_hrtt": "2673",
+  "rarity_rank_stat": "2472",
+  "name": "Whale 451",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lBYxAB9IRNtR3-E1Avs4sphFFGJDTV2dkM9qQ2apmk8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 451"
+    }
+  ]
+}

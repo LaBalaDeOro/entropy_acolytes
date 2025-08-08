@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eArM5rE6nJ7GEMS4DqvBNUJ2obQtbGHFjR1o9ZKXaC1",
+  "metadata_uri": "https://arweave.net/0zfb6hubk89Su4Bm2B87QELewnxgvzz9QI6qUbJNcc8",
+  "rarity_rank_hrtt": "3412",
+  "rarity_rank_stat": "1117",
+  "name": "Snake 739",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/qX7DpQsMnmyLDiwmuPXyimLvuy850sp-7NQTQ6HezbI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Helmet Pink"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3692"
+    }
+  ]
+}

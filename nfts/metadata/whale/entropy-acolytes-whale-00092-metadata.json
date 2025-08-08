@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAZwryCFR8XYXKCCszGTT8CV4JDJQuaFKHjj9CUJDwS",
+  "metadata_uri": "https://arweave.net/IT0V6zFasxLVxHOEm-zlM4z0MoweVGAjDFHj_3Lewq8",
+  "rarity_rank_hrtt": "3349",
+  "rarity_rank_stat": "4582",
+  "name": "Whale 92",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/fRTugn54m78I1O3T_HBZPGUFxOjfbYnMzGS1sawEqEc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 92"
+    }
+  ]
+}

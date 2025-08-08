@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMzWvZZfGfhVvQMmKAwibgMFLZP6gwNkrmVTbXsuDu",
+  "metadata_uri": "https://arweave.net/8x7nNNFfUP4gvnuDCTB0Wu9UNyVcZUeSOe3rJkJBgO0",
+  "rarity_rank_hrtt": "7185",
+  "rarity_rank_stat": "2801",
+  "name": "Ape 1482",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/4zPMeY-uda8kjQa4KXHMfBC65wLXnlvC2rwf2o5KHGk?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Walters"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2476"
+    }
+  ]
+}

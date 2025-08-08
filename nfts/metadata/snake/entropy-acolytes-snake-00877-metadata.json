@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYutrHLWH63DxptSJqgRqaSP1zQMG4zGRo1J88ttvY",
+  "metadata_uri": "https://arweave.net/Cd-JCQtUp8HD41HMr-UFg6C1pLqlGVVh2ls2AtrLf40",
+  "rarity_rank_hrtt": "1179",
+  "rarity_rank_stat": "2099",
+  "name": "Snake 877",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/INSHf34XU4MwVeywho32jnPUK7MDNg77f2t4MPNNjso?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Eat First"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4383"
+    }
+  ]
+}

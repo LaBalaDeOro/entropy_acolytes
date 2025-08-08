@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eArixQ48Y7Kzb8ry3RirqEnVTpkXZgByT7kZrqvr53o",
+  "metadata_uri": "https://arweave.net/NvixoFlp4WgHhBwCeAEZM-TkswAUc14rcxEXPdLy7Dw",
+  "rarity_rank_hrtt": "2",
+  "rarity_rank_stat": "3",
+  "name": "Grail 7",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/PlJwRsLaksKBecZe1QIlLothbe-dHZqMUsCU0UIEy_c?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Grail"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "SOL Maxi"
+    },
+    {
+      "trait_type": "Head",
+      "value": "MEGA"
+    }
+  ]
+}

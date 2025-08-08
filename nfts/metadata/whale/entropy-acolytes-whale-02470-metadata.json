@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA7keCtCSz68U9MVJoDhzx8vEcAPFcZ7homYReFnp1Q",
+  "metadata_uri": "https://arweave.net/wTxS_c8t21TzkJx6vXRyWGSx3WjWVjRRSUsb7ovYDuo",
+  "rarity_rank_hrtt": "4148",
+  "rarity_rank_stat": "4509",
+  "name": "Whale 2470",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/DqXWRcJBV-bYF4YuqvpbG3U7IpyU1JsLwCN2et8jPjY?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Royal Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Data Hound"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Euro Truck"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2470"
+    }
+  ]
+}

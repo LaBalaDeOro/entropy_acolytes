@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAMsLHDAE7sCkLXEEUgG6kTvWLAo6MnQzZnRkWD5QT4",
+  "metadata_uri": "https://arweave.net/VeyQ3TZ3CPxEe53t-upd-JQSyPaRbsogr5oGUNY_Quk",
+  "rarity_rank_hrtt": "2748",
+  "rarity_rank_stat": "1896",
+  "name": "Ape 1453",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/H7lsjIUqpDqnfimzF2ojp_YBvNY2r4eqFD1DqOHhikQ?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Null Gradient"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Merch"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Arctic Bone"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2423"
+    }
+  ]
+}

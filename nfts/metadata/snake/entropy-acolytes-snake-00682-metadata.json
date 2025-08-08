@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYBsD9pa11UDA4sZQ4hFqfr1ADGizptEqLrV1BBnoJ",
+  "metadata_uri": "https://arweave.net/vOaN-vR0Mv_JAoF9QGqROQIf0Blt3b3aGhmHHbVcrro",
+  "rarity_rank_hrtt": "9344",
+  "rarity_rank_stat": "8917",
+  "name": "Snake 682",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/l3VgsF3ruG2Jc2j5EO9dgqy57QkWCFFHGhRUyjank7I?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Paris 2024s"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3407"
+    }
+  ]
+}

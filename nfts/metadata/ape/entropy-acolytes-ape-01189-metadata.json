@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAonvwV3gLyftmF6KshCqwQ54T8hw2Fk5YHz8GEd7jK",
+  "metadata_uri": "https://arweave.net/og3Y1Y7k0PPfs58qv0MknOesnnnCPR5MFCoryVBAsE8",
+  "rarity_rank_hrtt": "1353",
+  "rarity_rank_stat": "45",
+  "name": "Ape 1189",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/27kvM9MuZ6uZaPGJPx3iB19D8FQY99u8mgtgySKc8-c?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Tooth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1981"
+    }
+  ]
+}

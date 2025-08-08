@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAB9HmFVTMr6Q5x6oySUywraW4pvgW4EQf9cP7tqmA9",
+  "metadata_uri": "https://arweave.net/ehI2-061GKdXFLkZfVJR42VUm4cy8g2GThJXgi2qamo",
+  "rarity_rank_hrtt": "1214",
+  "rarity_rank_stat": "3057",
+  "name": "Whale 3810",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/BM2bk3lvd5NLDAvoNe74nUj_Mi-JtZ5DOL2zy7q_BFI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Quiet Forest"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "SOL Halo"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3810"
+    }
+  ]
+}

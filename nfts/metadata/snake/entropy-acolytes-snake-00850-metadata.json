@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYkXbMwQmkGC9RSVsHahXBM8hUa1oy3bZSerNNi7tZ",
+  "metadata_uri": "https://arweave.net/Llx-yrjXBQzHgzYznnrImKZcL3VxJZmrzh5A0ufdSIc",
+  "rarity_rank_hrtt": "5665",
+  "rarity_rank_stat": "6139",
+  "name": "Snake 850",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ScCXXViB-GOzR6jTzifhT21_KO8kC6waoxFHiUxGr6c?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Racing Suit"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunnies"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 4246"
+    }
+  ]
+}

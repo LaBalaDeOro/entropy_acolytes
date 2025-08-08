@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAPn6vGYfhb31gYYhAnJfkSSqamjCGxh1zrkMfYJQtf",
+  "metadata_uri": "https://arweave.net/UHyqZGwRYVA96b99zHY8xK7K2UwYuTTYdf00CpekxBw",
+  "rarity_rank_hrtt": "3925",
+  "rarity_rank_stat": "1818",
+  "name": "Ape 1907",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/sOjqY3e5LT0E5RjBOi44KV158jkzJWUhRYPPDTaxU4M?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Fuego"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Scout"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "KO"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3179"
+    }
+  ]
+}

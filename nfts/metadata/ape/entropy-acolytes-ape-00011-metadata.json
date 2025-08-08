@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAFxeW7Ttux5nAYFhzkQVpV2QCdedoesaWv4BSXYZgX",
+  "metadata_uri": "https://arweave.net/mILbUbwTdIo-Yc1zoP3DboqwJ3QtO-9uorxOJPT0qT0",
+  "rarity_rank_hrtt": "482",
+  "rarity_rank_stat": "55",
+  "name": "Ape 11",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/10jyVFMXxEJzFM3HUakLVjvSugMm42IUhrDN8Pxaqg4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Highlights"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Deleter"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Masked"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Whites"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Snake Mask"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 18"
+    }
+  ]
+}

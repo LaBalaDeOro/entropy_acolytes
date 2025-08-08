@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eANoy35FUFB9mVK3VqEp7pcEhitnuYL4zYGaC8gR3bw",
+  "metadata_uri": "https://arweave.net/U8N9ubvzhYKqrOcK_74A5hSDvutn1VCHsYeQr9-bX10",
+  "rarity_rank_hrtt": "850",
+  "rarity_rank_stat": "298",
+  "name": "Ape 1700",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/CpSBH7MOBpVwOP4MYHRqrAsqg6-JgZZCTvbgNfGfg4s?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Maxwell's Dream"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fight Club"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Lip"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2833"
+    }
+  ]
+}

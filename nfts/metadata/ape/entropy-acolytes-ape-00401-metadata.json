@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHU2nx6GvSz8BFiNkUrGHA6aDCtmECCnjEunGJ5EBW",
+  "metadata_uri": "https://arweave.net/R63d8MhQTSOWmnyyFGNmWUW8-eYyBBlvaPXver7jxuE",
+  "rarity_rank_hrtt": "2417",
+  "rarity_rank_stat": "1307",
+  "name": "Ape 401",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/pzJ43wWjnxDlht4ZtpAIAN1HB1EGQJ8PrDwkgUxw-iU?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hoary"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Miami Ice"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Scar"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 668"
+    }
+  ]
+}

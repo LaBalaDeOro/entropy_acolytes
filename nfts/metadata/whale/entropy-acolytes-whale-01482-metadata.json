@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5DRa65jnfrnXDnKat8NftGUGBcGZgq84Yuy32zt3G",
+  "metadata_uri": "https://arweave.net/pQlLYfmo4ketHh5lBICLpCZSODHjB338zspdNbcdJas",
+  "rarity_rank_hrtt": "2337",
+  "rarity_rank_stat": "2153",
+  "name": "Whale 1482",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/ufHBs4zJbgzVD8_3Lgm33nfM-n82fXkmB-2e3zsyjbo?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Radioactive"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Naka Sweater"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "We Got It 4 Cheap"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1482"
+    }
+  ]
+}

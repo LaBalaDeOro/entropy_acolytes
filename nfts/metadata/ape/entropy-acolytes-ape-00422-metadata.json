@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAHXLV2hnH2XvpBzC2KvaPSUP5CAtCNqg8qxBU7ThBW",
+  "metadata_uri": "https://arweave.net/ioVB0U1Go4_xvYj4RSFR-_WYBziXo1shbstYQzrZOiE",
+  "rarity_rank_hrtt": "4461",
+  "rarity_rank_stat": "2507",
+  "name": "Ape 422",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/tAxV7fvYgrlbU_LYNjYwLW33UO6xRzHbzl0IzjHbMMw?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Quilt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Vipers I"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Headlamp Yellow"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 703"
+    }
+  ]
+}

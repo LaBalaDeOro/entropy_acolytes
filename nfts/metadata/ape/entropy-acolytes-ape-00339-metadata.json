@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAH7wGmTZTttCd7GnZTRzX6yerqLhTgff3pkGbPJ43M",
+  "metadata_uri": "https://arweave.net/Yo608qNx57Wn-qsS-J0yyE344NwjeQeEV0ksuAAqKYQ",
+  "rarity_rank_hrtt": "3601",
+  "rarity_rank_stat": "2931",
+  "name": "Ape 339",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/eVJOP2iuFQfo9GHnt86aYoqVq56wNWDJn5D4I1uwBtg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Thermal Drift"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "A-10 Bulletproof"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Proof of Smoke"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sadboy"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 565"
+    }
+  ]
+}

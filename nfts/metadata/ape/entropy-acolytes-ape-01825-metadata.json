@@ -1,0 +1,53 @@
+{
+  "onchain_id": "eAthqSdKvoUXtC4qB6jagiDaWDdRhKceEc1PGSxNG1W",
+  "metadata_uri": "https://arweave.net/Bq2-dDbjQJhQpXgFdUsVuQ5RmluX7O6yscOh0h87No4",
+  "rarity_rank_hrtt": "3026",
+  "rarity_rank_stat": "1170",
+  "name": "Ape 1825",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/yTaDeJcHaSqE7uGuHwZ0iNUB2EpZCQqpB3rXbl6XbYg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Salt & Pepper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Red Team"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Diamond Grill"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3043"
+    }
+  ]
+}

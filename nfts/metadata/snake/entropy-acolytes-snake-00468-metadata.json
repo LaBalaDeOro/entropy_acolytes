@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAr5NnbwjPKiBZjyV5zgjYMTk9grE82nKboAs8eer3o",
+  "metadata_uri": "https://arweave.net/7osAdN9m9oJ5JU3F0Pe5RRFVu5GRn73fIj5k9SjdvtU",
+  "rarity_rank_hrtt": "6989",
+  "rarity_rank_stat": "4299",
+  "name": "Snake 468",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Scq9_6U8Mf9cVnz5jGxKoY748MScsNFF3hycmpqvPVc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey-Orange"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Hoodie Black"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shovel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Hypnotized"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 2336"
+    }
+  ]
+}

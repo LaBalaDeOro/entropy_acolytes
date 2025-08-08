@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAW5rsCXDfT2zh1P55P3HizvqyiPUtUtJ3SvmXVhXE3",
+  "metadata_uri": "https://arweave.net/HMImGcLo1BEAuItWgn1y29kMi1b9lUl8nzm_tQBuN-c",
+  "rarity_rank_hrtt": "6952",
+  "rarity_rank_stat": "6291",
+  "name": "Snake 163",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/8p2xSugoPZxORjCN91mxlxfvaTQH1YknHPfOTl91kLg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Blue Team"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gimli"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 812"
+    }
+  ]
+}

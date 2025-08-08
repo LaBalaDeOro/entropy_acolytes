@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbT3SpLah6vTpmcYNGxTkGKgX1Vz8RySVWmtqxNFjK",
+  "metadata_uri": "https://arweave.net/2UdikArzY9WWNCdSmCO6ZcdjSyoebzfbf7ZR0E0EACg",
+  "rarity_rank_hrtt": "4500",
+  "rarity_rank_stat": "7685",
+  "name": "Whale 777",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/YGeflmXeTKnzMvFHx5rfpeUk7h6271AFZjAUTfY59Vs?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Rayleigh Scattering"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Entropy Pink"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Fight Club"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Gold Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Joeys"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 777"
+    }
+  ]
+}

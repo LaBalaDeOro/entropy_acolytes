@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAYWLJgk3eFWskVZ8vpRNPPyZ5cj8eUfcbuxBPkJurT",
+  "metadata_uri": "https://arweave.net/e_TDsLJup94qjSFpOfjaxCWHl4F32mPFfXFWfs9uA_w",
+  "rarity_rank_hrtt": "435",
+  "rarity_rank_stat": "953",
+  "name": "Snake 779",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/zET2YJh9ywf9gCPqYYlSy97S5JGFtN_pNv5aHgxBWAI?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Venom"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camron Fur"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lightning"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chair"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 3892"
+    }
+  ]
+}

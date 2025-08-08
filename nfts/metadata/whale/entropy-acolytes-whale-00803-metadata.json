@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAbVYeLWV2JhuiK3eUAp5n1aj1zJM48VzkR6sKzQ1xq",
+  "metadata_uri": "https://arweave.net/u-2DRFbD-4rw1SZQOkVxplWUo5TKx5CZoaHi-L-9obE",
+  "rarity_rank_hrtt": "5909",
+  "rarity_rank_stat": "6893",
+  "name": "Whale 803",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/P_H0OYJmk_zUhBGBJSTnkcnDIQZjJJ6wOxuJO5SXRT8?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Flannel"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Hanfu Hat"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 803"
+    }
+  ]
+}

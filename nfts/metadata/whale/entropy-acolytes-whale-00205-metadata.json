@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA1Y5v8YA1Xn4mojkK5abyvR9QE5uRC7RYyjgKdAVe8",
+  "metadata_uri": "https://arweave.net/qCQzyAErKq6SWADTRxohZJGqdHOxUocKkE1BDulkbfo",
+  "rarity_rank_hrtt": "6340",
+  "rarity_rank_stat": "8507",
+  "name": "Whale 205",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/lpv33J8a6XNCwWx825QblOC5Rp-veF90ZApq0TDEOVg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Astral Nimbus"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Windbreaker"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Fangs"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Regular"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 205"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eAVT1v9ts2EvjmJSLaUX4dtLw4U8ZyFMPUjP5B9qsfE",
+  "metadata_uri": "https://arweave.net/p4cTDhLBA626AK4KWhEVcZ1UALrdz5nM9rnQW6W033E",
+  "rarity_rank_hrtt": "6325",
+  "rarity_rank_stat": "6353",
+  "name": "Snake 18",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/vUoMAAqgA0B7SBdIfdoXgqjA6zfxlyDSywbTL4TdrG4?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snake"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Pit Viper"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Camo"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Joint"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "VR"
+    },
+    {
+      "trait_type": "Head",
+      "value": "None"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 87"
+    }
+  ]
+}

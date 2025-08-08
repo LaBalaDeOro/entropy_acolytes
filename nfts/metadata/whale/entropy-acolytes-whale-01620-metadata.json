@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5brTa437pCNMa4HFMQGQsgpS22LXi9DCC5wPV8pNZ",
+  "metadata_uri": "https://arweave.net/AOt_52ewEr_LogkFljt1XFGk_TnlFmbAlEHuD0Tzasc",
+  "rarity_rank_hrtt": "598",
+  "rarity_rank_stat": "2358",
+  "name": "Whale 1620",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/gMr_64xnk6Tk55KrGHAn-Kb09tr-jwSVv6C4w1QrP6M?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mine Shaft"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Dr Manhattan"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bloodshot"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Trump"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1620"
+    }
+  ]
+}

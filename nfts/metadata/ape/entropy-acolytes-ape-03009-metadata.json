@@ -1,0 +1,49 @@
+{
+  "onchain_id": "eAU4gZNy6HrPZewJ7vfMABaj5QhzoUPj5cMyG7zHBKi",
+  "metadata_uri": "https://arweave.net/hHZTwL9kc3rAXomXXeg0JdJR9gVgcIjBhKPr6MRAP1Q",
+  "rarity_rank_hrtt": "1295",
+  "rarity_rank_stat": "863",
+  "name": "Ape 3009",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/cV5KiOD18devtF-kFEhVqI4qjP-7Sp0d33jYeFlWvSg?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ape"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Spicy Mayo"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dirty Blond"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Linen"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Night Vision"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 5015"
+    }
+  ]
+}

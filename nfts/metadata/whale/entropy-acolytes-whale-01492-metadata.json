@@ -1,0 +1,45 @@
+{
+  "onchain_id": "eA5Emb8AfoEdA3z4wxHvTM1ZtzFnARSUUB2TkGHXek3",
+  "metadata_uri": "https://arweave.net/hY6lDlAWAsEiAU98A6g6Q1r5y6vGZeQ9x1aXBDVlRuk",
+  "rarity_rank_hrtt": "1258",
+  "rarity_rank_stat": "2827",
+  "name": "Whale 1492",
+  "description": "Hold this NFT to unlock mining privileges on the ENTROPY network.",
+  "image": "https://arweave.net/Ip4mVhkgXAyFyHU2vk1B6H2jwzJ_ssMtTQX10pJsQNc?ext=png",
+  "category": "image",
+  "external_url": "https://justentropy.lol",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Whale"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Dust Storm"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Grey"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "$SORRY Black"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cracked Teeth"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "(Not) Amused"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Chef"
+    },
+    {
+      "trait_type": "Source",
+      "value": "Catalina Whale 1492"
+    }
+  ]
+}
